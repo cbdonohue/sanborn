@@ -86,7 +86,7 @@ article footer button:first-child{background:var(--red);color:var(--paper)}artic
 /* Phones and narrow panes: the map gets the screen, the controls become a dock */
 @media(max-width:860px),(max-height:520px) and (orientation:landscape){
 .play .extra,.l,#quit,#mute,#fnote{display:none}.s{display:inline}#bar button{display:block}
-.play main{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;padding:9px 10px 10px;align-content:start}
+.play main{display:grid;grid-template-columns:minmax(0,1.28fr) repeat(5,minmax(0,1fr));gap:6px;padding:9px 10px 10px;align-content:start}
 .play .acts,.play .fav{display:contents}
 .crew{grid-column:1/-1;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
 .crew>button{grid-template-columns:minmax(0,1fr);gap:2px;padding:5px 4px 6px;text-align:center;justify-items:center}
@@ -127,7 +127,7 @@ article footer button:first-child{background:var(--red);color:var(--paper)}artic
 <div id="play" style="display:contents" hidden>
 <div class="extra"><h2 id="lname"></h2><p id="ltext" style="margin-top:6px"></p></div>
 <div class="crew" id="crew"></div>
-<div class="acts"><button id="near"><span class="l">Send to nearest fire</span><span class="s">Next<br>fire</span></button><button id="pull" aria-pressed="false"><span class="l">Pull a building down</span><span class="s">Pull<br>down</span></button><button id="quit">Pick another fire</button></div>
+<div class="acts"><button id="near"><span class="l">Send to nearest fire</span><span class="s">Dispatch</span></button><button id="pull" aria-pressed="false"><span class="l">Pull a building down</span><span class="s">Pull<br>down</span></button><button id="quit">Pick another fire</button></div>
 <div class="fav" id="fav"></div>
 <p class="small" id="fnote">Favors come from real buildings. If the building burns, so does the favor.</p>
 <div class="key extra"><span><i style="background:var(--yel)"></i>Yellow is wood. It burns.</span><span><i style="background:var(--pink)"></i>Pink is brick. It holds a fire back.</span><span><i style="background:var(--green)"></i>Green is a special hazard. It goes up fast.</span></div>
