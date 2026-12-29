@@ -55,7 +55,7 @@ uncorrected and some are wrong. `asbury_1890_s35_read.json` is the model's first
 sheet 35, without corrections.
 
 `data/corrections/` and `data/points/` hold copies of the correction files for both sheets and the
-hand-set points for sheet 36, and `data/georef/` holds the exact placement used for sheet 36. They are a snapshot from 2026-12-29: the working copies are on the
+hand-set points for sheet 36, and `data/georef/` holds the exact placements used for both sheets. They are a snapshot from 2026-12-29: the working copies are on the
 computer where the review page runs, and later corrections do not arrive here on their own.
 
 ## Reading

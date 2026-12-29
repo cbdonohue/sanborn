@@ -1,0 +1,189 @@
+{
+ "sheet": "asbury_1890_s35.tif",
+ "crs": "EPSG:4326",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "model": "affine",
+ "px_to_lonlat": [
+  [
+   1.2558761639560704e-07,
+   4.504597377648834e-07,
+   -74.01378542389686
+  ],
+  [
+   3.3594865571826735e-07,
+   -9.820123023107154e-08,
+   40.21498276341573
+  ]
+ ],
+ "start": "mapsnap",
+ "px_per_ft": [
+  7.646,
+  7.855
+ ],
+ "bearing_of_right_deg": 15.99,
+ "streets": {
+  "Bangs Avenue": {
+   "samples": 59,
+   "mean_off_ft": -0.3
+  },
+  "Mattison Avenue": {
+   "samples": 36,
+   "mean_off_ft": -1.7
+  },
+  "Emory Street": {
+   "samples": 18,
+   "mean_off_ft": -0.1
+  },
+  "Cookman Avenue": {
+   "samples": 34,
+   "mean_off_ft": -0.9
+  },
+  "Bond Street": {
+   "samples": 32,
+   "mean_off_ft": 0.2
+  }
+ },
+ "rms_ft": 2.0,
+ "check_against_todays_buildings": {
+  "places": 271,
+  "median_ft": 2.1,
+  "p80_ft": 4.3
+ },
+ "control_points": [
+  {
+   "px": [
+    7308.8,
+    8813.1
+   ],
+   "streets": [
+    "Bangs Avenue",
+    "Cookman Avenue"
+   ],
+   "lonlat": [
+    -74.0088976,
+    40.2165727
+   ],
+   "source": "fitted street edges"
+  },
+  {
+   "px": [
+    7316.6,
+    6185.8
+   ],
+   "streets": [
+    "Bangs Avenue",
+    "Emory Street"
+   ],
+   "lonlat": [
+    -74.0100801,
+    40.2168333
+   ],
+   "source": "fitted street edges"
+  },
+  {
+   "px": [
+    7322.1,
+    2749.8
+   ],
+   "streets": [
+    "Bangs Avenue",
+    "Bond Street"
+   ],
+   "lonlat": [
+    -74.0116272,
+    40.2171726
+   ],
+   "source": "fitted street edges"
+  },
+  {
+   "px": [
+    5322.7,
+    6205.8
+   ],
+   "streets": [
+    "Emory Street",
+    "Mattison Avenue"
+   ],
+   "lonlat": [
+    -74.0103215,
+    40.2161615
+   ],
+   "source": "fitted street edges"
+  },
+  {
+   "px": [
+    5164.5,
+    2767.5
+   ],
+   "streets": [
+    "Bond Street",
+    "Mattison Avenue"
+   ],
+   "lonlat": [
+    -74.0118902,
+    40.216446
+   ],
+   "source": "fitted street edges"
+  },
+  {
+   "px": [
+    4812.8,
+    6213.0
+   ],
+   "streets": [
+    "Cookman Avenue",
+    "Emory Street"
+   ],
+   "lonlat": [
+    -74.0103823,
+    40.2159895
+   ],
+   "source": "fitted street edges"
+  },
+  {
+   "px": [
+    4973.9,
+    6395.6
+   ],
+   "streets": [
+    "Cookman Avenue",
+    "Emory Street"
+   ],
+   "lonlat": [
+    -74.0102798,
+    40.2160257
+   ],
+   "source": "fitted street edges"
+  },
+  {
+   "px": [
+    4695.6,
+    6036.1
+   ],
+   "streets": [
+    "Cookman Avenue",
+    "Mattison Avenue"
+   ],
+   "lonlat": [
+    -74.0104767,
+    40.2159675
+   ],
+   "source": "fitted street edges"
+  },
+  {
+   "px": [
+    3095.6,
+    2787.5
+   ],
+   "streets": [
+    "Bond Street",
+    "Cookman Avenue"
+   ],
+   "lonlat": [
+    -74.012141,
+    40.215749
+   ],
+   "source": "fitted street edges"
+  }
+ ]
+}
