@@ -16,10 +16,13 @@ const Art = (() => {
     cream: [40, 40, `<path d="M12 20L20 38L28 20Z" fill="#d99a4e" stroke="${ink}" stroke-width="2" stroke-linejoin="round"/><path d="M9 20Q8 14 13 13Q13 5 20 5Q27 5 27 13Q32 14 31 20Z" fill="#fff6e2" stroke="${ink}" stroke-width="2"/><path d="M14 13q6 4 12 0" stroke="#eda0ae" stroke-width="3" fill="none"/>`],
     sheets: [40, 40, `<path d="M2 9Q20 13 38 9" stroke="${ink}" stroke-width="2" fill="none"/><path d="M8 10.500Q20 12.500 32 10.500V31Q26 27 20 31Q14 35 8 31Z" fill="#fff" stroke="${ink}" stroke-width="2"/><path d="M10 7v7M30 7v7" stroke="#c98a3c" stroke-width="3"/><path d="M14 34v3M22 34v4M29 33v3" stroke="#3b93a8" stroke-width="2.500" stroke-linecap="round"/>`],
     tenor: [40, 40, `<path d="M8 38Q8 24 20 23Q32 24 32 38Z" fill="${ink}"/><path d="M16 24L20 32L24 24Z" fill="#fff6e2"/><path d="M15 24l5 2 5-2v4l-5-2-5 2z" fill="#c8321f"/><circle cx="20" cy="14" r="9" fill="#f1c9a0" stroke="${ink}" stroke-width="2"/><ellipse cx="20" cy="18" rx="3.500" ry="4" fill="#7c1f18" stroke="${ink}"/><path d="M13 13.500q3.500-3 7 0q3.500-3 7 0" stroke="${ink}" stroke-width="2.600" fill="none"/><path d="M11 11Q12 3 20 4Q28 3 29 11Q20 6 11 11Z" fill="${ink}"/>`] };
+  S.axe = [40, 40, `<path d="M9 36L29 8" stroke="${ink}" stroke-width="6" stroke-linecap="round"/><path d="M9 36L29 8" stroke="#d99a4e" stroke-width="3" stroke-linecap="round"/><path d="M20 8Q30 1 37 9Q39 17 33 25Q30 17 24 14Z" fill="#c8321f" stroke="${ink}" stroke-width="2" stroke-linejoin="round"/>`];
   // Flames in flat printed colors, four frames
   const flame = k => { const a = [0, 4, -3, 2][k], b = [0, -4, 3, 5][k];
     return `<path d="M10 88C0 72 4 58 ${12 + a} 44C${14 + a} 52 18 54 22 54C18 38 ${26 + b} 22 ${34 + b} 4C${38 + b} 20 50 30 48 46C54 44 56 38 ${56 + a} 32C66 48 72 70 58 88Q34 98 10 88Z" fill="#d8401f" stroke="${ink}" stroke-width="3" stroke-linejoin="round"/><path d="M18 88C12 74 18 66 ${22 + b} 58C26 64 30 62 ${34 + a} 36C40 50 50 56 ${50 + b} 66C58 74 54 84 50 88Q34 94 18 88Z" fill="#f59a2c"/><path d="M26 89C22 80 28 74 ${34 + b * .6} 62C40 74 46 80 42 89Q34 92 26 89Z" fill="#ffe486"/>` };
   for (let k = 0; k < 4; k++) S['flame' + k] = [72, 96, flame(k)];
   S.puff = [60, 60, `<path d="M12 40Q2 34 8 24Q8 12 20 13Q28 4 38 11Q50 10 51 23Q59 31 51 40Q46 52 34 48Q22 54 12 40Z" fill="#4a4038"/>`];
-  const img = {}; for (const k in S) { const i = new Image(); i.src = 'data:image/svg+xml,' + encodeURIComponent(wrap(...S[k])); img[k] = i }
-  return { img, size: k => S[k], svg: k => wrap(...S[k]).replace(/ width="\d+" height="\d+"/, ' aria-hidden="true"') } })();
+  const img = {}, flat = {}; for (const k in S) { const i = new Image(); i.src = 'data:image/svg+xml,' + encodeURIComponent(wrap(...S[k])); img[k] = i;
+    // Phones redraw SVG slowly, so keep a flat copy of each figure
+    i.onload = () => { const c = document.createElement('canvas'), z = 2.6; c.width = S[k][0] * z; c.height = S[k][1] * z; c.getContext('2d').drawImage(i, 0, 0, c.width, c.height); flat[k] = c } }
+  return { flat, size: k => S[k], svg: k => wrap(...S[k]).replace(/ width="\d+" height="\d+"/, ' aria-hidden="true"') } })();

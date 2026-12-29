@@ -4,4 +4,5 @@ A private browser game on sheet 35. `sim.js` is the rules (plain, runs in node; 
 friendly building names, `art.js` the figures (SVG), `game.js` the page. `buildings.json` is made by `tools/prep.py` from the exported
 GeoJSON, turned back into feet on the sheet; `sheet.webp` is the scan, scaled down.
 After a new export: copy it to `../browser-map/buildings.json`, rerun `uv run python web/simasbury/tools/prep.py` and republish `buildings.json`. `node tools/rules.js press` plays 72 test games.
+`tools/play.js` (mouse) and `tools/touch.js` (four phone sizes) play the real page and need Playwright.
 Fires, values and treasures are invented; footprints, materials, uses, hydrants and the lake are from the sheet.
