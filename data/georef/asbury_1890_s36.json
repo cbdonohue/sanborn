@@ -1,0 +1,208 @@
+{
+ "sheet": "asbury_1890_s36.tif",
+ "crs": "EPSG:4326",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "model": "affine",
+ "px_to_lonlat": [
+  [
+   1.249402658889128e-07,
+   4.4457478078104087e-07,
+   -74.01298590785267
+  ],
+  [
+   3.410577424266795e-07,
+   -9.754282050474323e-08,
+   40.21710119323081
+  ]
+ ],
+ "start": "points set by hand",
+ "px_per_ft": [
+  7.727,
+  7.766
+ ],
+ "bearing_of_right_deg": 15.69,
+ "streets": {
+  "Bangs Avenue": {
+   "samples": 42,
+   "mean_off_ft": 1.2
+  },
+  "Emory Street": {
+   "samples": 38,
+   "mean_off_ft": 0.0
+  },
+  "Summerfield Avenue": {
+   "samples": 68,
+   "mean_off_ft": -1.3
+  },
+  "Bond Street": {
+   "samples": 39,
+   "mean_off_ft": 0.2
+  },
+  "Monroe Avenue": {
+   "samples": 65,
+   "mean_off_ft": 0.7
+  }
+ },
+ "rms_ft": 1.9,
+ "check_against_todays_buildings": {
+  "places": 269,
+  "median_ft": 4.2,
+  "p80_ft": 8.9
+ },
+ "control_points": [
+  {
+   "px": [
+    1000.0,
+    2775.0
+   ],
+   "lonlat": [
+    -74.0116272,
+    40.2171726
+   ],
+   "streets": [
+    "Bangs Avenue",
+    "Bond Street"
+   ],
+   "source": "hand",
+   "off_ft": 0.4
+  },
+  {
+   "px": [
+    7428.0,
+    6245.0
+   ],
+   "lonlat": [
+    -74.0092859,
+    40.219026
+   ],
+   "streets": [
+    "Emory Street",
+    "Sewall Avenue"
+   ],
+   "source": "hand",
+   "off_ft": 1.3
+  },
+  {
+   "px": [
+    3150.0,
+    6245.0
+   ],
+   "lonlat": [
+    -74.009812,
+    40.2175688
+   ],
+   "streets": [
+    "Emory Street",
+    "Summerfield Avenue"
+   ],
+   "source": "hand",
+   "off_ft": 1.4
+  },
+  {
+   "px": [
+    5265.0,
+    2745.0
+   ],
+   "lonlat": [
+    -74.011104,
+    40.2186299
+   ],
+   "streets": [
+    "Bond Street",
+    "Monroe Avenue"
+   ],
+   "source": "hand",
+   "off_ft": 1.1
+  },
+  {
+   "px": [
+    1003.2,
+    6254.2
+   ],
+   "streets": [
+    "Bangs Avenue",
+    "Emory Street"
+   ],
+   "lonlat": [
+    -74.0100801,
+    40.2168333
+   ],
+   "source": "fitted street edges"
+  },
+  {
+   "px": [
+    1002.8,
+    2774.4
+   ],
+   "streets": [
+    "Bangs Avenue",
+    "Bond Street"
+   ],
+   "lonlat": [
+    -74.0116272,
+    40.2171726
+   ],
+   "source": "fitted street edges"
+  },
+  {
+   "px": [
+    5305.1,
+    6234.7
+   ],
+   "streets": [
+    "Emory Street",
+    "Monroe Avenue"
+   ],
+   "lonlat": [
+    -74.0095513,
+    40.2183024
+   ],
+   "source": "fitted street edges"
+  },
+  {
+   "px": [
+    3159.0,
+    6251.4
+   ],
+   "streets": [
+    "Emory Street",
+    "Summerfield Avenue"
+   ],
+   "lonlat": [
+    -74.009812,
+    40.2175688
+   ],
+   "source": "fitted street edges"
+  },
+  {
+   "px": [
+    3131.8,
+    2762.2
+   ],
+   "streets": [
+    "Bond Street",
+    "Summerfield Avenue"
+   ],
+   "lonlat": [
+    -74.0113666,
+    40.2178999
+   ],
+   "source": "fitted street edges"
+  },
+  {
+   "px": [
+    5269.4,
+    2752.2
+   ],
+   "streets": [
+    "Bond Street",
+    "Monroe Avenue"
+   ],
+   "lonlat": [
+    -74.011104,
+    40.2186299
+   ],
+   "source": "fitted street edges"
+  }
+ ]
+}
