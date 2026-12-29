@@ -1,13 +1,17 @@
-"""Remake ../buildings.json from ../../browser-map/. Give the original scan as an argument to remake ../sheet.webp too."""
+# /// script
+# requires-python = ">=3.12"
+# dependencies = ["pillow", "shapely"]
+# ///
+"""Remake ../buildings.json from source/. Give the original scan as an argument to remake ../sheet.webp too."""
 import json,math,sys
 from pathlib import Path
 from PIL import Image,ImageDraw
 Image.MAX_IMAGE_PIXELS=None
 from shapely.geometry import Polygon,shape
 from shapely.ops import transform
-out=str(Path(__file__).resolve().parents[1])+'/';r=str(Path(__file__).resolve().parents[2]/'browser-map')+'/'
-d=json.load(open(r+'buildings.json'));t=json.load(open(r+'today.json'))
-W,H=Image.open(r+'sheet.webp').size;(s,w),(n,e)=t['sheet'];a,b,c,dd,ee,f=t['toImage']
+out=str(Path(__file__).resolve().parents[1])+'/';r=str(Path(__file__).resolve().parent/'source')+'/'
+d=json.load(open(r+'asbury_1890_s35.geojson'));t=json.load(open(r+'placement.json'))
+W,H=t['size'];(s,w),(n,e)=t['sheet'];a,b,c,dd,ee,f=t['toImage']
 def merc(y):return math.log(math.tan(math.pi/4+math.radians(y)/2))
 def inv(lon,lat):
   X=(lon-w)/(e-w)*W;Y=(merc(n)-merc(lat))/(merc(n)-merc(s))*H

@@ -2,11 +2,13 @@
 
 Turns a Sanborn fire insurance sheet into GIS data, one stage at a time.
 The stages are `segment`, `read`, `review`, `georef` and `export`.
-Built and tested on sheet 35 of the 1890 Asbury Park, New Jersey volume (335 buildings).
+Run so far on sheets 35 (335 buildings) and 36 (307) of the 1890 Asbury Park, New Jersey volume.
+It was built and scored on sheet 35.
 
-The scan is not in this repository. Get sheet 35 from
-[Princeton University Library](http://arks.princeton.edu/ark:/88435/bn9998323)
-([all Asbury Park sheets](https://static-prod.lib.princeton.edu/sc/aids/sanborn/monmouth/asbury-park.html)).
+The scans are not in this repository. Princeton University Library has
+[sheet 35](http://arks.princeton.edu/ark:/88435/bn9998323),
+[sheet 36](http://arks.princeton.edu/ark:/88435/6q182m635) and
+[the other Asbury Park sheets](https://static-prod.lib.princeton.edu/sc/aids/sanborn/monmouth/asbury-park.html).
 
     uv sync
     # put the scan at data/raw/asbury_1890_s35.tif
@@ -37,12 +39,24 @@ The scan is not in this repository. Get sheet 35 from
 | data/overlay/ | The overlay PNG from the latest run |
 | data/truth/ | Hand labels for blocks 2 and 6. `verified: false` means a draft |
 | data/label/ | The label-correcting page |
-| results/ | A saved run on sheet 35: the readings, and the exported GeoJSON and GeoPackage. No hand corrections yet |
-| web/browser-map/ | Browser map of the results over today's streets |
-| web/simasbury/ | SimAsbury 1890, a fire-chief game on the same buildings |
+| results/ | Saved results for sheets 35 and 36, see below |
+| web/browser-map/ | Browser map of both sheets over today's streets |
+| web/simasbury/ | SimAsbury 1890, a fire-chief game on sheet 35. It still has the addresses from before the corrections |
 
 To open the map or the game, run `python3 -m http.server -d web 8000` and go to
-http://localhost:8000/browser-map/ or http://localhost:8000/simasbury/.
+http://localhost:8000/browser-map/site/ or http://localhost:8000/simasbury/.
+
+## Saved results
+
+`results/` has the GeoJSON and GeoPackage exports of both sheets with corrections applied: 9 on
+sheet 35 and 31 on sheet 36. Claude entered them at the owner's request after comparing the readings with the
+scans, so here `human` and `checked` do not mean that a person looked. The other readings are
+uncorrected and some are wrong. `asbury_1890_s35_read.json` is the model's first answer for
+sheet 35, without corrections.
+
+The correction files themselves (`data/corrections/`) are not in this repository. They are only on the
+computer where the review page runs, so an export made from a fresh clone will not have them.
+Sheet 36's map area and hand-set points are not here either.
 
 ## Reading
 
@@ -52,6 +66,15 @@ the high estimate, or at `--max-cost`. Leave out `--blocks` for the full sheet.
     ant auth login   # or set ANTHROPIC_API_KEY, ant CLI: https://platform.claude.com/docs/en/cli-sdks-libraries/cli/quickstart
 
 The key can also go in a `.env` file here, which git ignores: `uv run --env-file .env sanborn read ...`
+
+House numbers often stand at the street, outside the usual crop. `--addresses` adds a second,
+wider look for houses and shops with no number, and for numbers that do not fit their
+neighbors. It costs extra, is part of the estimate, and leaves numbers you set alone. If the
+two looks disagree, the second one is kept with confidence 0.5, so it shows up for review.
+The first answer stays in data/read/ as `address_first_look`.
+
+After `segment` runs again, run `read` again too. Buildings whose outline did not change
+come from the cache for free.
 
 For a local model, install Ollama, pull a vision model, name it in config/reader.yaml
 and add `--reader local`.
@@ -108,4 +131,5 @@ corrections or a new placement.
 
 What counts as one building: one fill material bounded by solid ink. A solid
 line divides, a dashed line does not. Porches with a dashed edge join their
-building. A stable's X does not divide it. Coordinates are sheet pixels, y down.
+building. A stable's X does not divide it, and one X over
+several rooms makes them one stable. Lettering never divides. Coordinates are sheet pixels, y down.

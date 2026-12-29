@@ -9,6 +9,7 @@ import cv2
 import numpy as np
 from scipy import ndimage as ndi
 from shapely.geometry import Polygon
+from skimage.morphology import skeletonize
 
 
 def to_lab(rgb):
@@ -144,6 +145,144 @@ def merge_x(lab, area, nb, groups, material, near=30):
                         groups.join(j, i)
 
 
+def on_line(mask, a, b):
+    """Share of the straight line from a to b that lies on the mask."""
+    n = max(int(np.hypot(*(b - a))), 2)
+    xy = np.round(a + (b - a) * np.linspace(0, 1, n)[:, None]).astype(int)
+    xy = np.clip(xy, 0, [mask.shape[1] - 1, mask.shape[0] - 1])
+    return mask[xy[:, 1], xy[:, 0]].mean()
+
+
+def strokes(ink, wide):
+    """Straight pen strokes, each as its two ends. Crossings and small gaps do not end one."""
+    found = cv2.HoughLinesP(skeletonize(ink).astype(np.uint8), 1, np.pi / 360, 20,
+                            minLineLength=22, maxLineGap=6)
+    if found is None:
+        return np.zeros((0, 2, 2))
+    out = found.reshape(-1, 2, 2).astype(float)
+    for _ in range(4):                  # the longer pieces of round one point more truly
+        left, out = sorted(out, key=lambda e: -np.hypot(*(e[1] - e[0]))), []
+        while left:
+            pts, more = left.pop(0), True
+            while more:
+                o = pts.mean(0)
+                d = np.linalg.svd(pts - o)[2][0]
+                t = (pts - o) @ d
+                lo, hi, more, rest = t.min(), t.max(), False, []
+                for e in left:
+                    u, off = (e - o) @ d, np.abs((e - o) @ [-d[1], d[0]])
+                    if off.max() < 7 and u.min() < hi + 30 and u.max() > lo - 30:
+                        pts, more = np.vstack([pts, e]), True
+                    else:
+                        rest.append(e)
+                left = rest
+            ends = []
+            for tip, way in ((o + d * lo, -d), (o + d * hi, d)):     # on to where the ink stops
+                for _ in range(16):
+                    x, y = np.round(tip + way).astype(int)
+                    if not (0 <= x < ink.shape[1] and 0 <= y < ink.shape[0] and wide[y, x]):
+                        break
+                    tip = tip + way
+                ends.append(tip)
+            out.append(np.array(ends))
+    return np.array(out)
+
+
+def crosses(ink, least):
+    """Corners (4 x 2) of the walled rectangles that have both diagonals drawn."""
+    wide = cv2.dilate(ink.astype(np.uint8), np.ones((3, 3), np.uint8)) > 0
+    walls = cv2.dilate(ink.astype(np.uint8), np.ones((11, 11), np.uint8)) > 0
+    lines, out = [], []
+    for a, b in strokes(ink, wide):
+        size = np.hypot(*(b - a))
+        if size >= least:
+            lines.append((a, (b - a) / size, size))
+    for i, (a, d, la) in enumerate(lines):
+        for b, e, lb in lines[:i]:
+            turn = d[0] * e[1] - d[1] * e[0]
+            if abs(turn) < 0.26:                    # under 15 degrees apart
+                continue
+            g = b - a
+            u, v = (g[0] * e[1] - g[1] * e[0]) / turn, (g[0] * d[1] - g[1] * d[0]) / turn
+            arms = np.array([u, la - u, v, lb - v])
+            if arms.min() < 0.15 * arms.max():      # they do not cross
+                continue
+            best = (0, None)
+            # the halves are equal, but a stroke can run into a wall or fade out early
+            for h in np.arange(0.94 * np.sort(arms)[1], 1.03 * arms.max(), 4):
+                quad = a + d * u + h * np.array([d, e, -d, -e])
+                side = np.hypot(*(quad - np.roll(quad, 1, 0)).T).min()
+                if 2 * h < least or side < 35 or min(
+                        on_line(wide, quad[k], quad[k + 2]) for k in (0, 1)) < 0.88:
+                    continue
+                got = sorted(on_line(walls, quad[k], quad[(k + 1) % 4]) for k in range(4))
+                # one side may be dashed; two may be faint where both strokes end at the corners
+                ends = 0.75 if arms.min() > 0.9 * arms.max() and 2 * h > 3 * least else 0.88
+                if got[1] > ends and got[0] > 0.5 and sum(got) > best[0]:
+                    best = (sum(got), quad)
+            if best[1] is not None:
+                out.append(best[1])
+    return out
+
+
+def merge_crossed(lab, ink, groups, material, p):
+    """One X marks one stable, also when walls or a second X run through it."""
+    k = np.ones((3, 3), np.uint8)
+    blobs = cv2.connectedComponents(cv2.dilate((lab > 0).astype(np.uint8), k))[1]
+    for b, s in enumerate(ndi.find_objects(blobs), 1):
+        here = blobs[s] == b
+        if here.sum() < 2000 or len(np.unique(lab[s][here])) < 4:
+            continue
+        for quad in crosses(ink[s] & here, p["x_min_px"]):
+            m = np.zeros(here.shape, np.uint8)
+            cv2.fillConvexPoly(m, np.round(cv2.convexHull(quad.astype(np.float32))).astype(np.int32), 1)
+            inside = np.bincount(lab[s][m > 0], minlength=len(material))
+            whole = np.bincount(lab[s].ravel(), minlength=len(material))
+            inside[0] = 0
+            if inside.sum() < 0.8 * m.sum():
+                continue
+            main = material[inside.argmax()]
+            who = [i for i in np.flatnonzero(inside) if material[i] == main and
+                   (inside[i] > 0.6 * whole[i] or inside[i] > 0.12 * m.sum())]
+            for i in who[1:]:
+                groups.join(int(i), int(who[0]))
+
+
+def straight_walls(ink, length):
+    """Ink that is part of a straight solid stroke at least this long. Lettering is not."""
+    ink, out = cv2.morphologyEx(ink.astype(np.uint8), cv2.MORPH_CLOSE, np.ones((3, 3))), 0
+    r = length // 2
+    for t in np.arange(0, 180, 7.5):
+        k = np.zeros((2 * r + 1,) * 2, np.uint8)
+        d = r * np.array([np.cos(np.radians(t)), np.sin(np.radians(t))])
+        a, b = np.round(r - d).astype(int), np.round(r + d).astype(int)
+        cv2.line(k, tuple(map(int, a)), tuple(map(int, b)), 1)
+        out = out | cv2.morphologyEx(ink, cv2.MORPH_OPEN, k)
+    return out > 0
+
+
+def merge_lettering(lab, ink, n, groups, material, p):
+    """Lettering that runs from wall to wall is no wall: join what it cuts apart."""
+    boxes = ndi.find_objects(lab, n)
+    for (a, b), c in contacts(lab, n).items():
+        if material[a] != material[b] or c < p["letter_min_px"]:
+            continue
+        s = tuple(slice(max(min(u.start, v.start) - 5, 0), max(u.stop, v.stop) + 5)
+                  for u, v in zip(boxes[a - 1], boxes[b - 1]))
+        k = np.ones((3, 3), np.uint8)
+        A, B = ((lab[s] == i).astype(np.uint8) for i in (a, b))
+        edge = (cv2.dilate(A, k) & B) > 0
+        ys, xs = np.nonzero(edge)
+        t = p["wall_min_px"]
+        t = tuple(slice(max(v.min() - t, 0), v.max() + t) for v in (ys, xs))
+        # a wall runs on: ask for longer strokes where the pieces meet along more
+        least = min(max(np.ptp(xs), np.ptp(ys)) / 2, 62)
+        wall = cv2.dilate(straight_walls(ink[s][t], int(max(least, p["wall_min_px"]))).astype(np.uint8),
+                          np.ones((5, 5), np.uint8)) > 0
+        if wall[edge[t]].mean() < p["wall_min_share"]:
+            groups.join(a, b)
+
+
 def outer_ink(mask, ink, others):
     """Share of a piece's outward-facing edge that has ink on it."""
     k = np.ones((3, 3), np.uint8)
@@ -182,6 +321,7 @@ def segment(rgb, cfg):
     area = np.bincount(lab.ravel(), minlength=n + 1)
     groups = Groups(n + 1)
     merge_x(lab, area, neighbours(contacts(lab, n)), groups, material)
+    merge_crossed(lab, ink, groups, material, p)
     lab = relabel(lab, groups, n)
 
     # 2. letter holes, stair treads: smallest first, into the neighbour touched most
@@ -216,6 +356,10 @@ def segment(rgb, cfg):
         if (new == lab).all():
             break
         lab = new
+
+    groups = Groups(n + 1)
+    merge_lettering(lab, ink, n, groups, material, p)
+    lab = relabel(lab, groups, n)
 
     # 3. dashed porches join a neighbour; color without an outline is a stain
     area = np.bincount(lab.ravel(), minlength=n + 1)

@@ -171,3 +171,14 @@ def test_two_pages_do_not_overwrite_each_other(opened):
         two.do("save", {"id": "s-0002", "values": VALUES | {"address": "22"}})
     two.do("save", {"id": "s-0002", "values": VALUES | {"address": "22"}})
     assert [f["properties"]["address"] for f in opened(machine(A, C)).feats] == ["11", "22"]
+
+
+def test_a_number_on_the_wrong_side_of_the_street_is_flagged():
+    def number(ring, n, i):
+        return review_view(machine(ring, start=i, address=n, address_confidence=0.9)[0])
+    from sanborn.review import machine_view as review_view
+    row = [box(0, y, 100, y + 60) for y in (0, 150, 300)]
+    ok = [number(r, n, i) for i, (r, n) in enumerate(zip(row, ("517", "515", "513")), 1)]
+    assert flags(ok) == {}
+    bad = ok[:2] + [number(row[2], "518", 3)]
+    assert [t for _, t in flags(bad)["s-0003"]] == ["Street number 518 is even, its neighbors are not"]

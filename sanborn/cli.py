@@ -1,6 +1,7 @@
 """sanborn <command> SHEET. Each stage reads and writes files under data/."""
 import argparse
 import base64
+import copy
 import hashlib
 import io
 import json
@@ -96,6 +97,34 @@ def read_overlay(rgb, feats, path):
     cv2.imwrite(str(path), cv2.cvtColor(small, cv2.COLOR_RGB2BGR))
 
 
+def crop_all(rgb, feats, cfg):
+    """({id: png}, {id: size}, {id: where on the sheet})"""
+    jobs, sizes, where = {}, {}, {}
+    for f in feats:
+        i = f["properties"]["id"]
+        img, bbox, deg = read.crop_building(rgb, f["geometry"]["coordinates"][0], cfg)
+        jobs[i], sizes[i], where[i] = read.to_png(img), (img.shape[1], img.shape[0]), (bbox, deg)
+    return jobs, sizes, where
+
+
+def second_look(stem, feats):
+    """Which buildings need a wider look for the street number. A number you set stays."""
+    saved = review.load_corrections(f"data/corrections/{stem}.json")
+    now = {f["properties"]["id"]: f["properties"] for f in review.apply(feats, saved)[0]}
+    odd = review.odd_numbers([review.machine_view(f) for f in feats])
+    return [f for f in feats if (p := f["properties"])["id"] in now
+            and now[p["id"]]["address_model"] != "human"
+            and read.wants_second_look(p, p["id"] in odd)]
+
+
+def cost_so_far(path, spent):
+    """A run that sends nothing keeps the cost of the one that paid for the answers."""
+    old = json.loads(path.read_text()) if path.exists() else {}
+    last = old.get("run_cost_usd", 0)
+    return {"run_cost_usd": round(spent, 4) if spent else last,
+            "total_cost_usd": round(old.get("total_cost_usd", last) + spent, 4)}
+
+
 def cmd_read(a):
     src = Path(a.sheet)
     seg = json.loads(Path(f"data/segment/{src.stem}.json").read_text())
@@ -111,32 +140,69 @@ def cmd_read(a):
     rgb = load_rgb(src)
     crops = Path("data/crops") / src.stem
     crops.mkdir(parents=True, exist_ok=True)
-    jobs, sizes, where = {}, {}, {}
-    for f in feats:
-        i = f["properties"]["id"]
-        img, bbox, deg = read.crop_building(rgb, f["geometry"]["coordinates"][0], cfg["crop"])
-        jobs[i], sizes[i] = read.to_png(img), (img.shape[1], img.shape[0])
-        where[i] = {"crop_bbox_px": bbox, "crop_turn_deg": deg}
-        (crops / f"{i}.png").write_bytes(jobs[i])
+    jobs, sizes, where = crop_all(rgb, feats, cfg["crop"])
+    for i, png in jobs.items():
+        (crops / f"{i}.png").write_bytes(png)
     cache = Path("data/read/cache")
-    new = [i for i in jobs if not (cache / f"{read.cache_key(reader, jobs[i])}.json").exists()]
-    low, high = reader.estimate([sizes[i] for i in new])
-    print(f"{len(jobs)} buildings, {len(new)} not read yet, with {reader.model}")
+    known = lambda r, png: (cache / f"{read.cache_key(r, png)}.json").exists()
+    fresh = {i: png for i, png in jobs.items() if not known(reader, png)}
+
+    def collect(recs):
+        out = []
+        for f in feats:
+            i = f["properties"]["id"]
+            if i in recs:
+                f = copy.deepcopy(f)
+                f["properties"] |= {"crop_bbox_px": where[i][0], "crop_turn_deg": where[i][1]} | recs[i]
+                out.append(f)
+        return out
+
+    def wide(out):
+        """The crops for the second look at street numbers."""
+        look = second_look(src.stem, out)
+        return look, *crop_all(rgb, look, cfg["address_crop"])
+
+    low, high = reader.estimate([sizes[i] for i in fresh])
+    print(f"{len(jobs)} buildings, {len(fresh)} not read yet, with {reader.model}")
     print(f"Estimated cost: ${low:.2f} to ${high:.2f}. Crops are in {crops}")
-    if new and not a.yes:
+    second, new2 = read.make_reader(cfg, a.reader or cfg["default"], address_only=True), {}
+    if a.addresses:
+        old = read.run(reader, {i: p for i, p in jobs.items() if i not in fresh}, cache, 0, 1)[0]
+        _, jobs2, sizes2, _ = wide(collect(old))
+        new2 = {i: p for i, p in jobs2.items() if not known(second, p)}
+        low2, high2 = second.estimate([sizes2[i] for i in new2])
+        # a building not read yet may turn out to need a second look too
+        each = second.estimate([(1000, 1000)])[1]
+        high2 += each * len(fresh)
+        low, high = low + low2, high + high2
+        print(f"Second look at street numbers: {len(new2)} buildings"
+              + (f", and up to {len(fresh)} of the unread ones" if fresh else "")
+              + f", ${low2:.2f} to ${high2:.2f}\nTogether: ${low:.2f} to ${high:.2f}")
+        for i, png in jobs2.items():
+            (crops / f"{i}_address.png").write_bytes(png)
+    if (fresh or new2) and not a.yes:
         print("Nothing was sent. Add --yes to run it.")
         return
     limit = a.max_cost if a.max_cost is not None else high
     recs, spent, stop = read.run(reader, jobs, cache, limit, cfg["workers"])
-    out = []
-    for f in feats:
-        i = f["properties"]["id"]
-        if i in recs:
-            f["properties"] |= where[i] | recs[i]
-            out.append(f)
+    out = collect(recs)
+    look, jobs2, _, where2 = wide(out)
+    if not (a.addresses and a.yes):       # answers paid for earlier still count
+        jobs2 = {i: p for i, p in jobs2.items() if known(second, p)}
+    if jobs2 and not stop:
+        # a spent-up budget is 0 left, and 0 would mean no limit
+        got, more, stop = read.run(second, jobs2, cache, max(limit - spent, 1e-6), cfg["workers"])
+        spent += more
+        for f in look:
+            p = f["properties"]
+            if (r := got.get(p["id"])) and not r["read_error"]:
+                read.take_second_look(p, r, where2[p["id"]][0])
+        n = [f["properties"] for f in look if "address_crop_bbox_px" in f["properties"]]
+        print(f"Second look: {len(n)} buildings, {sum(p['address_first_look'] is None and p['address'] is not None for p in n)}"
+              f" numbers found, {sum(p['address_first_look'] not in (None, p['address']) for p in n)} changed")
     dst = Path("data/read") / f"{src.stem}.json"
     dst.write_text(json.dumps({"type": "FeatureCollection", "segment_key": seg["cache_key"],
-                               "run_cost_usd": round(spent, 4),
+                               **cost_so_far(dst, spent),
                                "units": "sheet pixels, y down", "features": out}))
     failed = [f["properties"]["id"] for f in out if f["properties"]["read_error"]]
     print(f"Read {len(out) - len(failed)} of {len(jobs)}, spent about ${spent:.2f}\n{dst}")
@@ -333,6 +399,8 @@ def main():
     p.add_argument("sheet")
     p.add_argument("--blocks", type=int, nargs="+", help="only these labelled blocks")
     p.add_argument("--reader", help="a name from config/reader.yaml")
+    p.add_argument("--addresses", action="store_true",
+                   help="also look again, wider, for missing or odd street numbers")
     p.add_argument("--yes", action="store_true", help="run it; without this, only estimate")
     p.add_argument("--max-cost", type=float, help="stop at this many USD (default: the"
                    " high estimate)")

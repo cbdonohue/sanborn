@@ -18,6 +18,10 @@ crop:
   margin_px: 130               # about 16 ft: wide enough for street numbers
   scale: 2                     # enlarge small lettering
   max_edge_px: 1568
+address_crop:                  # second look at the street number: --addresses
+  margin_px: 260               # to the street line and the number beyond it
+  scale: 2
+  max_edge_px: 1568
 workers: 4
 prompt: |
   This is a crop from an 1890 Sanborn fire insurance map. Read ONLY the building
@@ -46,3 +50,23 @@ prompt: |
   Never guess. If a value is missing, cut off or unreadable, return null for it and
   for its confidence. A blank building with no lettering has a null use. Many
   buildings have only a story digit.
+address_prompt: |
+  This is a crop from an 1890 Sanborn fire insurance map. One building is outlined in
+  magenta. Find its street number. Numbers are small, handwritten and usually stand at the
+  street edge of the block, straight in front of the building, often beyond the long
+  line that marks the edge of the block. They may run sideways or upside down.
+
+  Return the number or numbers of the outlined building, digits only, such as "615" or
+  "202; 204", with 1/2 kept as in "220 1/2", and your confidence from 0 to 1.
+
+  - Pick the number level with this building. The numbers above and below it, or to its
+    left and right, belong to its neighbors.
+  - A number next to another building, a block number, a street width such as 75', a
+    pipe size such as 4" W.P. and the story digits inside buildings are not addresses.
+  - 1 and 7 look alike here: the 7 has a clear bar at the top, the 1 at most a short
+    flag. Compare with the other numbers in the picture to see how each digit is drawn.
+  - One side of a street has either odd or even numbers, in order. Use that to check what
+    you see, never to fill in a digit you cannot see.
+
+  Never guess. If no number is level with this building, or any digit is unreadable or
+  cut off by the edge of the picture, return null for both.

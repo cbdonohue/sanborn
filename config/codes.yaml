@@ -35,4 +35,8 @@ segment:
   porch_max_ink: 0.955       # ink coverage of the outer edge; dashed is lower
   stain_max_ink: 0.03        # color with hardly any ink in or around it is a stain
   fringe_px: 14              # paint outside the outline, thinner than this, is dropped
+  x_min_px: 60               # shortest diagonal of a stable's X; the roof mark x is smaller
+  wall_min_px: 45            # a straight stroke this long is a wall, a shorter one lettering
+  wall_min_share: 0.43       # a line with less wall in it than this does not divide
+  letter_min_px: 25          # leave shorter contacts alone
   simplify_px: 3

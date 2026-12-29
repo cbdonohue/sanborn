@@ -94,3 +94,34 @@ def test_crop_is_squared_up(deg):
     cfg = {"margin_px": 50, "scale": 1, "max_edge_px": 1568}
     img, _, _ = read.crop_building(np.full((900, 900, 3), 255, np.uint8), box, cfg)
     assert img.shape[:2] == (180, 300)
+
+
+def test_second_look_takes_only_the_address(server, tmp_path):
+    server.reply = 200, message(text=json.dumps({"address": "615", "address_confidence": 0.9}))
+    r = read.ClaudeReader(CFG, "p", anthropic.Anthropic(
+        api_key="test", base_url=server.url, max_retries=0), read.AddressReading)
+    assert read.cache_key(r, b"1") != read.cache_key(claude(server.url), b"1")
+    rec = read.run(r, {"a": b"1"}, tmp_path, 1)[0]["a"]
+    assert rec["address"] == "615" and "use" not in rec
+    p = {"use": "dwelling", "address": None, "address_confidence": None, "read_model": "m"}
+    assert read.wants_second_look(p, False)
+    assert not read.wants_second_look(p | {"use": "stable"}, False)
+    assert not read.wants_second_look(p | {"address": "613"}, False)
+    read.take_second_look(p, rec, [0, 0, 9, 9])
+    assert (p["address"], p["address_confidence"], p["use"]) == ("615", 0.9, "dwelling")
+    # two answers that differ, or no answer the second time: back to the review list
+    q = {"address": "675", "address_confidence": 0.95}
+    read.take_second_look(q, rec, [0, 0, 9, 9])
+    assert (q["address"], q["address_confidence"], q["address_first_look"]) == ("615", 0.5, "675")
+    q = {"address": "675", "address_confidence": 0.95}
+    read.take_second_look(q, {"address": None, "address_confidence": None}, [0, 0, 9, 9])
+    assert (q["address"], q["address_confidence"]) == ("675", 0.5)
+
+
+def test_a_run_from_saved_answers_keeps_the_cost(tmp_path):
+    from sanborn.cli import cost_so_far
+    path = tmp_path / "s.json"
+    assert cost_so_far(path, 1.5) == {"run_cost_usd": 1.5, "total_cost_usd": 1.5}
+    path.write_text('{"run_cost_usd": 3.9}')            # written before there was a total
+    assert cost_so_far(path, 0) == {"run_cost_usd": 3.9, "total_cost_usd": 3.9}
+    assert cost_so_far(path, 2) == {"run_cost_usd": 2, "total_cost_usd": 5.9}

@@ -7,6 +7,7 @@ import base64
 import hashlib
 import json
 import math
+import re
 import threading
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -31,9 +32,16 @@ class Reading(BaseModel):
     address_confidence: float | None
 
 
+class AddressReading(BaseModel):
+    """The second look: only the street number, in a wider crop."""
+    model_config = ConfigDict(extra="forbid")
+    address: str | None
+    address_confidence: float | None
+
+
 @dataclass
 class Reply:
-    reading: Reading | None      # None: no usable answer, never a guess
+    reading: BaseModel | None      # None: no usable answer, never a guess
     model: str                   # the model that actually answered
     cost: float = 0.0
     error: str | None = None
@@ -88,8 +96,8 @@ def to_png(img):
 # ---------------------------------------------------------------- readers
 
 class ClaudeReader:
-    def __init__(self, cfg, prompt, client=None):
-        self.model, self.prompt, self.cfg = cfg["model"], prompt, cfg
+    def __init__(self, cfg, prompt, client=None, schema=Reading):
+        self.model, self.prompt, self.cfg, self.schema = cfg["model"], prompt, cfg, schema
         self._client = client
 
     @property
@@ -116,7 +124,7 @@ class ClaudeReader:
         try:
             r = self.client.messages.parse(
                 model=self.model, max_tokens=4000,
-                output_config={"effort": self.cfg["effort"]}, output_format=Reading,
+                output_config={"effort": self.cfg["effort"]}, output_format=self.schema,
                 messages=[{"role": "user", "content": [
                     {"type": "image", "source": {
                         "type": "base64", "media_type": "image/png",
@@ -133,15 +141,15 @@ class ClaudeReader:
 
 
 class OllamaReader:
-    def __init__(self, cfg, prompt):
-        self.model, self.url, self.prompt = cfg["model"], cfg["url"], prompt
+    def __init__(self, cfg, prompt, schema=Reading):
+        self.model, self.url, self.prompt, self.schema = cfg["model"], cfg["url"], prompt, schema
 
     def estimate(self, sizes):
         return 0.0, 0.0
 
     def read(self, png):
         body = {"model": self.model, "stream": False, "options": {"temperature": 0},
-                "format": Reading.model_json_schema(),
+                "format": self.schema.model_json_schema(),
                 "messages": [{"role": "user", "content": self.prompt,
                               "images": [base64.b64encode(png).decode()]}]}
         req = urllib.request.Request(self.url + "/api/chat", json.dumps(body).encode(),
@@ -152,7 +160,7 @@ class OllamaReader:
         except OSError as e:
             raise StopRun(f"Ollama at {self.url}: {e}") from e
         try:
-            return Reply(Reading.model_validate_json(text), self.model)
+            return Reply(self.schema.model_validate_json(text), self.model)
         except ValidationError as e:
             return Reply(None, self.model, error=f"bad answer: {e}"[:200])
 
@@ -160,24 +168,50 @@ class OllamaReader:
 READERS = {"claude": ClaudeReader, "ollama": OllamaReader}
 
 
-def make_reader(cfg, name):
+def make_reader(cfg, name, address_only=False):
     r = cfg["readers"][name]
+    if address_only:
+        return READERS[r["kind"]](r, cfg["address_prompt"], schema=AddressReading)
     return READERS[r["kind"]](r, cfg["prompt"])
 
 
 # ---------------------------------------------------------------- running
 
+def wants_second_look(p, odd):
+    """A house or shop with no number read, or a number that does not fit the neighbors.
+    Stables and sheds have theirs printed close by, so the first crop shows it."""
+    if p.get("read_error") or p.get("read_model") is None:
+        return False
+    if p["address"] is not None:
+        return odd
+    return p["use"] is not None and not re.search(r"stable|shed|livery|carriage|kitchen", p["use"])
+
+
+def take_second_look(p, rec, bbox):
+    """Fold the wider reading into a building. Two answers that disagree go to review."""
+    old, new = p["address"], rec["address"]
+    p |= {"address_crop_bbox_px": bbox, "address_first_look": old}
+    if new is None:
+        if old is not None:
+            p["address_confidence"] = min(p["address_confidence"] or 0, 0.5)
+        return
+    p |= {"address": new, "address_confidence": rec["address_confidence"]}
+    if old is not None and old != new:
+        p["address_confidence"] = min(p["address_confidence"] or 0, 0.5)
+
+
 def cache_key(reader, png):
     """Same crop, prompt, answer format and model settings: same answer."""
     settings = json.dumps([getattr(reader, "cfg", {}).get("effort"), reader.model,
-                           reader.prompt, Reading.model_json_schema()])
+                           reader.prompt,
+                           getattr(reader, "schema", Reading).model_json_schema()])
     return hashlib.sha256(settings.encode() + png).hexdigest()[:20]
 
 
 def clean(reading):
     """Blank text and values without support become null."""
     out = {}
-    for f in FIELDS:
+    for f in (f for f in FIELDS if hasattr(reading, f)):
         v, c = getattr(reading, f), getattr(reading, f + "_confidence")
         if isinstance(v, str):
             v = v.strip() or None

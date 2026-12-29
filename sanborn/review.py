@@ -22,6 +22,7 @@ from .web import Refused, jpg, make_server
 
 ALL = ("material",) + FIELDS
 LOW = 0.8                 # below this a value goes in the queue
+SIDE_PX = 350             # houses this close are on the same side of the street
 NEAR_PX, NEAR_NO = 500, 12  # a street number should have a neighbor this close by
 
 
@@ -120,13 +121,21 @@ def flags(feats):
             continue
         x, y, own = spots[i]
         if p["address_model"] != "human":
-            around = [n for j, (a, b, ns) in enumerate(spots) for n in ns
-                      if j != i and abs(a - x) < NEAR_PX and abs(b - y) < NEAR_PX]
+            by_far = sorted((max(abs(a - x), abs(b - y)), ns)
+                            for j, (a, b, ns) in enumerate(spots) if ns and j != i)
+            around = [n for d, ns in by_far if d < NEAR_PX for n in ns] or \
+                [n for _, ns in by_far[:3] for n in ns]
             odd = [n for n in own if around and min(
                 abs(n - m) for m in around + [o for o in own if o != n]) > NEAR_NO]
             if odd:
                 why.append((0.0, f"Street number {', '.join(map(str, odd))} does not fit "
                                  "the numbers nearby"))
+            # one side of a street is all odd or all even
+            side = [{n % 2 for n in ns} for d, ns in by_far[:2] if d < SIDE_PX]
+            if own and not odd and len(side) == 2 and side[0] == side[1] and \
+                    len(side[0]) == 1 and not {n % 2 for n in own} & side[0]:
+                why.append((0.05, f"Street number {p['address']} is "
+                                  f"{'odd' if own[0] % 2 else 'even'}, its neighbors are not"))
         for k in ALL:
             c = p[k + "_confidence"]
             if p[k] is not None and c is not None and c < LOW:
@@ -138,6 +147,11 @@ def flags(feats):
         if why:
             out[p["id"]] = sorted(why)
     return out
+
+
+def odd_numbers(feats):
+    """Ids of the buildings whose street number does not fit its neighbors."""
+    return {i for i, why in flags(feats).items() if any(t.startswith("Street number") for _, t in why)}
 
 
 # ---------------------------------------------------------------- editing
