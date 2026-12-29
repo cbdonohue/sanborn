@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/raw/
+data/overlay/
+data/segment/
+data/label/
+data/crops/
+data/read/
+data/review/
+data/osm/
+data/mapsnap/work/
+data/georef/
+data/export/
+
+# Never commit keys
+.env
+.env.*
+*.pem
+*.key
+
+# The scans are large and belong to the library; the README links to them
+*.tif
+*.tiff

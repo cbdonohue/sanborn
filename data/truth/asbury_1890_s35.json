@@ -1,0 +1,5329 @@
+{
+ "type": "FeatureCollection",
+ "sheet": "asbury_1890_s35",
+ "crs_note": "sheet pixels, y down",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3325,
+       432
+      ],
+      [
+       3612,
+       432
+      ],
+      [
+       3612,
+       936
+      ],
+      [
+       3292,
+       936
+      ],
+      [
+       3292,
+       470
+      ],
+      [
+       3325,
+       432
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-01",
+    "block": 2,
+    "material": "brick",
+    "use": "d.g.; store; dwelling; insurance office; lodge rm.",
+    "stories": 3,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3612,
+       432
+      ],
+      [
+       3845,
+       432
+      ],
+      [
+       3845,
+       795
+      ],
+      [
+       3612,
+       795
+      ],
+      [
+       3612,
+       432
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-02",
+    "block": 2,
+    "material": "brick",
+    "use": "dwelling; insurance office",
+    "stories": 3,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3292,
+       936
+      ],
+      [
+       3613,
+       936
+      ],
+      [
+       3613,
+       1079
+      ],
+      [
+       3292,
+       1079
+      ],
+      [
+       3292,
+       936
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-03",
+    "block": 2,
+    "material": "brick",
+    "use": "store; lodge rm.",
+    "stories": 3,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3292,
+       1079
+      ],
+      [
+       3613,
+       1079
+      ],
+      [
+       3613,
+       1218
+      ],
+      [
+       3292,
+       1218
+      ],
+      [
+       3292,
+       1079
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-04",
+    "block": 2,
+    "material": "brick",
+    "use": "store; lodge rm.",
+    "stories": 3,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3845,
+       375
+      ],
+      [
+       4345,
+       375
+      ],
+      [
+       4345,
+       430
+      ],
+      [
+       4337,
+       430
+      ],
+      [
+       4337,
+       772
+      ],
+      [
+       4245,
+       772
+      ],
+      [
+       4245,
+       807
+      ],
+      [
+       3960,
+       807
+      ],
+      [
+       3960,
+       775
+      ],
+      [
+       3845,
+       775
+      ],
+      [
+       3845,
+       375
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-05",
+    "block": 2,
+    "material": "frame",
+    "use": "insurance office; drugs; stationery; music",
+    "stories": 3,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4347,
+       430
+      ],
+      [
+       4470,
+       430
+      ],
+      [
+       4470,
+       1003
+      ],
+      [
+       4347,
+       1003
+      ],
+      [
+       4347,
+       430
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-06",
+    "block": 2,
+    "material": "frame_special",
+    "use": "paints & hardware",
+    "stories": 3,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4347,
+       355
+      ],
+      [
+       4595,
+       355
+      ],
+      [
+       4595,
+       1005
+      ],
+      [
+       4470,
+       1005
+      ],
+      [
+       4470,
+       430
+      ],
+      [
+       4347,
+       430
+      ],
+      [
+       4347,
+       355
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-07",
+    "block": 2,
+    "material": "frame",
+    "use": "house furnishing",
+    "stories": 3,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4623,
+       375
+      ],
+      [
+       4817,
+       375
+      ],
+      [
+       4820,
+       820
+      ],
+      [
+       4855,
+       820
+      ],
+      [
+       4855,
+       1075
+      ],
+      [
+       4842,
+       1077
+      ],
+      [
+       4842,
+       1192
+      ],
+      [
+       4628,
+       1192
+      ],
+      [
+       4628,
+       1075
+      ],
+      [
+       4613,
+       1075
+      ],
+      [
+       4613,
+       820
+      ],
+      [
+       4627,
+       820
+      ],
+      [
+       4623,
+       375
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-08",
+    "block": 2,
+    "material": "frame",
+    "use": "store",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3728,
+       885
+      ],
+      [
+       3848,
+       885
+      ],
+      [
+       3848,
+       993
+      ],
+      [
+       3728,
+       993
+      ],
+      [
+       3728,
+       885
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-09",
+    "block": 2,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4263,
+       820
+      ],
+      [
+       4330,
+       820
+      ],
+      [
+       4330,
+       980
+      ],
+      [
+       4263,
+       980
+      ],
+      [
+       4263,
+       820
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-10",
+    "block": 2,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4285,
+       980
+      ],
+      [
+       4336,
+       980
+      ],
+      [
+       4336,
+       1082
+      ],
+      [
+       4285,
+       1082
+      ],
+      [
+       4285,
+       980
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-11",
+    "block": 2,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3914,
+       1153
+      ],
+      [
+       4075,
+       1153
+      ],
+      [
+       4075,
+       1297
+      ],
+      [
+       3914,
+       1297
+      ],
+      [
+       3914,
+       1153
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-12",
+    "block": 2,
+    "material": "frame",
+    "use": "stable",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4096,
+       1153
+      ],
+      [
+       4339,
+       1153
+      ],
+      [
+       4339,
+       1297
+      ],
+      [
+       4096,
+       1297
+      ],
+      [
+       4096,
+       1153
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-13",
+    "block": 2,
+    "material": "frame",
+    "use": "stable",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4438,
+       1117
+      ],
+      [
+       4612,
+       1117
+      ],
+      [
+       4612,
+       1298
+      ],
+      [
+       4438,
+       1298
+      ],
+      [
+       4438,
+       1117
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-14",
+    "block": 2,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3295,
+       1307
+      ],
+      [
+       3682,
+       1307
+      ],
+      [
+       3682,
+       1415
+      ],
+      [
+       3295,
+       1415
+      ],
+      [
+       3295,
+       1307
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-15",
+    "block": 2,
+    "material": "frame_special",
+    "use": "steam printing",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3682,
+       1307
+      ],
+      [
+       3752,
+       1307
+      ],
+      [
+       3752,
+       1415
+      ],
+      [
+       3682,
+       1415
+      ],
+      [
+       3682,
+       1307
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-16",
+    "block": 2,
+    "material": "frame_special",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3898,
+       1310
+      ],
+      [
+       3980,
+       1310
+      ],
+      [
+       3980,
+       1400
+      ],
+      [
+       3898,
+       1400
+      ],
+      [
+       3898,
+       1310
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-17",
+    "block": 2,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3993,
+       1310
+      ],
+      [
+       4098,
+       1310
+      ],
+      [
+       4098,
+       1400
+      ],
+      [
+       3993,
+       1400
+      ],
+      [
+       3993,
+       1310
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-18",
+    "block": 2,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4143,
+       1344
+      ],
+      [
+       4246,
+       1344
+      ],
+      [
+       4246,
+       1400
+      ],
+      [
+       4143,
+       1400
+      ],
+      [
+       4143,
+       1344
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-19",
+    "block": 2,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4246,
+       1342
+      ],
+      [
+       4855,
+       1342
+      ],
+      [
+       4855,
+       1477
+      ],
+      [
+       4246,
+       1477
+      ],
+      [
+       4246,
+       1342
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-20",
+    "block": 2,
+    "material": "frame_special",
+    "use": "steam printing",
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3297,
+       1415
+      ],
+      [
+       3797,
+       1415
+      ],
+      [
+       3797,
+       1513
+      ],
+      [
+       3297,
+       1513
+      ],
+      [
+       3297,
+       1415
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-21",
+    "block": 2,
+    "material": "frame",
+    "use": "store",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3297,
+       1513
+      ],
+      [
+       3463,
+       1513
+      ],
+      [
+       3463,
+       1583
+      ],
+      [
+       3297,
+       1583
+      ],
+      [
+       3297,
+       1513
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-22",
+    "block": 2,
+    "material": "frame",
+    "use": "insurance office",
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3297,
+       1583
+      ],
+      [
+       3683,
+       1583
+      ],
+      [
+       3683,
+       1670
+      ],
+      [
+       3627,
+       1670
+      ],
+      [
+       3627,
+       1705
+      ],
+      [
+       3297,
+       1705
+      ],
+      [
+       3297,
+       1583
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-23",
+    "block": 2,
+    "material": "frame",
+    "use": "bakery",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3627,
+       1670
+      ],
+      [
+       3683,
+       1670
+      ],
+      [
+       3683,
+       1705
+      ],
+      [
+       3627,
+       1705
+      ],
+      [
+       3627,
+       1670
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-24",
+    "block": 2,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3297,
+       1705
+      ],
+      [
+       3627,
+       1705
+      ],
+      [
+       3627,
+       1750
+      ],
+      [
+       3788,
+       1750
+      ],
+      [
+       3788,
+       1882
+      ],
+      [
+       3297,
+       1882
+      ],
+      [
+       3297,
+       1705
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-25",
+    "block": 2,
+    "material": "frame",
+    "use": "b. & s.; restaurant",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3297,
+       1882
+      ],
+      [
+       3624,
+       1882
+      ],
+      [
+       3624,
+       1962
+      ],
+      [
+       3297,
+       1962
+      ],
+      [
+       3297,
+       1882
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-26",
+    "block": 2,
+    "material": "frame",
+    "use": "barber",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3624,
+       1882
+      ],
+      [
+       3749,
+       1882
+      ],
+      [
+       3749,
+       1962
+      ],
+      [
+       3624,
+       1962
+      ],
+      [
+       3624,
+       1882
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-27",
+    "block": 2,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3297,
+       1962
+      ],
+      [
+       3750,
+       1962
+      ],
+      [
+       3750,
+       2082
+      ],
+      [
+       3520,
+       2082
+      ],
+      [
+       3520,
+       2112
+      ],
+      [
+       3640,
+       2112
+      ],
+      [
+       3640,
+       2188
+      ],
+      [
+       3297,
+       2188
+      ],
+      [
+       3297,
+       1962
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-28",
+    "block": 2,
+    "material": "frame",
+    "use": "store; b. & s.; stoves",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3750,
+       1962
+      ],
+      [
+       3993,
+       1962
+      ],
+      [
+       3993,
+       2082
+      ],
+      [
+       3750,
+       2082
+      ],
+      [
+       3750,
+       1962
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-29",
+    "block": 2,
+    "material": "frame",
+    "use": "store",
+    "stories": null,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3640,
+       2112
+      ],
+      [
+       3853,
+       2112
+      ],
+      [
+       3853,
+       2188
+      ],
+      [
+       3640,
+       2188
+      ],
+      [
+       3640,
+       2112
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-30",
+    "block": 2,
+    "material": "frame",
+    "use": null,
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3297,
+       2188
+      ],
+      [
+       3709,
+       2188
+      ],
+      [
+       3709,
+       2316
+      ],
+      [
+       3297,
+       2316
+      ],
+      [
+       3297,
+       2188
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-31",
+    "block": 2,
+    "material": "frame",
+    "use": "stoves",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3765,
+       2198
+      ],
+      [
+       3852,
+       2198
+      ],
+      [
+       3852,
+       2292
+      ],
+      [
+       3765,
+       2292
+      ],
+      [
+       3765,
+       2198
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-32",
+    "block": 2,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3853,
+       2196
+      ],
+      [
+       4059,
+       2196
+      ],
+      [
+       4059,
+       2314
+      ],
+      [
+       3853,
+       2314
+      ],
+      [
+       3853,
+       2196
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-33",
+    "block": 2,
+    "material": "frame_special",
+    "use": "tin shop",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3297,
+       2316
+      ],
+      [
+       3789,
+       2316
+      ],
+      [
+       3789,
+       2578
+      ],
+      [
+       3380,
+       2586
+      ],
+      [
+       3297,
+       2445
+      ],
+      [
+       3297,
+       2316
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-34",
+    "block": 2,
+    "material": "brick",
+    "use": "store",
+    "stories": 3,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3849,
+       2338
+      ],
+      [
+       4087,
+       2338
+      ],
+      [
+       4087,
+       2577
+      ],
+      [
+       3849,
+       2577
+      ],
+      [
+       3849,
+       2338
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-35",
+    "block": 2,
+    "material": "frame",
+    "use": "store",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3744,
+       1583
+      ],
+      [
+       3836,
+       1583
+      ],
+      [
+       3836,
+       1714
+      ],
+      [
+       3744,
+       1714
+      ],
+      [
+       3744,
+       1583
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-36",
+    "block": 2,
+    "material": "frame",
+    "use": null,
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3836,
+       1583
+      ],
+      [
+       3993,
+       1583
+      ],
+      [
+       3993,
+       1714
+      ],
+      [
+       3836,
+       1714
+      ],
+      [
+       3836,
+       1583
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-37",
+    "block": 2,
+    "material": "frame",
+    "use": "stable",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4142,
+       1425
+      ],
+      [
+       4190,
+       1425
+      ],
+      [
+       4190,
+       1477
+      ],
+      [
+       4142,
+       1477
+      ],
+      [
+       4142,
+       1425
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-38",
+    "block": 2,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4090,
+       1477
+      ],
+      [
+       4857,
+       1477
+      ],
+      [
+       4857,
+       1861
+      ],
+      [
+       4090,
+       1861
+      ],
+      [
+       4090,
+       1477
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-39",
+    "block": 2,
+    "material": "frame",
+    "use": "hall",
+    "stories": 1,
+    "name": "Central Hall",
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4092,
+       1861
+      ],
+      [
+       4857,
+       1861
+      ],
+      [
+       4857,
+       2034
+      ],
+      [
+       4603,
+       2034
+      ],
+      [
+       4603,
+       2057
+      ],
+      [
+       4383,
+       2057
+      ],
+      [
+       4383,
+       1978
+      ],
+      [
+       4531,
+       1978
+      ],
+      [
+       4531,
+       1951
+      ],
+      [
+       4092,
+       1951
+      ],
+      [
+       4092,
+       1861
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-40",
+    "block": 2,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4177,
+       1997
+      ],
+      [
+       4279,
+       1997
+      ],
+      [
+       4279,
+       2058
+      ],
+      [
+       4177,
+       2058
+      ],
+      [
+       4177,
+       1997
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-41",
+    "block": 2,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4603,
+       2034
+      ],
+      [
+       4743,
+       2034
+      ],
+      [
+       4743,
+       2203
+      ],
+      [
+       4603,
+       2203
+      ],
+      [
+       4603,
+       2119
+      ],
+      [
+       4552,
+       2119
+      ],
+      [
+       4552,
+       2058
+      ],
+      [
+       4603,
+       2058
+      ],
+      [
+       4603,
+       2034
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-42",
+    "block": 2,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4743,
+       2034
+      ],
+      [
+       4853,
+       2034
+      ],
+      [
+       4853,
+       2205
+      ],
+      [
+       4743,
+       2205
+      ],
+      [
+       4743,
+       2034
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-43",
+    "block": 2,
+    "material": "frame",
+    "use": null,
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4151,
+       2206
+      ],
+      [
+       4364,
+       2206
+      ],
+      [
+       4364,
+       2300
+      ],
+      [
+       4151,
+       2300
+      ],
+      [
+       4151,
+       2206
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-44",
+    "block": 2,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4115,
+       2307
+      ],
+      [
+       4276,
+       2307
+      ],
+      [
+       4276,
+       2397
+      ],
+      [
+       4115,
+       2397
+      ],
+      [
+       4115,
+       2307
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-45",
+    "block": 2,
+    "material": "frame",
+    "use": "stable",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4192,
+       2405
+      ],
+      [
+       4276,
+       2405
+      ],
+      [
+       4276,
+       2450
+      ],
+      [
+       4192,
+       2450
+      ],
+      [
+       4192,
+       2405
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-46",
+    "block": 2,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4513,
+       2333
+      ],
+      [
+       4847,
+       2333
+      ],
+      [
+       4847,
+       2525
+      ],
+      [
+       4790,
+       2527
+      ],
+      [
+       4790,
+       2547
+      ],
+      [
+       4710,
+       2547
+      ],
+      [
+       4710,
+       2527
+      ],
+      [
+       4490,
+       2529
+      ],
+      [
+       4490,
+       2450
+      ],
+      [
+       4513,
+       2450
+      ],
+      [
+       4513,
+       2333
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b2-47",
+    "block": 2,
+    "material": "frame",
+    "use": "store",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1900,
+       3108
+      ],
+      [
+       2010,
+       3055
+      ],
+      [
+       2140,
+       3330
+      ],
+      [
+       2003,
+       3400
+      ],
+      [
+       1926,
+       3242
+      ],
+      [
+       1953,
+       3228
+      ],
+      [
+       1900,
+       3108
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-01",
+    "block": 6,
+    "material": "frame",
+    "use": "office",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2022,
+       3018
+      ],
+      [
+       2150,
+       3012
+      ],
+      [
+       2253,
+       3220
+      ],
+      [
+       2147,
+       3274
+      ],
+      [
+       2022,
+       3018
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-02",
+    "block": 6,
+    "material": "frame",
+    "use": "store",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2150,
+       3012
+      ],
+      [
+       2278,
+       3015
+      ],
+      [
+       2350,
+       3165
+      ],
+      [
+       2253,
+       3220
+      ],
+      [
+       2150,
+       3012
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-03",
+    "block": 6,
+    "material": "frame",
+    "use": "store",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2010,
+       3498
+      ],
+      [
+       2183,
+       3415
+      ],
+      [
+       2317,
+       3697
+      ],
+      [
+       2145,
+       3783
+      ],
+      [
+       2010,
+       3498
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-04",
+    "block": 6,
+    "material": "frame",
+    "use": "stable",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2213,
+       3410
+      ],
+      [
+       2325,
+       3357
+      ],
+      [
+       2450,
+       3616
+      ],
+      [
+       2340,
+       3670
+      ],
+      [
+       2213,
+       3410
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-05",
+    "block": 6,
+    "material": "frame",
+    "use": "stable",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2192,
+       3368
+      ],
+      [
+       2290,
+       3322
+      ],
+      [
+       2306,
+       3362
+      ],
+      [
+       2213,
+       3406
+      ],
+      [
+       2192,
+       3368
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-06",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": null,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2505,
+       3058
+      ],
+      [
+       2625,
+       3005
+      ],
+      [
+       2664,
+       3085
+      ],
+      [
+       2835,
+       3002
+      ],
+      [
+       2887,
+       3105
+      ],
+      [
+       2717,
+       3188
+      ],
+      [
+       2698,
+       3172
+      ],
+      [
+       2577,
+       3212
+      ],
+      [
+       2505,
+       3058
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-07",
+    "block": 6,
+    "material": "frame",
+    "use": "bakery",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2425,
+       3165
+      ],
+      [
+       2533,
+       3113
+      ],
+      [
+       2580,
+       3208
+      ],
+      [
+       2467,
+       3255
+      ],
+      [
+       2425,
+       3165
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-08",
+    "block": 6,
+    "material": "brick",
+    "use": "oven",
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2485,
+       3250
+      ],
+      [
+       2637,
+       3187
+      ],
+      [
+       2652,
+       3232
+      ],
+      [
+       2510,
+       3302
+      ],
+      [
+       2485,
+       3250
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-09",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2637,
+       3268
+      ],
+      [
+       2733,
+       3225
+      ],
+      [
+       2717,
+       3188
+      ],
+      [
+       2887,
+       3105
+      ],
+      [
+       2935,
+       3203
+      ],
+      [
+       2765,
+       3285
+      ],
+      [
+       2728,
+       3303
+      ],
+      [
+       2747,
+       3348
+      ],
+      [
+       2688,
+       3375
+      ],
+      [
+       2637,
+       3268
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-10",
+    "block": 6,
+    "material": "frame",
+    "use": "store",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2550,
+       3368
+      ],
+      [
+       2660,
+       3315
+      ],
+      [
+       2688,
+       3375
+      ],
+      [
+       2577,
+       3425
+      ],
+      [
+       2550,
+       3368
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-11",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2400,
+       3510
+      ],
+      [
+       2780,
+       3328
+      ],
+      [
+       2762,
+       3288
+      ],
+      [
+       2935,
+       3203
+      ],
+      [
+       2840,
+       3000
+      ],
+      [
+       2880,
+       2985
+      ],
+      [
+       3033,
+       3330
+      ],
+      [
+       2450,
+       3613
+      ],
+      [
+       2400,
+       3510
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-12",
+    "block": 6,
+    "material": "frame",
+    "use": "store; ice cream factory",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2853,
+       3498
+      ],
+      [
+       3070,
+       3395
+      ],
+      [
+       3180,
+       3628
+      ],
+      [
+       2807,
+       3815
+      ],
+      [
+       2729,
+       3652
+      ],
+      [
+       2890,
+       3570
+      ],
+      [
+       2853,
+       3498
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-13",
+    "block": 6,
+    "material": "frame",
+    "use": "store",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2715,
+       3587
+      ],
+      [
+       2833,
+       3530
+      ],
+      [
+       2862,
+       3585
+      ],
+      [
+       2745,
+       3640
+      ],
+      [
+       2715,
+       3587
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-14",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2950,
+       3742
+      ],
+      [
+       3167,
+       3637
+      ],
+      [
+       3185,
+       3680
+      ],
+      [
+       2968,
+       3785
+      ],
+      [
+       2950,
+       3742
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-15",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2967,
+       3788
+      ],
+      [
+       3202,
+       3675
+      ],
+      [
+       3258,
+       3783
+      ],
+      [
+       3225,
+       3800
+      ],
+      [
+       3247,
+       3850
+      ],
+      [
+       3123,
+       3910
+      ],
+      [
+       3098,
+       3867
+      ],
+      [
+       3025,
+       3900
+      ],
+      [
+       2967,
+       3788
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-16",
+    "block": 6,
+    "material": "frame",
+    "use": "store",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2860,
+       3937
+      ],
+      [
+       3007,
+       3865
+      ],
+      [
+       3025,
+       3900
+      ],
+      [
+       2880,
+       3975
+      ],
+      [
+       2860,
+       3937
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-17",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": null,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2950,
+       3995
+      ],
+      [
+       3087,
+       3930
+      ],
+      [
+       3103,
+       3960
+      ],
+      [
+       3203,
+       3908
+      ],
+      [
+       3267,
+       4035
+      ],
+      [
+       3133,
+       4100
+      ],
+      [
+       3128,
+       4125
+      ],
+      [
+       3095,
+       4145
+      ],
+      [
+       3065,
+       4130
+      ],
+      [
+       3028,
+       4150
+      ],
+      [
+       2950,
+       3995
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-18",
+    "block": 6,
+    "material": "frame",
+    "use": "dwelling",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2840,
+       4047
+      ],
+      [
+       2950,
+       3995
+      ],
+      [
+       2973,
+       4047
+      ],
+      [
+       2893,
+       4085
+      ],
+      [
+       2887,
+       4065
+      ],
+      [
+       2857,
+       4080
+      ],
+      [
+       2840,
+       4047
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-19",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2893,
+       4085
+      ],
+      [
+       2975,
+       4047
+      ],
+      [
+       2995,
+       4080
+      ],
+      [
+       2910,
+       4122
+      ],
+      [
+       2893,
+       4085
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-20",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": null,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2445,
+       3900
+      ],
+      [
+       2623,
+       3810
+      ],
+      [
+       2680,
+       3925
+      ],
+      [
+       2500,
+       4017
+      ],
+      [
+       2445,
+       3900
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-21",
+    "block": 6,
+    "material": "frame",
+    "use": "stable",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2500,
+       4030
+      ],
+      [
+       2622,
+       3965
+      ],
+      [
+       2712,
+       4147
+      ],
+      [
+       2590,
+       4208
+      ],
+      [
+       2500,
+       4030
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-22",
+    "block": 6,
+    "material": "frame",
+    "use": "stable",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2622,
+       3965
+      ],
+      [
+       2727,
+       3915
+      ],
+      [
+       2763,
+       3988
+      ],
+      [
+       2660,
+       4038
+      ],
+      [
+       2622,
+       3965
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-23",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2632,
+       4183
+      ],
+      [
+       2712,
+       4147
+      ],
+      [
+       2742,
+       4205
+      ],
+      [
+       2663,
+       4245
+      ],
+      [
+       2632,
+       4183
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-24",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2640,
+       4275
+      ],
+      [
+       2760,
+       4213
+      ],
+      [
+       2820,
+       4335
+      ],
+      [
+       2695,
+       4398
+      ],
+      [
+       2640,
+       4275
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-25",
+    "block": 6,
+    "material": "frame",
+    "use": "stable",
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2458,
+       4328
+      ],
+      [
+       2608,
+       4255
+      ],
+      [
+       2658,
+       4360
+      ],
+      [
+       2505,
+       4435
+      ],
+      [
+       2458,
+       4328
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-26",
+    "block": 6,
+    "material": "frame",
+    "use": "stable",
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2567,
+       4422
+      ],
+      [
+       2672,
+       4372
+      ],
+      [
+       2730,
+       4500
+      ],
+      [
+       2630,
+       4548
+      ],
+      [
+       2567,
+       4422
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-27",
+    "block": 6,
+    "material": "frame",
+    "use": "stable",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2707,
+       4412
+      ],
+      [
+       2830,
+       4352
+      ],
+      [
+       2897,
+       4477
+      ],
+      [
+       2767,
+       4540
+      ],
+      [
+       2707,
+       4412
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-28",
+    "block": 6,
+    "material": "frame",
+    "use": "stable",
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2767,
+       4540
+      ],
+      [
+       2863,
+       4490
+      ],
+      [
+       2922,
+       4608
+      ],
+      [
+       2827,
+       4655
+      ],
+      [
+       2767,
+       4540
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-29",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2725,
+       4812
+      ],
+      [
+       2833,
+       4760
+      ],
+      [
+       2918,
+       4942
+      ],
+      [
+       2812,
+       4997
+      ],
+      [
+       2725,
+       4812
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-30",
+    "block": 6,
+    "material": "brick",
+    "use": "stable",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2860,
+       4722
+      ],
+      [
+       2967,
+       4673
+      ],
+      [
+       3050,
+       4847
+      ],
+      [
+       2940,
+       4893
+      ],
+      [
+       2860,
+       4722
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-31",
+    "block": 6,
+    "material": "frame",
+    "use": "stable",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2940,
+       4893
+      ],
+      [
+       3050,
+       4847
+      ],
+      [
+       3115,
+       4970
+      ],
+      [
+       3002,
+       5022
+      ],
+      [
+       2940,
+       4893
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-32",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3082,
+       4900
+      ],
+      [
+       3172,
+       4855
+      ],
+      [
+       3218,
+       4943
+      ],
+      [
+       3122,
+       4988
+      ],
+      [
+       3082,
+       4900
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-33",
+    "block": 6,
+    "material": "frame",
+    "use": "ice house",
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3140,
+       4197
+      ],
+      [
+       3412,
+       4065
+      ],
+      [
+       3548,
+       4345
+      ],
+      [
+       3277,
+       4472
+      ],
+      [
+       3140,
+       4197
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-34",
+    "block": 6,
+    "material": "brick",
+    "use": "store",
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3070,
+       4232
+      ],
+      [
+       3140,
+       4197
+      ],
+      [
+       3185,
+       4285
+      ],
+      [
+       3112,
+       4318
+      ],
+      [
+       3070,
+       4232
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-35",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3112,
+       4318
+      ],
+      [
+       3185,
+       4285
+      ],
+      [
+       3228,
+       4378
+      ],
+      [
+       3158,
+       4412
+      ],
+      [
+       3112,
+       4318
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-36",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3158,
+       4412
+      ],
+      [
+       3228,
+       4378
+      ],
+      [
+       3277,
+       4472
+      ],
+      [
+       3208,
+       4505
+      ],
+      [
+       3158,
+       4412
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-37",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3440,
+       4398
+      ],
+      [
+       3525,
+       4355
+      ],
+      [
+       3628,
+       4555
+      ],
+      [
+       3537,
+       4600
+      ],
+      [
+       3440,
+       4398
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-38",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3195,
+       4623
+      ],
+      [
+       3482,
+       4485
+      ],
+      [
+       3537,
+       4600
+      ],
+      [
+       3250,
+       4740
+      ],
+      [
+       3195,
+       4623
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-39",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": 3,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3320,
+       4708
+      ],
+      [
+       3570,
+       4583
+      ],
+      [
+       3635,
+       4717
+      ],
+      [
+       3418,
+       4833
+      ],
+      [
+       3428,
+       4848
+      ],
+      [
+       3258,
+       4927
+      ],
+      [
+       3220,
+       4845
+      ],
+      [
+       3283,
+       4813
+      ],
+      [
+       3270,
+       4775
+      ],
+      [
+       3338,
+       4742
+      ],
+      [
+       3320,
+       4708
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-40",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": 2,
+    "name": "Ashton Cottage",
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3358,
+       4990
+      ],
+      [
+       3700,
+       4817
+      ],
+      [
+       3797,
+       5007
+      ],
+      [
+       3650,
+       5090
+      ],
+      [
+       3655,
+       5110
+      ],
+      [
+       3600,
+       5135
+      ],
+      [
+       3550,
+       5133
+      ],
+      [
+       3555,
+       5155
+      ],
+      [
+       3462,
+       5203
+      ],
+      [
+       3358,
+       4990
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-41",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": 2,
+    "name": "Brigham Cottage",
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2845,
+       5140
+      ],
+      [
+       3020,
+       5055
+      ],
+      [
+       3080,
+       5180
+      ],
+      [
+       2903,
+       5267
+      ],
+      [
+       2845,
+       5140
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-42",
+    "block": 6,
+    "material": "frame",
+    "use": "shed",
+    "stories": 1.5,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3030,
+       5080
+      ],
+      [
+       3070,
+       5063
+      ],
+      [
+       3128,
+       5190
+      ],
+      [
+       3092,
+       5205
+      ],
+      [
+       3030,
+       5080
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-43",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3070,
+       5063
+      ],
+      [
+       3207,
+       4995
+      ],
+      [
+       3280,
+       5147
+      ],
+      [
+       3140,
+       5213
+      ],
+      [
+       3070,
+       5063
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-44",
+    "block": 6,
+    "material": "frame",
+    "use": "stable",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3110,
+       5230
+      ],
+      [
+       3280,
+       5147
+      ],
+      [
+       3300,
+       5190
+      ],
+      [
+       3275,
+       5200
+      ],
+      [
+       3327,
+       5308
+      ],
+      [
+       3180,
+       5380
+      ],
+      [
+       3110,
+       5230
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-45",
+    "block": 6,
+    "material": "frame",
+    "use": "shed",
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3065,
+       5438
+      ],
+      [
+       3182,
+       5380
+      ],
+      [
+       3230,
+       5473
+      ],
+      [
+       3110,
+       5533
+      ],
+      [
+       3065,
+       5438
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-46",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3250,
+       5618
+      ],
+      [
+       3285,
+       5602
+      ],
+      [
+       3313,
+       5655
+      ],
+      [
+       3275,
+       5670
+      ],
+      [
+       3250,
+       5618
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-47",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": null,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3265,
+       5698
+      ],
+      [
+       3323,
+       5672
+      ],
+      [
+       3347,
+       5725
+      ],
+      [
+       3292,
+       5752
+      ],
+      [
+       3265,
+       5698
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-48",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3373,
+       5663
+      ],
+      [
+       3420,
+       5640
+      ],
+      [
+       3443,
+       5692
+      ],
+      [
+       3398,
+       5715
+      ],
+      [
+       3373,
+       5663
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-49",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": null,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3667,
+       5665
+      ],
+      [
+       3753,
+       5620
+      ],
+      [
+       3797,
+       5715
+      ],
+      [
+       3715,
+       5757
+      ],
+      [
+       3667,
+       5665
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-50",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3697,
+       5763
+      ],
+      [
+       3797,
+       5715
+      ],
+      [
+       3823,
+       5765
+      ],
+      [
+       3783,
+       5785
+      ],
+      [
+       3807,
+       5827
+      ],
+      [
+       3745,
+       5857
+      ],
+      [
+       3697,
+       5763
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-51",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3743,
+       5543
+      ],
+      [
+       3972,
+       5433
+      ],
+      [
+       4000,
+       5495
+      ],
+      [
+       3780,
+       5608
+      ],
+      [
+       3743,
+       5543
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-52",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3780,
+       5608
+      ],
+      [
+       4000,
+       5495
+      ],
+      [
+       4052,
+       5603
+      ],
+      [
+       3830,
+       5713
+      ],
+      [
+       3780,
+       5608
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-53",
+    "block": 6,
+    "material": "frame",
+    "use": "store",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3830,
+       5713
+      ],
+      [
+       4052,
+       5603
+      ],
+      [
+       4098,
+       5690
+      ],
+      [
+       3875,
+       5800
+      ],
+      [
+       3830,
+       5713
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-54",
+    "block": 6,
+    "material": "frame",
+    "use": "store",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3875,
+       5800
+      ],
+      [
+       4098,
+       5690
+      ],
+      [
+       4140,
+       5772
+      ],
+      [
+       3920,
+       5888
+      ],
+      [
+       3875,
+       5800
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-55",
+    "block": 6,
+    "material": "frame",
+    "use": "store",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3972,
+       5433
+      ],
+      [
+       4022,
+       5408
+      ],
+      [
+       4050,
+       5472
+      ],
+      [
+       4130,
+       5433
+      ],
+      [
+       4262,
+       5712
+      ],
+      [
+       4140,
+       5772
+      ],
+      [
+       3972,
+       5433
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-56",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": null,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3925,
+       5890
+      ],
+      [
+       4053,
+       5830
+      ],
+      [
+       4070,
+       5860
+      ],
+      [
+       4205,
+       5785
+      ],
+      [
+       4280,
+       5930
+      ],
+      [
+       4175,
+       5980
+      ],
+      [
+       4205,
+       6040
+      ],
+      [
+       4155,
+       6065
+      ],
+      [
+       4155,
+       6100
+      ],
+      [
+       4120,
+       6128
+      ],
+      [
+       4080,
+       6110
+      ],
+      [
+       3995,
+       6145
+      ],
+      [
+       3967,
+       6080
+      ],
+      [
+       3912,
+       6103
+      ],
+      [
+       3870,
+       6015
+      ],
+      [
+       3967,
+       5970
+      ],
+      [
+       3925,
+       5890
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-57",
+    "block": 6,
+    "material": "frame",
+    "use": "dwelling",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3412,
+       5833
+      ],
+      [
+       3480,
+       5802
+      ],
+      [
+       3590,
+       6040
+      ],
+      [
+       3520,
+       6070
+      ],
+      [
+       3412,
+       5833
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-58",
+    "block": 6,
+    "material": "frame",
+    "use": "stable",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3480,
+       5802
+      ],
+      [
+       3495,
+       5795
+      ],
+      [
+       3527,
+       5860
+      ],
+      [
+       3508,
+       5870
+      ],
+      [
+       3480,
+       5802
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-59",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": null,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3540,
+       5938
+      ],
+      [
+       3592,
+       5912
+      ],
+      [
+       3627,
+       5985
+      ],
+      [
+       3577,
+       6010
+      ],
+      [
+       3540,
+       5938
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-60",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": null,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3462,
+       6035
+      ],
+      [
+       3500,
+       6018
+      ],
+      [
+       3520,
+       6062
+      ],
+      [
+       3482,
+       6080
+      ],
+      [
+       3462,
+       6035
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-61",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": null,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3538,
+       6097
+      ],
+      [
+       3725,
+       6000
+      ],
+      [
+       3787,
+       6133
+      ],
+      [
+       3602,
+       6225
+      ],
+      [
+       3538,
+       6097
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-62",
+    "block": 6,
+    "material": "frame",
+    "use": "stable",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1490,
+       3580
+      ],
+      [
+       1688,
+       3482
+      ],
+      [
+       1705,
+       3525
+      ],
+      [
+       1855,
+       3450
+      ],
+      [
+       1940,
+       3628
+      ],
+      [
+       1877,
+       3658
+      ],
+      [
+       1915,
+       3745
+      ],
+      [
+       1700,
+       3845
+      ],
+      [
+       1640,
+       3718
+      ],
+      [
+       1565,
+       3750
+      ],
+      [
+       1540,
+       3730
+      ],
+      [
+       1515,
+       3670
+      ],
+      [
+       1525,
+       3655
+      ],
+      [
+       1490,
+       3580
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-63",
+    "block": 6,
+    "material": "frame",
+    "use": "dwelling",
+    "stories": 2.5,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1565,
+       3750
+      ],
+      [
+       1640,
+       3718
+      ],
+      [
+       1700,
+       3845
+      ],
+      [
+       1630,
+       3885
+      ],
+      [
+       1565,
+       3750
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-64",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": 1,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1735,
+       4060
+      ],
+      [
+       1885,
+       3992
+      ],
+      [
+       1870,
+       3962
+      ],
+      [
+       1935,
+       3932
+      ],
+      [
+       1987,
+       3978
+      ],
+      [
+       2075,
+       3935
+      ],
+      [
+       2153,
+       4098
+      ],
+      [
+       2063,
+       4140
+      ],
+      [
+       2077,
+       4163
+      ],
+      [
+       1910,
+       4245
+      ],
+      [
+       1900,
+       4225
+      ],
+      [
+       1802,
+       4275
+      ],
+      [
+       1768,
+       4202
+      ],
+      [
+       1795,
+       4190
+      ],
+      [
+       1735,
+       4060
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-65",
+    "block": 6,
+    "material": "frame",
+    "use": "dwelling",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1912,
+       4428
+      ],
+      [
+       2083,
+       4347
+      ],
+      [
+       2100,
+       4385
+      ],
+      [
+       2190,
+       4340
+      ],
+      [
+       2245,
+       4450
+      ],
+      [
+       2167,
+       4488
+      ],
+      [
+       2213,
+       4583
+      ],
+      [
+       2028,
+       4665
+      ],
+      [
+       1912,
+       4428
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-66",
+    "block": 6,
+    "material": "frame",
+    "use": "dwelling",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2070,
+       4700
+      ],
+      [
+       2267,
+       4608
+      ],
+      [
+       2283,
+       4640
+      ],
+      [
+       2342,
+       4612
+      ],
+      [
+       2360,
+       4635
+      ],
+      [
+       2403,
+       4610
+      ],
+      [
+       2445,
+       4698
+      ],
+      [
+       2393,
+       4720
+      ],
+      [
+       2407,
+       4743
+      ],
+      [
+       2350,
+       4772
+      ],
+      [
+       2367,
+       4810
+      ],
+      [
+       2162,
+       4900
+      ],
+      [
+       2070,
+       4700
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-67",
+    "block": 6,
+    "material": "frame",
+    "use": "dwelling",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2218,
+       5070
+      ],
+      [
+       2363,
+       5002
+      ],
+      [
+       2345,
+       4962
+      ],
+      [
+       2565,
+       4860
+      ],
+      [
+       2620,
+       4978
+      ],
+      [
+       2535,
+       5022
+      ],
+      [
+       2573,
+       5102
+      ],
+      [
+       2480,
+       5147
+      ],
+      [
+       2467,
+       5115
+      ],
+      [
+       2405,
+       5148
+      ],
+      [
+       2390,
+       5190
+      ],
+      [
+       2350,
+       5213
+      ],
+      [
+       2305,
+       5185
+      ],
+      [
+       2275,
+       5193
+      ],
+      [
+       2218,
+       5070
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-68",
+    "block": 6,
+    "material": "frame",
+    "use": "dwelling",
+    "stories": 2.5,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2388,
+       5370
+      ],
+      [
+       2597,
+       5270
+      ],
+      [
+       2613,
+       5305
+      ],
+      [
+       2755,
+       5240
+      ],
+      [
+       2818,
+       5370
+      ],
+      [
+       2675,
+       5437
+      ],
+      [
+       2690,
+       5470
+      ],
+      [
+       2482,
+       5572
+      ],
+      [
+       2388,
+       5370
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-69",
+    "block": 6,
+    "material": "frame",
+    "use": "dwelling",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2530,
+       5752
+      ],
+      [
+       2845,
+       5598
+      ],
+      [
+       2880,
+       5663
+      ],
+      [
+       2970,
+       5620
+      ],
+      [
+       3027,
+       5732
+      ],
+      [
+       2827,
+       5832
+      ],
+      [
+       2857,
+       5888
+      ],
+      [
+       2678,
+       5977
+      ],
+      [
+       2640,
+       5958
+      ],
+      [
+       2530,
+       5752
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-70",
+    "block": 6,
+    "material": "frame",
+    "use": "dwelling",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2747,
+       6115
+      ],
+      [
+       2955,
+       6012
+      ],
+      [
+       2940,
+       5965
+      ],
+      [
+       3018,
+       5928
+      ],
+      [
+       3018,
+       5912
+      ],
+      [
+       3108,
+       5868
+      ],
+      [
+       3133,
+       5922
+      ],
+      [
+       3148,
+       5915
+      ],
+      [
+       3187,
+       6003
+      ],
+      [
+       3073,
+       6060
+      ],
+      [
+       3085,
+       6097
+      ],
+      [
+       2945,
+       6167
+      ],
+      [
+       2983,
+       6240
+      ],
+      [
+       2855,
+       6305
+      ],
+      [
+       2820,
+       6252
+      ],
+      [
+       2747,
+       6115
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-71",
+    "block": 6,
+    "material": "frame",
+    "use": "dwelling",
+    "stories": 2,
+    "name": null,
+    "verified": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3085,
+       6662
+      ],
+      [
+       3270,
+       6575
+      ],
+      [
+       3232,
+       6510
+      ],
+      [
+       3380,
+       6440
+      ],
+      [
+       3420,
+       6547
+      ],
+      [
+       3455,
+       6530
+      ],
+      [
+       3500,
+       6630
+      ],
+      [
+       3433,
+       6665
+      ],
+      [
+       3450,
+       6697
+      ],
+      [
+       3418,
+       6735
+      ],
+      [
+       3350,
+       6745
+      ],
+      [
+       3378,
+       6810
+      ],
+      [
+       3200,
+       6900
+      ],
+      [
+       3085,
+       6662
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "b6-72",
+    "block": 6,
+    "material": "frame",
+    "use": null,
+    "stories": 2,
+    "name": "Lakeside Cottage",
+    "verified": true
+   }
+  }
+ ],
+ "label_note": "Drafted by Claude; accepted as a set by Chris on 2026-12-29 with no corrections. b2-01 and b2-36 uses corrected the same day with Chris's yes. b2-01, b2-03, b2-04 and b2-28 uses completed later that day, also with a yes from Chris."
+}

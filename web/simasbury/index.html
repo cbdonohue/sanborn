@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>SimAsbury 1890</title>
+<meta name="claude:search" content="A silly real-time firefighting strategy game played on a real 1890 Sanborn fire insurance map of Asbury Park, New Jersey. You are the fire chief: send a steam engine, a hook and ladder and a bucket brigade of sunbathers to burning buildings while the wind turns and the paper map burns through. Five levels, town favors such as an ice cream factory and a tenor, and a newspaper at the end. Looks like a yellow and pink antique map beside a fire-engine red panel.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&family=Old+Standard+TT:wght@400;700&family=Ultra&display=swap">
+<style>
+:root{--paper:#fcf1d9;--ink:#1c1814;--red:#a3271b;--deep:#7c1a11;--yel:#f7dc55;--pink:#eda0ae;--green:#7fb489;--blue:#8fd0dc}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;color-scheme:light;background:var(--red);color:var(--paper);font:16px/1.45 "Libre Franklin",system-ui,sans-serif;display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr) 390px;overflow:hidden}
+#board{position:relative;background:var(--paper);color:var(--ink);overflow:hidden}
+canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+canvas.aim{cursor:crosshair}
+main{overflow-y:auto;padding:22px 22px 26px;display:flex;flex-direction:column;gap:14px;border-left:3px solid var(--ink)}
+h1{font:400 40px/1 Ultra,Rockwell,serif;margin:0}
+h2{font:400 22px/1.1 Ultra,Rockwell,serif;margin:0}
+p{margin:0}
+button{font:inherit;color:var(--ink);background:var(--paper);border:2px solid var(--ink);border-radius:3px;min-height:44px;padding:6px 12px;cursor:pointer;font-weight:600}
+@media(hover:hover){button:hover:not(:disabled){background:#fff}}
+button:disabled{cursor:default}
+:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+#board :focus-visible{outline-color:var(--red)}
+a{color:inherit}
+small,.small{font-size:14px;line-height:1.4}
+#levels{display:grid;gap:10px}
+#levels button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;text-align:left;padding:10px 14px;font-weight:400}
+#levels b{font:400 19px/1.15 Ultra,Rockwell,serif}
+#levels span{grid-column:1/-1;font-size:15px;line-height:1.35}
+#levels i{font-style:normal;font-weight:600;font-size:14px}
+#levels em{grid-column:1/-1;font-style:normal;font-size:14px;font-weight:600;color:var(--red)}
+#hud{position:absolute;inset:0 0 auto 0;display:flex;align-items:stretch;background:var(--ink);color:var(--paper);font-size:15px}
+#hud>div{padding:5px 14px;line-height:1.15;display:flex;flex-direction:column;justify-content:center}
+#hud b{font-size:21px;font-weight:800;font-variant-numeric:tabular-nums}
+#hud .sp{flex:1;padding:0}
+#hud button{border:0;border-left:1px solid #4a4139;background:none;color:inherit;border-radius:0;padding:0 14px;min-width:52px}
+#hud button:hover{background:#3a322b}
+#hud #wind{flex-direction:row;align-items:center;gap:8px}
+#wind svg{width:32px;height:32px}
+#hot{background:#d8401f}
+#zoom{position:absolute;right:12px;bottom:70px;display:grid;gap:6px}
+#zoom button{width:44px;padding:0;font-size:20px}
+#wire{position:absolute;left:0;right:0;bottom:0;background:rgba(252,241,217,.95);border-top:2px solid var(--ink);padding:8px 16px;min-height:58px;font-size:15px;line-height:1.35;display:flex;flex-direction:column;justify-content:center}
+#wire p:last-child{font-weight:600;font-size:16px}
+#wire p:not(:last-child){color:#5d5348}
+#tip{position:absolute;left:12px;top:62px;max-width:min(330px,calc(100% - 24px));background:var(--yel);border:2px solid var(--ink);border-radius:3px;padding:7px 11px;font-size:15px;line-height:1.35;pointer-events:none}
+#tip.brick{background:var(--pink)}#tip.hazard{background:var(--green)}
+#hint{position:absolute;left:50%;top:50%;translate:-50% -50%;width:min(400px,calc(100% - 32px));background:var(--paper);border:3px solid var(--ink);padding:20px 22px;box-shadow:7px 7px 0 rgba(28,24,20,.35)}
+#hint p{margin:8px 0 14px}
+.crew{display:grid;gap:9px}
+.crew>button{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;align-items:center;text-align:left;padding:8px 12px;font-weight:400;line-height:1.25}
+.crew svg,.fav svg{width:100%;height:auto;max-height:52px;display:block}
+.crew b{font-weight:800;display:block}
+.crew small{display:block}
+.crew>[aria-pressed=true]{background:var(--yel);box-shadow:0 0 0 3px var(--yel)}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.acts button{font-size:15px;line-height:1.2}
+#quit{grid-column:1/-1;background:none;color:var(--paper);border-color:var(--paper);order:9}#quit:hover{background:var(--deep)!important}
+.menu #zoom{display:none}
+.acts [aria-pressed=true]{background:var(--yel)}
+.fav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+.fav button{padding:8px 2px 6px;font-size:14px;line-height:1.15;display:flex;flex-direction:column;align-items:center;gap:4px;position:relative;overflow:hidden}
+.fav svg{width:40px}
+.fav button:disabled{background:var(--deep);color:#f0c9b4;border-color:var(--deep)}
+.fav button:disabled svg{opacity:.45}
+.fav [aria-pressed=true]{background:var(--yel)}
+.key{display:grid;gap:5px;font-size:15px}
+.key span{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;align-items:center}
+.key i{height:18px;border:2px solid var(--ink)}
+#paper{position:absolute;inset:0;background:rgba(28,24,20,.55);display:flex;padding:18px;overflow-y:auto;z-index:5}
+article{margin:auto;background:#f7efdc;color:var(--ink);width:min(600px,100%);padding:20px 26px 24px;font:17px/1.42 "Old Standard TT",Georgia,serif;border:1px solid var(--ink);box-shadow:9px 9px 0 rgba(0,0,0,.35);rotate:-.8deg}
+article header{text-align:center;border-bottom:5px double var(--ink);padding-bottom:8px}
+article header b{font:400 34px/1.05 Ultra,serif;display:block}
+article h2{font:700 38px/1.04 "Old Standard TT",Georgia,serif;text-align:center;margin:14px 0 10px;text-wrap:balance}
+article table{width:100%;border-collapse:collapse;margin:12px 0}
+article td{padding:5px 0;border-top:1px solid #a4977d;vertical-align:top}article td:last-child{text-align:right;font-weight:700}
+article footer{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+article footer button{font-family:"Libre Franklin",sans-serif;font-size:16px}
+article footer button:first-child{background:var(--red);color:var(--paper)}article footer button:first-child:hover{background:var(--deep)!important}
+@media(max-width:860px){body{grid-template:minmax(0,1fr) auto/minmax(0,1fr)}body.menu{grid-template-rows:34% minmax(0,1fr)}
+main{border-left:0;border-top:3px solid var(--ink);padding:14px 16px 16px;gap:10px;max-height:60vh}body.menu main{max-height:none}
+.play .extra{display:none}.acts{grid-template-columns:repeat(3,minmax(0,1fr))}#quit{grid-column:auto}#paper{position:fixed}.crew{grid-template-columns:repeat(3,minmax(0,1fr))}.crew>button{grid-template-columns:minmax(0,1fr);gap:3px;padding:6px 8px;align-content:start}.crew svg{height:38px}.crew small{height:2.5em;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+#zoom{bottom:84px}}
+@media(max-width:480px){#hud>div{padding:5px 9px}#hud{font-size:13px}#hud b{font-size:18px}#hud button{padding:0 8px;min-width:44px;font-size:14px}#wind span{display:none}.crew b{font-size:14px}.crew small{font-size:13px}article{padding:16px}article h2{font-size:30px}article header b{font-size:26px}h1{font-size:34px}#windtxt{display:none}.acts button{font-size:14px;padding:4px 6px}#fnote:not(.on){display:none}}
+</style></head><body class="menu">
+<div id="board">
+<canvas id="cv" tabindex="0" aria-label="The 1890 map. Pick a crew, then a building."></canvas>
+<div id="hud" hidden>
+<div id="hot"><b id="nfire">0</b>burning</div><div><b id="nlost">0</b>lost of 90</div><div id="wind"><svg viewBox="-20 -20 40 40" aria-hidden="true"><path id="arrow" d="M-15-3H3V-10L16 0L3 10V3H-15Z" fill="#8fd0dc"/></svg><span><b id="windtxt">Breeze</b></span></div><div class="sp"></div>
+<button id="fast" aria-pressed="false" title="Double speed">1×</button><button id="pause" title="Space">Pause</button><button id="mute">Sound on</button></div>
+<div id="tip" hidden></div>
+<div id="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button></div>
+<div id="wire" role="log" hidden></div>
+<div id="hint" hidden></div>
+<div id="paper" hidden></div>
+</div>
+<main>
+<div id="menu" style="display:contents">
+<h1>SimAsbury 1890</h1>
+<p>You are the fire chief. You have one steam engine, one hook and ladder, a bucket brigade of sunbathers, and 335 buildings, nearly all of them wood. Lose 90 and the insurers come round.</p>
+<div id="levels"></div>
+<p class="small">The buildings are real, from sheet 35 of the 1890 Sanborn fire insurance map. The fires, people, parrots and dollar figures are made up. Building labels were read from the scan by a model, so some are wrong or blank. Scan: <a href="http://arks.princeton.edu/ark:/88435/bn9998323">Princeton University Library</a>.</p>
+</div>
+<div id="play" style="display:contents" hidden>
+<div class="extra"><h2 id="lname"></h2><p id="ltext" style="margin-top:6px"></p></div>
+<div class="crew" id="crew"></div>
+<div class="acts"><button id="near">Send to nearest fire</button><button id="pull" aria-pressed="false">Pull a building down</button><button id="quit">Pick another fire</button></div>
+<div class="fav" id="fav"></div>
+<p class="small" id="fnote">Favors come from real buildings. If the building burns, so does the favor.</p>
+<div class="key extra"><span><i style="background:var(--yel)"></i>Yellow is wood. It burns.</span><span><i style="background:var(--pink)"></i>Pink is brick. It holds a fire back.</span><span><i style="background:var(--green)"></i>Green is a special hazard. It goes up fast.</span></div>
+<p class="small extra">Keys: 1, 2, 3 pick a crew, F sends it to the nearest fire, Space pauses. You can give orders while paused.</p>
+</div>
+</main>
+<script src="sim.js"></script><script src="words.js"></script><script src="art.js"></script><script src="game.js"></script>
+</body></html>

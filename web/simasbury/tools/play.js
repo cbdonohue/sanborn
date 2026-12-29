@@ -1,0 +1,13 @@
+// Plays through the real page with a mouse. argv: level, mode(play|idle), w, h
+const {chromium}=require('playwright'),http=require('http'),fs=require('fs');const [lvl,mode,w,h]=process.argv.slice(2);
+const G=__dirname+'/../';const srv=http.createServer((q,r)=>{const f=G+(q.url==='/'?'index.html':q.url.slice(1));if(!fs.existsSync(f)){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':{html:'text/html',js:'text/javascript',json:'application/json',webp:'image/webp'}[f.split('.').pop()]});fs.createReadStream(f).pipe(r)});
+(async()=>{await new Promise(r=>srv.listen(0,r));const b=await chromium.launch({});const p=await b.newPage({viewport:{width:+w,height:+h}}),errs=[];p.on('pageerror',e=>errs.push(e.message));
+const T=Date.now(),shot=n=>p.screenshot({path:`${require('os').tmpdir()}/simasbury-${lvl}-${w}-${n}.png`});
+await p.goto('http://localhost:'+srv.address().port);await p.waitForSelector('#levels button');await p.waitForTimeout(700);await shot('menu');await p.click('#lv-'+lvl);await p.waitForTimeout(900);await p.click('#ok');await p.click('#fast');
+let n=0,over,clicks=0,used=[];while(Date.now()-T<54000){over=await p.evaluate(()=>__sim.S.over);if(over)break;n++;
+ if(mode==='idle'){if(n===1){await p.click('#near');}}
+ else{const st=await p.evaluate(()=>{const S=__sim.S,B=Sim.B(),F=S.b.map((s,i)=>i).filter(i=>S.b[i].s===1);const o={F:F.length,crew:{},fav:Object.keys(Sim.FAVOURS).filter(k=>!S.used[k]&&Sim.hasFavour(S,k)&&!Sim.ready(S,k))};for(const k in S.crew){const u=S.crew[k];o.crew[k]=u.to>=0&&S.b[u.to].s===1}const i=F.sort((a,b)=>S.b[b].tr?1:-1)[0];o.q=i==null?null:__sim.px(...B[i].c);return o});
+  if(st.F)for(const k in st.crew)if(!st.crew[k]){await p.click('#c-'+k);if(k==='ladder'&&st.q&&st.q[0]>20&&st.q[1]>70&&st.q[1]<h-90&&st.q[0]<(w>860?w-410:w-60)){await p.mouse.click(...st.q);clicks++}else await p.click('#near')}
+  if(st.F>=2&&st.fav.length){const k=st.fav[0];await p.click('#f-'+k);used.push(k);if(k==='cream'||k==='sheets'){if(st.q&&st.q[1]>70)await p.mouse.click(...st.q);else await p.keyboard.press('Escape')}await p.waitForTimeout(500);if(used.length<5)await shot('fav-'+k)}}
+ if(n===12||n===30)await shot('n'+n);await p.waitForTimeout(700)}
+await p.waitForTimeout(2300);await shot('end');console.log(lvl,mode,over,JSON.stringify(await p.evaluate(()=>({t:Math.round(__sim.S.t),lost:__sim.S.lost,saved:__sim.S.saved,paper:document.querySelector('article h2')?.textContent,best:localStorage['simasbury-best']}))),'mapclicks',clicks,'fav',used.join(),errs);await b.close();srv.close()})().catch(e=>{console.error(lvl,e.message);process.exit(1)});

@@ -1,0 +1,15 @@
+# Placing a sheet on the map.
+area:                          # west, south, east, north: a box around the sheet, up to
+  asbury_1890_s35: [-74.018, 40.213, -74.000, 40.226]    # about a mile across
+osm_url: https://api.openstreetmap.org/api/0.6/map?bbox=
+fit:
+  shrink: 4                    # find the street edges at a quarter of full size
+  ink_contrast: 18             # darker than its surroundings by this much is ink
+  sample_ft: 15                # one measurement per this much street
+  half_width_ft: [12, 75]      # curb to street center, least and most
+  letter_ft: 9                 # a mark thinner than this is lettering or a pipe, not a block
+  same_width_ft: 5             # a street keeps its width to within this
+  max_spread_ft: 4.5           # drop a street whose measurements scatter more than this
+  min_samples: 8               # per street
+  point_weight: 2              # a hand point pulls like 4 street samples (this, squared)
+  max_stretch: 0.05            # more than this between the two directions is a bad fit

@@ -1,0 +1,48 @@
+# Which vision model reads the crops. Pick one here or with --reader.
+default: hosted
+readers:
+  hosted:                      # Claude API. Needs ANTHROPIC_API_KEY or `ant auth login`.
+    kind: claude
+    model: claude-opus-5-6
+    effort: low
+    # USD per million tokens, as listed on 2026-12-10. Check before a big run:
+    # https://platform.claude.com/docs/en/about-claude/pricing
+    input_price: 4.00
+    output_price: 20.00
+    output_tokens: [250, 900]  # guess per crop, low and high, thinking included
+  local:                       # Ollama on this machine. No cost, nothing leaves it.
+    kind: ollama
+    model: qwen2.5vl:7b        # any vision model you have pulled
+    url: http://localhost:11434
+crop:
+  margin_px: 130               # about 16 ft: wide enough for street numbers
+  scale: 2                     # enlarge small lettering
+  max_edge_px: 1568
+workers: 4
+prompt: |
+  This is a crop from an 1890 Sanborn fire insurance map. Read ONLY the building
+  outlined in magenta. The rest is there for context. The crop has been turned to
+  square up the building, so its text may still run sideways or upside down. Large
+  names can run past the outline; read them whole if they belong to the building.
+
+  Return four values, each with your confidence from 0 to 1.
+  - use: what the lettering inside the outline says the building is used for, in
+    lower case. Expand only these abbreviations: S. = store, Dwg. = dwelling,
+    Off. = office, Ins. = insurance, Print'g = printing, Hardw. = hardware,
+    Furnish'g = furnishing, Restaur't = restaurant, Ho. = house. Copy anything
+    else as printed. If the building is split by a wall or partition line, list the
+    uses in every part. Include a use printed just outside if it plainly labels this
+    building. "Open 1st" describes the ground floor and is not a use. Join different uses with "; ". List a repeated use once.
+    An X drawn corner to corner across the building means "stable".
+  - stories: the small digit in a corner, such as 1, 2 or 1.5 for "1 1/2". If
+    parts differ, give the highest. Not stories: a small x (shingle roof), a circle
+    or dot (roof type), a boxed digit (skylight), and long street numbers.
+  - name: a proper name such as "Central Hall" or "Ashton Cottage", if printed.
+  - address: the street number or numbers printed beside this building, such as
+    "701" or "202; 204". Digits only, with 1/2 kept as in "220 1/2".
+    Use null if any digit is cut off by the edge of the picture, or if the number
+    belongs to a neighbouring building.
+
+  Never guess. If a value is missing, cut off or unreadable, return null for it and
+  for its confidence. A blank building with no lettering has a null use. Many
+  buildings have only a story digit.

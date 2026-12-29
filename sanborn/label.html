@@ -1,0 +1,60 @@
+<!doctype html><meta charset="utf-8"><title>Label blocks</title>
+<style>
+body{margin:0;font:14px system-ui;display:flex;height:100vh;color:#222}
+#v{flex:1;overflow:hidden;background:#777}svg{width:100%;height:100%;display:block}
+#s{width:270px;padding:12px;overflow:auto;box-sizing:border-box}
+label{display:block;margin:8px 0}input:not([type=checkbox]),select{width:100%;box-sizing:border-box;padding:4px}
+button{margin:3px 3px 3px 0;padding:5px 8px}polygon{fill-opacity:.12;stroke-width:4;cursor:pointer}
+circle{fill:#fff;stroke:#c0f;stroke-width:3;cursor:move}small{color:#555;line-height:1.5;display:block}
+</style>
+<div id=v><svg id=g><g id=w></g></svg></div>
+<div id=s><select id=blk aria-label="Block"></select><p id=n></p>
+<form id=f><b id=id></b>
+<label>Material<select name=material></select></label>
+<label>Use (blank = unreadable)<input name=use></label>
+<label>Stories (blank = unreadable)<input name=stories type=number step=.5 min=0></label>
+<label>Name<input name=name></label>
+<label><input type=checkbox name=verified> Checked by me (Enter)</label></form>
+<button id=new>Draw new</button><button id=del>Delete building</button><button id=undo>Undo</button><br>
+<button id=save><b>Download labels</b></button>
+<small>Orange = not checked, green = checked.<br>Wheel zooms, dragging the background pans.<br>Drag a corner to move it. Double-click an edge to add a corner, Alt-click a corner to remove it.<br>Draw new: click the corners, double-click to finish, Esc to cancel.<br>Enter marks the building as checked and jumps to the next one.<br>Your work is kept in this browser until you download it.</small></div>
+<script>
+const D=/*DATA*/,KEY='labels-'+D.sheet+'-'+D.version,$=q=>document.querySelector(q),NS='http://www.w3.org/2000/svg';
+let F=D.features;try{F=JSON.parse(localStorage[KEY])||F}catch(e){}
+let b=D.blocks[0],sel=null,draw=null,hist=[],V={x:0,y:0,k:.4};
+const el=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.append(e);return e};
+const keep=()=>{try{localStorage[KEY]=JSON.stringify(F)}catch(e){}};
+const snap=()=>{hist.push(JSON.stringify(F));if(hist.length>50)hist.shift()};
+const pts=f=>f.geometry.coordinates[0].slice(0,-1),set=(f,p)=>f.geometry.coordinates=[[...p,p[0]]];
+const mouse=e=>{const r=$('#g').getBoundingClientRect();return[Math.round((e.clientX-r.left-V.x)/V.k+b.x),Math.round((e.clientY-r.top-V.y)/V.k+b.y)]};
+const mine=()=>F.filter(f=>f.properties.block==b.block);
+function view(){$('#w').setAttribute('transform',`translate(${V.x} ${V.y}) scale(${V.k}) translate(${-b.x} ${-b.y})`)}
+function render(){const w=$('#w');w.replaceChildren();el('image',{href:b.img,x:b.x,y:b.y,width:b.w,height:b.h},w);
+ for(const f of mine()){const c=f===sel?'#c0f':f.properties.verified?'#080':'#e60';
+  const p=el('polygon',{points:pts(f).join(' '),stroke:c,fill:c},w);p.onclick=e=>{if(!draw&&!moved)pick(f)};
+  if(f===sel)p.ondblclick=e=>{const m=mouse(e),q=pts(f);let best=[1e9,0];q.forEach((a,i)=>{const c=q[(i+1)%q.length],dx=c[0]-a[0],dy=c[1]-a[1],t=Math.max(0,Math.min(1,((m[0]-a[0])*dx+(m[1]-a[1])*dy)/(dx*dx+dy*dy||1))),d=Math.hypot(m[0]-a[0]-t*dx,m[1]-a[1]-t*dy);if(d<best[0])best=[d,i]});snap();q.splice(best[1]+1,0,m);set(f,q);keep();render()}}
+ if(sel)pts(sel).forEach((q,i)=>{const c=el('circle',{cx:q[0],cy:q[1],r:7},w);c.onpointerdown=e=>{e.stopPropagation();if(e.altKey){const p=pts(sel);if(p.length>3){snap();p.splice(i,1);set(sel,p);keep();render()}return}snap();drag={i}}});
+ if(draw)el('polyline',{points:draw.join(' '),fill:'none',stroke:'#c0f','stroke-width':4},w);
+ const m=mine();$('#n').textContent=`${m.filter(f=>f.properties.verified).length} of ${m.length} checked`;
+ $('#f').hidden=!sel;view()}
+function pick(f){sel=f;if(f){$('#id').textContent=f.properties.id;for(const k of['material','use','stories','name'])$('#f')[k].value=f.properties[k]??'';$('#f').elements.verified.checked=!!f.properties.verified}render()}
+let drag=null,pan=null,moved=false;
+$('#g').onpointerdown=e=>{moved=false;if(!draw)pan=[e.clientX,e.clientY,V.x,V.y]};
+onpointermove=e=>{if(drag){const p=pts(sel);p[drag.i]=mouse(e);set(sel,p);render()}else if(pan){if(Math.hypot(e.clientX-pan[0],e.clientY-pan[1])>4)moved=true;V.x=pan[2]+e.clientX-pan[0];V.y=pan[3]+e.clientY-pan[1];view()}};
+onpointerup=()=>{if(drag)keep();drag=pan=null};
+$('#g').addEventListener('wheel',e=>{e.preventDefault();const r=$('#g').getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top,k=Math.min(6,Math.max(.1,V.k*Math.exp(-e.deltaY/600)));V.x=x-(x-V.x)*k/V.k;V.y=y-(y-V.y)*k/V.k;V.k=k;view()},{passive:false});
+$('#g').onclick=e=>{if(draw&&e.detail<2){draw.push(mouse(e));render()}};
+$('#g').addEventListener('dblclick',e=>{if(!draw)return;e.stopPropagation();if(draw.length>2){snap();const ids=mine().map(f=>+f.properties.id.split('-')[1]),f={type:'Feature',geometry:{type:'Polygon',coordinates:[]},properties:{id:`b${b.block}-${String(Math.max(0,...ids)+1).padStart(2,'0')}`,block:b.block,material:D.materials[0],use:null,stories:null,name:null,verified:false}};set(f,draw);F.push(f);draw=null;keep();pick(f)}},true);
+$('#f').oninput=()=>{if(!sel)return;const p=sel.properties,f=$('#f');for(const k of['material','use','name'])p[k]=f[k].value.trim()||null;p.stories=f.stories.value===''?null:+f.stories.value;p.verified=f.elements.verified.checked;keep();render()};
+$('#f').onsubmit=e=>e.preventDefault();
+onkeydown=e=>{if(e.key=='Escape'){draw=null;render()}if(e.key=='Enter'&&sel){e.preventDefault();sel.properties.verified=true;keep();const m=mine(),i=m.indexOf(sel);pick([...m.slice(i+1),...m.slice(0,i)].find(f=>!f.properties.verified)||sel)}};
+$('#new').onclick=()=>{sel=null;draw=[];render()};
+$('#del').onclick=()=>{if(sel){snap();F.splice(F.indexOf(sel),1);keep();pick(null)}};
+$('#undo').onclick=()=>{if(hist.length){F=JSON.parse(hist.pop());keep();pick(null)}};
+$('#save').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({type:'FeatureCollection',units:'sheet pixels, y down',sheet:D.sheet,features:F},null,1)],{type:'application/json'}));a.download=D.sheet+'.json';a.click()};
+for(const m of D.materials)$('#f').material.add(new Option(m,m));
+for(const x of D.blocks)$('#blk').add(new Option('Block '+x.block,x.block));
+function fit(){const r=$('#g').getBoundingClientRect();V.k=Math.min(r.width/b.w,r.height/b.h);V.x=(r.width-b.w*V.k)/2;V.y=0}
+$('#blk').onchange=e=>{b=D.blocks.find(x=>x.block==e.target.value);fit();pick(null)};
+fit();render();
+</script>

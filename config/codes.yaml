@@ -1,0 +1,38 @@
+# Sanborn codes and tuning values. Edit here, not in the code.
+# Meanings come from the printed key supplied for this volume.
+materials:            # fill colors looked for on the sheet (RGB as scanned)
+  frame:         {rgb: [247, 231, 132], key: "Frame building"}
+  brick:         {rgb: [247, 198, 198], key: "Brick building"}
+  frame_special: {rgb: [173, 198, 148], key: "Frame special"}
+not_detected:         # in the key, not seen on sheet 35, so no color sampled yet
+  brick_special:      "green inside a pink border"
+  fireproof:          "orange"
+  iron:               "gray-blue"
+  iron_clad_frame:    "yellow inside a gray-blue border"
+  brick_stone_front:  "pink with a blue strip on the front"
+ignored:              # never a building by itself
+  paper: [255, 239, 222]
+  blue:  [165, 206, 214]     # water, hydrants, stone fronts
+symbols:              # for the read stage
+  "S.": store
+  "D": dwelling
+  "Dwg.": dwelling
+  full_x: stable
+  small_x: shingle roof      # not a story count
+  open_circle: slate or tin roof
+  filled_dot: composition roof
+  boxed_digit: skylight      # stories lit, not a story count
+  digit_in_blue_strip: building height
+segment:
+  median_px: 7               # smooths palette dithering before color matching
+  ink_l_max: 62              # CIE L* below this is ink
+  ink_contrast: 16           # or darker than its surroundings by this much
+  max_color_dist: 24         # CIE ab distance; beyond this a pixel is unknown
+  seal_px: 1                 # widen ink so hairline gaps do not leak
+  min_region_px: 900         # smaller pieces are letter holes: merge or drop
+  sliver_px: 38              # narrower pieces are stair treads or wall strips
+  porch_max_width_px: 90
+  porch_max_ink: 0.955       # ink coverage of the outer edge; dashed is lower
+  stain_max_ink: 0.03        # color with hardly any ink in or around it is a stain
+  fringe_px: 14              # paint outside the outline, thinner than this, is dropped
+  simplify_px: 3

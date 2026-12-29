@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><link rel="icon" href="data:,"><title>Place the sheet on the map</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;height:100vh;display:grid;grid-template-columns:1fr 390px;font:15px/1.45 system-ui,sans-serif;color:#1f2328}
+#map{position:relative;overflow:hidden;background:#d9d5cc;cursor:grab;touch-action:none;user-select:none}#map.draw{cursor:crosshair}
+#world{position:absolute;transform-origin:0 0}#world img,#world svg{position:absolute;left:0;top:0;width:100%;height:100%}
+polyline{fill:none;stroke-width:calc(3px*var(--u))}.st{stroke:#c4008f}.bd{stroke:#c40000;stroke-width:calc(1.5px*var(--u))}
+.mid{fill:#0068c4}.pt{fill:#fff;stroke:#1f2328;stroke-width:calc(3px*var(--u))}
+text{font:600 14px system-ui;paint-order:stroke;stroke:#fff;stroke-width:4px}
+#tools{position:absolute;left:12px;bottom:12px;display:flex;gap:8px}
+aside{overflow:auto;padding:14px 16px;border-left:1px solid #c9ccd1}h2{font-size:16px;margin:18px 0 6px}h2:first-child{margin-top:0}
+p{margin:6px 0}button,select,input{font:inherit;color:inherit;background:#fff;border:1px solid #9aa1a9;border-radius:5px;padding:6px 10px}
+select,input[type=text]{width:100%;margin:4px 0}button{cursor:pointer}button.main{background:#0068c4;border-color:#0068c4;color:#fff}
+:focus-visible{outline:3px solid #7db9f0}label{display:block;margin:6px 0}ul{list-style:none;padding:0;margin:0}
+li{display:flex;gap:8px;justify-content:space-between;align-items:center;border-bottom:1px solid #e6e8eb;padding:6px 0}
+#msg{color:#a5360a}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:3px 0;border-bottom:1px solid #e6e8eb}td+td,th+th{text-align:right}
+</style>
+<div id="map"><div id="world"><img src="sheet.jpg" alt="The scanned sheet" draggable="false"><svg id="svg"></svg></div>
+<div id="tools"><button id="fit">Whole sheet</button></div></div>
+<aside><h2>Placement</h2><div id="sum"></div><p id="msg" role="alert"></p>
+<label><input type="checkbox" id="edges"> Refine on the street edges</label>
+<label><input type="checkbox" id="showb" checked> Show today's buildings (red)</label>
+<h2>Points set by hand</h2><ul id="pts"></ul><p><button id="add">Add a point</button></p>
+<div id="new" hidden><p id="step"></p><div id="where" hidden><label>Street crossing<select id="cross"></select></label>
+<label>or latitude, longitude<input type="text" id="ll" placeholder="40.2164, -74.0119"></label>
+<button class="main" id="ok">Save point</button> <button id="no">Cancel</button></div></div>
+<h2>Streets used</h2><table id="used"></table></aside>
+<script>
+const [W,H]=__SIZE__,$=s=>document.querySelector(s),map=$('#map'),world=$('#world'),svg=$('#svg');
+let S,view={x:0,y:0,k:.1},adding=false,spot=null,busy=false;
+svg.setAttribute('viewBox',`0 0 ${W} ${H}`);world.style.width=W+'px';world.style.height=H+'px';
+const ns=(t,a,s)=>{const e=document.createElementNS('http://www.w3.org/2000/svg',t);for(const k in a)e.setAttribute(k,a[k]);if(s)e.textContent=s;return e};
+const el=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e};
+function place(){world.style.transform=`translate(${view.x}px,${view.y}px) scale(${view.k})`;world.style.setProperty('--u',1/view.k);
+ for(const c of svg.querySelectorAll('circle'))c.setAttribute('r',(c.classList.contains('pt')?7:3.5)/view.k);for(const t of svg.querySelectorAll('text'))t.style.fontSize=14/view.k+'px',t.style.strokeWidth=4/view.k+'px'}
+function fit(){view.k=Math.min(map.clientWidth/W,map.clientHeight/H);view.x=(map.clientWidth-W*view.k)/2;view.y=(map.clientHeight-H*view.k)/2;place()}
+function draw(){svg.replaceChildren();if($('#showb').checked)for(const b of S.buildings)svg.append(ns('polyline',{points:b.join(' '),class:'bd'}));
+ for(const b of S.streets)svg.append(ns('polyline',{points:b.join(' '),class:'st'}));for(const p of S.middles)svg.append(ns('circle',{cx:p[0],cy:p[1],class:'mid'}));
+ const all=S.points.map((p,i)=>[p.px,i+1]);if(spot)all.push([spot,'new']);for(const[p,n]of all){svg.append(ns('circle',{cx:p[0],cy:p[1],class:'pt'}),ns('text',{x:p[0]+12/view.k,y:p[1]},n))}
+ $('#edges').checked=S.edges;$('#msg').textContent=S.problem||'';
+ $('#sum').replaceChildren(...(S.model?[S.rms!=null?`Street middles are ${S.rms} ft from the map's center lines (RMS).`:'Placed from the points alone.',S.check?`Independent check: today's building fronts are ${S.check.median_ft} ft from the block edges (median), and 80% are within ${S.check.p80_ft} ft.`:'',`Scale ${S.scale.join(' and ')} pixels per foot, ${S.model}.`].filter(Boolean).map(t=>el('p',{textContent:t})):[]));
+ $('#pts').replaceChildren(...S.points.map((p,i)=>el('li',{},`${i+1}. ${p.streets?p.streets.join(' and '):p.lonlat[1].toFixed(5)+', '+p.lonlat[0].toFixed(5)}`+(p.off_ft!=null?` (off by ${p.off_ft} ft)`:''),el('button',{textContent:'Remove',onclick:()=>act('remove',{n:i})}))));
+ if(!S.points.length)$('#pts').append(el('li',{textContent:'None. The fit does not need any here unless it looks wrong.'}));
+ $('#used').replaceChildren(...(S.used&&Object.keys(S.used).length?[el('tr',{},el('th',{textContent:'Street'}),el('th',{textContent:'Average off'})),...Object.entries(S.used).map(([n,u])=>el('tr',{},el('td',{textContent:n}),el('td',{textContent:u.mean_off_ft+' ft'})))]:[]));place()}
+async function act(n,b){if(busy)return false;busy=true;$('#msg').textContent='Fitting…';try{const r=await fetch(n,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)}),d=await r.json();
+ if(!r.ok){$('#msg').textContent=d.error;return false}S=d;draw();return true}catch(e){$('#msg').textContent='Not saved. Is "sanborn georef" still running in the terminal?';return false}finally{busy=false}}
+function stop(){adding=false;spot=null;$('#new').hidden=true;map.classList.remove('draw');draw()}
+$('#add').onclick=()=>{adding=true;spot=null;$('#new').hidden=false;$('#where').hidden=true;$('#step').textContent='Zoom in and click the middle of a street crossing on the sheet.';map.classList.add('draw')};
+function chosen(p){spot=p;$('#step').textContent='Which place is that on the map?';$('#where').hidden=false;$('#ll').value='';
+ const d=c=>c.px?Math.hypot(c.px[0]-p[0],c.px[1]-p[1]):0;$('#cross').replaceChildren(...S.crossings.map((c,i)=>[c,i]).sort((a,b)=>d(a[0])-d(b[0])||a[0].streets.join().localeCompare(b[0].streets.join())).map(([c,i])=>el('option',{value:i,textContent:c.streets.join(' and ')})));draw()}
+$('#ok').onclick=async()=>{const t=$('#ll').value.trim(),c=S.crossings[$('#cross').value];let q;
+ if(t){const v=t.split(/[,\s]+/).map(Number);if(v.length!==2||v.some(isNaN)){$('#msg').textContent='Type latitude, longitude, such as 40.2164, -74.0119.';return}q={lonlat:[v[1],v[0]],streets:null}}else q={lonlat:c.lonlat,streets:c.streets};
+ if(await act('add',{px:spot,...q}))stop()};
+$('#no').onclick=stop;$('#fit').onclick=fit;$('#showb').onchange=draw;$('#edges').onchange=async e=>{if(!await act('edges',{on:e.target.checked}))draw()};
+let down=null;const at=e=>{const r=map.getBoundingClientRect();return[(e.clientX-r.left-view.x)/view.k,(e.clientY-r.top-view.y)/view.k]};
+map.onpointerdown=e=>{if(e.target.closest('#tools')||e.button)return;down={x:e.clientX,y:e.clientY,vx:view.x,vy:view.y,m:false};map.setPointerCapture(e.pointerId)};
+map.onpointermove=e=>{if(!down)return;const dx=e.clientX-down.x,dy=e.clientY-down.y;if(Math.hypot(dx,dy)>4)down.m=true;if(down.m){view.x=down.vx+dx;view.y=down.vy+dy;place()}};
+map.onpointercancel=()=>down=null;map.onpointerup=e=>{const d=down;down=null;if(d&&!d.m&&adding)chosen(at(e))};
+map.addEventListener('wheel',e=>{e.preventDefault();const r=map.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top,k=Math.min(3,Math.max(.05,view.k*Math.exp(-e.deltaY*.0015))),f=k/view.k;view.x=x-(x-view.x)*f;view.y=y-(y-view.y)*f;view.k=k;place()},{passive:false});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&adding)stop()});
+fetch('state').then(r=>r.json()).then(s=>{S=s;fit();draw()});
+</script></html>
