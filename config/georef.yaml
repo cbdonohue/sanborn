@@ -1,6 +1,7 @@
 # Placing a sheet on the map.
 area:                          # west, south, east, north: a box around the sheet, up to
   asbury_1890_s35: [-74.018, 40.213, -74.000, 40.226]    # about a mile across
+  asbury_1890_s36: [-74.018, 40.213, -74.000, 40.226]
 osm_url: https://api.openstreetmap.org/api/0.6/map?bbox=
 fit:
   shrink: 4                    # find the street edges at a quarter of full size

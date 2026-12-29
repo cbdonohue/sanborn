@@ -54,9 +54,9 @@ scans, so here `human` and `checked` do not mean that a person looked. The other
 uncorrected and some are wrong. `asbury_1890_s35_read.json` is the model's first answer for
 sheet 35, without corrections.
 
-The correction files themselves (`data/corrections/`) are not in this repository. They are only on the
-computer where the review page runs, so an export made from a fresh clone will not have them.
-Sheet 36's map area and hand-set points are not here either.
+`data/corrections/` and `data/points/` hold copies of the correction files for both sheets and the
+hand-set points for sheet 36. They are a snapshot from 2026-12-29: the working copies are on the
+computer where the review page runs, and later corrections do not arrive here on their own.
 
 ## Reading
 

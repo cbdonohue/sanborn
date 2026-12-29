@@ -1,0 +1,66 @@
+{
+ "sheet": "asbury_1890_s36.tif",
+ "use_street_edges": true,
+ "points": [
+  {
+   "px": [
+    1000.0,
+    2775.0
+   ],
+   "lonlat": [
+    -74.0116272,
+    40.2171726
+   ],
+   "streets": [
+    "Bangs Avenue",
+    "Bond Street"
+   ],
+   "source": "hand"
+  },
+  {
+   "px": [
+    7428.0,
+    6245.0
+   ],
+   "lonlat": [
+    -74.0092859,
+    40.219026
+   ],
+   "streets": [
+    "Emory Street",
+    "Sewall Avenue"
+   ],
+   "source": "hand"
+  },
+  {
+   "px": [
+    3150.0,
+    6245.0
+   ],
+   "lonlat": [
+    -74.009812,
+    40.2175688
+   ],
+   "streets": [
+    "Emory Street",
+    "Summerfield Avenue"
+   ],
+   "source": "hand"
+  },
+  {
+   "px": [
+    5265.0,
+    2745.0
+   ],
+   "lonlat": [
+    -74.011104,
+    40.2186299
+   ],
+   "streets": [
+    "Bond Street",
+    "Monroe Avenue"
+   ],
+   "source": "hand"
+  }
+ ]
+}
