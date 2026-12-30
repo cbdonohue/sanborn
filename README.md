@@ -10,8 +10,8 @@ The example is Asbury Park, New Jersey, in 1890: 2,895 buildings from 21 sheets,
 
 See it live: [the map](https://chrisdonohue.com/map/), [a walk through the town in 3D](https://chrisdonohue.com/walk/)
 and [SimAsbury 1890](https://chrisdonohue.com/game/), a fire-chief game. To use the data, take the whole
-town from [results/checked/](results/checked/), and see [Saved results](#saved-results). The map shows the same
-data. The walk doesn't have the checked values yet.
+town from [results/checked/](results/checked/), and see [Saved results](#saved-results). The map and the walk show
+the same data.
 
 **How far to trust it.** A computer read the maps. The tool was built and scored on sheet 35. Every reading that
 looked doubtful, 895 buildings in all, was then compared with the scan by Claude, not by a person, and 29 are
@@ -60,7 +60,7 @@ The full scans are not in this repository. Princeton University Library has
 | results/ | Saved results, see below |
 | web/browser-map/ | Browser map of the whole town over today's streets |
 | web/simasbury/ | SimAsbury 1890, a fire-chief game on sheet 35. It still has the addresses from before the corrections |
-| web/walk-1890/ | Walk through the whole town in 3D, plus model files for Blender and game engines |
+| web/walk-1890/ | Walk through the whole town in 3D, with then and now photos, plus model files for Blender and game engines |
 
 To open the map, the game or the walk, run `python3 -m http.server -d web 8000` and go to
 http://localhost:8000/browser-map/site/, http://localhost:8000/simasbury/ or
@@ -214,8 +214,15 @@ several rooms makes them one stable. Lettering never divides. Coordinates are sh
   [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/). `web/browser-map/site/today.json` and the
   shorelines in `web/walk-1890/site/town.json` are taken from it, and the building positions were fitted to it.
   If you change and share that data, the same license applies.
-- **1892 photos** in `web/walk-1890/site/`: *Asbury Park & Ocean Grove*, George F. Bacon, 1892, from the Library of
-  Congress copy [on archive.org](https://archive.org/details/asburyparkoceang00baco), listed there as not in copyright.
+- **Old photos** in `web/walk-1890/site/`, 1892 to about 1905: from books and prints in the Library of Congress, public
+  domain or with no known restrictions. [The walk's README](web/walk-1890/README.md) lists each source.
+- **Recent photos** (`now-*.webp` there), from Wikimedia Commons, made smaller. Three by Acroterion are under
+  [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): the
+  [Steinbach building](https://commons.wikimedia.org/wiki/File:Steinbach_building_Asbury_Park_NJ1.jpg),
+  [Wonder Bar](https://commons.wikimedia.org/wiki/File:Wonder_Bar_NJ1.jpg) and
+  [Asbury Lanes](https://commons.wikimedia.org/wiki/File:Asbury_Lanes_NJ1.jpg). The
+  [boardwalk](https://commons.wikimedia.org/wiki/File:Asbury_Park_Boardwalk_New_Jersey_2024.jpg) by Euthman is under
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - **Rough placement of the sheets:** [mapsnap](https://github.com/danvk/mapsnap).
 
 The code is under the [MIT license](LICENSE). That covers the code only, not the scans, the photos or the

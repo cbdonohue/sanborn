@@ -352,7 +352,7 @@ const Town = (() => {
       cone('trim', 0, 0, 0, .19, 4.6, 7, C('#6f5d49'), [[1, 0], [.7, .5], [.4, 1]]);
       bk = {}; leafG = Lf.mesh(leafM).geometry; trunkG = Tr.mesh(M.trim).geometry;
     }
-    function trees(list, g) { for (const [G, mat] of [[leafG, leafM], [trunkG, M.trim]]) { const m = new THREE.InstancedMesh(G, mat, list.length), o = new THREE.Object3D(); list.forEach((t, i) => { o.position.set(t[0], .05, t[1]); o.scale.set(t[2], t[2] * 1.05, t[2]); o.rotation.y = t[3]; o.updateMatrix(); m.setMatrixAt(i, o.matrix); }); m.castShadow = true; m.computeBoundingSphere(); m.name = mat === leafM ? 'leaves' : 'trunks'; g.add(m); } }
+    function trees(list, g) { for (const [G, mat] of [[leafG, leafM], [trunkG, M.trim]]) { const m = new THREE.InstancedMesh(G, mat, list.length), o = new THREE.Object3D(); m.layers.set(1); list.forEach((t, i) => { o.position.set(t[0], .05, t[1]); o.scale.set(t[2], t[2] * 1.05, t[2]); o.rotation.y = t[3]; o.updateMatrix(); m.setMatrixAt(i, o.matrix); }); m.castShadow = true; m.computeBoundingSphere(); m.name = mat === leafM ? 'leaves' : 'trunks'; g.add(m); } }
     const home = T.blocks[1][4]; for (let k = 0, n = 0; ; k++) { const left = stream(home[0], home[1], 60, 95); n = Math.max(n, left); tick(1 - left / (n + 1)); if (!left) break; await new Promise(r => setTimeout(r)); }
     return finish();
 

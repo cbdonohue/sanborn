@@ -183,6 +183,7 @@ def one(i):
         if p[s+'_model']=='human':o[k+'c']=2
     if p.get('lot') is not None:o['l']=p['lot']
     if p.get('to_check'):o['x']=p['to_check']
+    if p.get('review')=='checked':o['k']=1      # looked at again on the scan by Claude, not by a person
     if por:o['p']=[R(ccw(q.exterior.coords)) for q in por];o['f']=R(ccw(g.exterior.coords))
     o['q']=rects(main)
     return o
