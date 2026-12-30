@@ -9,13 +9,14 @@ The example is Asbury Park, New Jersey, in 1890: 2,914 buildings from 21 sheets,
 [![The 1890 buildings over today's streets](docs/map.jpg)](https://chrisdonohue.com/map/)
 
 See it live: [the map](https://chrisdonohue.com/map/), [a walk through the town in 3D](https://chrisdonohue.com/walk/)
-and [SimAsbury 1890](https://chrisdonohue.com/game/), a fire-chief game. To use the data, start with
-[Saved results](#saved-results).
+and [SimAsbury 1890](https://chrisdonohue.com/game/), a fire-chief game. To use the data, take the whole
+town from [results/checked/](results/checked/), and see [Saved results](#saved-results). The map and the walk don't
+have the checked values yet.
 
-**How far to trust it.** A computer read the maps. The tool was built and scored on sheet 35. Sheets 35 and 36
-were compared with the scans and partly corrected. Nobody has checked the other 19, where hundreds of
-buildings are marked as doubtful. An empty value means that it was unreadable or not there. It is a side
-project for one user, not a finished product.
+**How far to trust it.** A computer read the maps. The tool was built and scored on sheet 35. Every reading that
+looked doubtful, 895 buildings in all, was then compared with the scan by Claude, not by a person, and 29 are
+still open. The other readings were only spot-checked, so some are wrong. An empty value means that it was
+unreadable or not there. It is a side project for one user, not a finished product.
 
 ## Running it
 
