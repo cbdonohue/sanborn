@@ -9,7 +9,8 @@ readers:
     # https://platform.claude.com/docs/en/about-claude/pricing
     input_price: 4.00
     output_price: 20.00
-    output_tokens: [250, 900]  # guess per crop, low and high, thinking included
+    # measured on sheet 35, 2026-12-30: 138 on average for a first look, 42 for a second
+    output_tokens: [130, 300]  # per crop, low and high, thinking included
   local:                       # Ollama on this machine. No cost, nothing leaves it.
     kind: ollama
     model: qwen2.5vl:7b        # any vision model you have pulled
@@ -46,6 +47,10 @@ prompt: |
     "701" or "202; 204". Digits only, with 1/2 kept as in "220 1/2".
     Use null if any digit is cut off by the edge of the picture, or if the number
     belongs to a neighbouring building.
+    1 and 7 look alike here: the 7 has a clear bar at the top, the 1 at most a short
+    flag. Compare with the other numbers in the picture to see how each digit is drawn.
+    Neighbouring numbers usually run in order. Use that to check what you see, never
+    to fill in a digit you cannot see.
 
   Never guess. If a value is missing, cut off or unreadable, return null for it and
   for its confidence. A blank building with no lettering has a null use. Many
@@ -65,8 +70,8 @@ address_prompt: |
     pipe size such as 4" W.P. and the story digits inside buildings are not addresses.
   - 1 and 7 look alike here: the 7 has a clear bar at the top, the 1 at most a short
     flag. Compare with the other numbers in the picture to see how each digit is drawn.
-  - One side of a street has either odd or even numbers, in order. Use that to check what
-    you see, never to fill in a digit you cannot see.
+  - Neighboring numbers usually run in order. Use that to check what you see, never to
+    fill in a digit you cannot see.
 
   Never guess. If no number is level with this building, or any digit is unreadable or
   cut off by the edge of the picture, return null for both.

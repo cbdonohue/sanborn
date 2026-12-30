@@ -1,0 +1,55 @@
+# The hands-off run: every sheet of one volume, from scan to map data.
+volume: asbury_1890
+index: config/street_index.yaml
+area: [-74.032, 40.211, -73.996, 40.234]      # west, south, east, north: the whole town
+scans:                         # Princeton's public image service, from its OpenGeoMetadata records
+  35: ["https://iiif-cloud.princeton.edu/iiif/2/78%2F1b%2F2e%2F781b2ea4ef434a84abf5b44b52a65629%2Fintermediate_file", 8223, 10083]
+  36: ["https://iiif-cloud.princeton.edu/iiif/2/cc%2F60%2Fd4%2Fcc60d4f2c3ed496db5a009fc14c1cfd6%2Fintermediate_file", 8160, 9882]
+  37: ["https://iiif-cloud.princeton.edu/iiif/2/80%2F16%2F3d%2F80163df04b0e4386bbe95cfaf4914731%2Fintermediate_file", 8431, 9885]
+  38: ["https://iiif-cloud.princeton.edu/iiif/2/4e%2F80%2F89%2F4e80895801ed49ad94c0646ebe30eb55%2Fintermediate_file", 8478, 9930]
+  39: ["https://iiif-cloud.princeton.edu/iiif/2/ad%2F75%2F02%2Fad75023d1bfd41bea25e1defcd4a57e9%2Fintermediate_file", 8203, 9792]
+  40: ["https://iiif-cloud.princeton.edu/iiif/2/69%2F8c%2F6b%2F698c6bcdc2c74135a7135d9e349aedcb%2Fintermediate_file", 8272, 9885]
+  41: ["https://iiif-cloud.princeton.edu/iiif/2/ba%2F1d%2F91%2Fba1d91141162492db6254656eacd141e%2Fintermediate_file", 8358, 10002]
+  42: ["https://iiif-cloud.princeton.edu/iiif/2/c3%2F28%2F0e%2Fc3280e87b44c4c7493a3961c6cf87145%2Fintermediate_file", 8211, 9906]
+  43: ["https://iiif-cloud.princeton.edu/iiif/2/73%2F72%2F79%2F737279ca16fc4959951a2b0641041f6b%2Fintermediate_file", 8216, 9872]
+  44: ["https://iiif-cloud.princeton.edu/iiif/2/bc%2F07%2Ff2%2Fbc07f2f3006f4527bf4076ec6b526326%2Fintermediate_file", 8200, 9851]
+  45: ["https://iiif-cloud.princeton.edu/iiif/2/7f%2F5a%2F5b%2F7f5a5bc7afdc4c66a6e7d3547303f708%2Fintermediate_file", 8203, 9763]
+  46: ["https://iiif-cloud.princeton.edu/iiif/2/78%2F9e%2F01%2F789e01cd12e74342bc41a1c73845c57e%2Fintermediate_file", 8088, 10092]
+  47: ["https://iiif-cloud.princeton.edu/iiif/2/8f%2Ff2%2F20%2F8ff220859af94469aa643eff2debf61d%2Fintermediate_file", 8406, 9784]
+  48: ["https://iiif-cloud.princeton.edu/iiif/2/4b%2F93%2F49%2F4b934940b4ee4872a9cdb9cb730b1b48%2Fintermediate_file", 8130, 9868]
+  49: ["https://iiif-cloud.princeton.edu/iiif/2/f0%2F06%2F41%2Ff00641090611426cb04ad11784acff1b%2Fintermediate_file", 8319, 9792]
+  50: ["https://iiif-cloud.princeton.edu/iiif/2/71%2F05%2F8f%2F71058f7fb8d943e68ab86fa4ea7a6a94%2Fintermediate_file", 8122, 9883]
+  51: ["https://iiif-cloud.princeton.edu/iiif/2/e2%2F65%2Fcf%2Fe265cf48598045dc99f58eb7a07a385f%2Fintermediate_file", 8307, 10036]
+  52: ["https://iiif-cloud.princeton.edu/iiif/2/ae%2F1f%2F2a%2Fae1f2a9128a7417f94e7f306ab64daa8%2Fintermediate_file", 8336, 10056]
+  53: ["https://iiif-cloud.princeton.edu/iiif/2/a9%2Fc9%2F61%2Fa9c96131663d421fa8bde02a49b9bb7e%2Fintermediate_file", 8260, 10019]
+  54: ["https://iiif-cloud.princeton.edu/iiif/2/68%2Ffe%2Ff7%2F68fef7efa4f24d349aff26805915dcf2%2Fintermediate_file", 8442, 10034]
+  55: ["https://iiif-cloud.princeton.edu/iiif/2/77%2F07%2F39%2F77073943719d4da79eafd12a2b3e764c%2Fintermediate_file", 8101, 9806]
+  56: ["https://iiif-cloud.princeton.edu/iiif/2/7e%2Faa%2F3b%2F7eaa3b3d43694d19821576e54ff0ee6a%2Fintermediate_file", 8214, 9959]
+  57: ["https://iiif-cloud.princeton.edu/iiif/2/dd%2Fd9%2Fa4%2Fddd9a4259f8a41abb3bfebfd8367a370%2Fintermediate_file", 8369, 9759]
+finished: [35, 36]             # done and corrected by hand: never read or changed, used as the test
+unplaced: [57]                 # six small maps on one sheet: has no single place on the map
+fetch: {tile_px: 1536, at_once: 3, tries: 3}
+place:                         # on top of the values under fit in georef.yaml
+  px_per_ft: 7.75              # the finished sheets; 50 ft to the inch
+  scale_within: 0.04           # sheets shrink differently, by up to this much
+  half_width_ft: [12, 110]     # the avenues widen to 200 ft at the ocean
+  tie_weight: 0.3
+  min_streets: 3               # streets that match, measured or by name
+  max_rms_ft: 3
+  label_ft: 30                 # a printed name lies on its street if this close
+  max_overlap: 0.15            # more than this on top of another sheet means one is wrong
+  shift_ft: 700                # how far to look for a better block
+looks:                         # further readings use other crops, so they are not the same picture
+  number: {margin_px: 260, scale: 2, max_edge_px: 1568}     # second look at the number
+  number_again: {margin_px: 200, scale: 3, max_edge_px: 1568}
+  rest: {margin_px: 70, scale: 3, max_edge_px: 1568}        # use, stories and name, closer up
+  rest_again: {margin_px: 200, scale: 2, max_edge_px: 1568}
+batch:
+  max_tokens: 3000             # the most one answer may use, thinking included
+  tries: 3
+  least: 20                    # close to the cap, stop rather than send fewer than this
+  poll_s: 60
+  retry_waits_s: [30, 120, 600, 1800, 3600]
+self_test:                     # known numbers on the finished sheets; the run stops if it does worse
+  max_missed: 6                # wrong numbers left without a flag. With perfect further looks: 4
+big_ft2: 30000                 # larger outlines are probably not one building

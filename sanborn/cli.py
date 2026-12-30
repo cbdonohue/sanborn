@@ -7,6 +7,7 @@ import io
 import json
 import signal
 import subprocess
+import sys
 from pathlib import Path
 
 import cv2
@@ -312,31 +313,56 @@ def cmd_georef(a):
     print(f"{out}\n{png}")
 
 
+def map_data(stem):
+    """OpenStreetMap around a sheet: its own area, or the whole town's."""
+    cfg = yaml.safe_load(Path("config/georef.yaml").read_text())
+    if stem in cfg["area"]:
+        return georef.load_osm(f"data/osm/{stem}.osm", cfg["area"][stem], cfg["osm_url"])
+    town = yaml.safe_load(Path("config/town.yaml").read_text())
+    return georef.load_osm("data/osm/town.osm", town["area"], cfg["osm_url"])
+
+
+def export_sheet(name, stem, placed=True):
+    """Corrections applied, then both files. A sheet without a place keeps its pixels."""
+    items = review.load_corrections(Path(f"data/corrections/{stem}.json"))
+    feats, lost = review.apply(machine_output(stem), items)
+    types = export.MORE if any("to_check" in f["properties"] for f in feats) else export.TYPES
+    about = {"sheet": name, "corrections": len(items) - len(lost)}
+    if not placed:
+        # y up, so the sheet does not come out mirrored in a GIS program
+        out = export.buildings(feats, [[1, 0, 0], [0, -1, 0]], types)
+        about["placement"] = "none: x is sheet pixels, y is sheet pixels times -1"
+        return out, about | {"lost": len(lost)}, export.write(
+            out, about, "data/export", f"{stem}_not_placed", types, None)
+    geo = json.loads(Path(f"data/georef/{stem}.json").read_text())
+    about |= {"placement": geo["model"], "placement_rms_ft": geo["rms_ft"],
+              "todays_building_fronts": geo["check_against_todays_buildings"],
+              "placed_with": "© OpenStreetMap contributors, ODbL"}
+    out = export.buildings(feats, geo["px_to_lonlat"], types)
+    return out, about | {"lost": len(lost)}, export.write(out, about, "data/export", stem, types)
+
+
 def cmd_export(a):
     src, stem = Path(a.sheet), Path(a.sheet).stem
-    placed, saved = Path(f"data/georef/{stem}.json"), Path(f"data/corrections/{stem}.json")
-    if not placed.exists():
+    if not Path(f"data/georef/{stem}.json").exists():
         raise SystemExit(f"The sheet has no place on the map yet. Run: sanborn georef {src}")
-    geo = json.loads(placed.read_text())
-    items = review.load_corrections(saved)
-    feats, lost = review.apply(machine_output(stem), items)
-    about = {"sheet": src.name, "placement": geo["model"],
-             "placement_rms_ft": geo["rms_ft"],
-             "todays_building_fronts": geo["check_against_todays_buildings"],
-             "corrections": len(items) - len(lost),
-             "placed_with": "© OpenStreetMap contributors, ODbL"}
-    files = export.write(export.buildings(feats, geo["px_to_lonlat"]), about, "data/export", stem)
-    cfg = yaml.safe_load(Path("config/georef.yaml").read_text())
-    osm = georef.load_osm(f"data/osm/{stem}.osm", cfg["area"][stem], cfg["osm_url"])
+    feats, about, files = export_sheet(src.name, stem)
     png = Path("data/overlay") / f"{stem}_export.png"
-    export.overlay(files[0], osm, png)
+    export.overlay(files[0], map_data(stem), png)
     n = {k: sum(f["properties"][k] is not None for f in feats) for k in read.FIELDS}
-    print(f"{len(feats)} buildings, {len(items) - len(lost)} corrections applied")
+    print(f"{len(feats)} buildings, {about['corrections']} corrections applied")
     print("With a value: " + ", ".join(f"{k} {v}" for k, v in n.items()))
-    if lost:
-        print(f"{len(lost)} corrections match no building and are NOT in the files. "
+    if about["lost"]:
+        print(f"{about['lost']} corrections match no building and are NOT in the files. "
               "The review page lists them.")
     print(*files, png, sep="\n")
+
+
+def cmd_town(a):
+    from . import town
+    sys.stdout.reconfigure(line_buffering=True)      # so a log file shows where the run is
+    a.sheets = [str(n) for n in a.sheets or []]
+    town.run(a)
 
 
 def cmd_evaluate(a):
@@ -420,6 +446,13 @@ def main():
     p = sub.add_parser("export", help="write GeoJSON and GeoPackage")
     p.add_argument("sheet")
     p.set_defaults(fn=cmd_export)
+    p = sub.add_parser("town", help="every sheet of the volume, without a person: config/town.yaml")
+    p.add_argument("--sheets", type=int, nargs="+", help="only these sheets")
+    p.add_argument("--mapsnap", metavar="FOLDER", help="a copy of mapsnap, for the rough placement")
+    p.add_argument("--reader", help="a name from config/reader.yaml")
+    p.add_argument("--yes", action="store_true", help="run the paid part; without this, only count")
+    p.add_argument("--max-cost", type=float, help="the most the whole run may cost, in USD")
+    p.set_defaults(fn=cmd_town)
     p = sub.add_parser("evaluate", help="score against hand labels")
     p.add_argument("sheet")
     p.add_argument("--truth")

@@ -17,7 +17,7 @@ from shapely.geometry import LineString, Polygon
 from shapely.ops import split as cut
 from shapely.ops import unary_union
 
-from .read import FIELDS, crop_building
+from .read import FIELDS, crop_building, wants_second_look
 from .web import Refused, jpg, make_server
 
 ALL = ("material",) + FIELDS
@@ -142,6 +142,8 @@ def flags(feats):
                 why.append((c, f"Low confidence in {k}: {c:.2f}"))
         if p["stories"] is None and p["stories_model"] != "human":
             why.append((LOW, "No story count read"))
+        if p["address"] is None and p["address_model"] != "human" and wants_second_look(p, False):
+            why.append((LOW, "No street number read"))
         if p["review"] == "changed":
             why.append((0.1, "Changed but not checked yet"))
         if why:

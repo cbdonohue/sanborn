@@ -12,6 +12,7 @@ data/osm/
 data/mapsnap/work/
 data/georef/
 data/export/
+data/town/
 
 # Never commit keys
 .env

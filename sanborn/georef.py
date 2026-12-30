@@ -148,6 +148,17 @@ class Edges:
                                              cv2.MORPH_CLOSE, disk)
         return self.masks[k]
 
+    def masks_for(self, spots):
+        """{street: open area to measure it in}: here one area for the whole sheet."""
+        mask = self.street_mask([v[1].astype(int) for v in spots]) if spots else None
+        return {} if mask is None else {v[0]: mask for v in spots}
+
+    def steady(self, rows):
+        """A street has one width; a gap in a block does not."""
+        wide = np.array([r[4] for r in rows])
+        mode = max(wide, key=lambda v: (abs(wide - v) < self.cfg["same_width_ft"]).sum())
+        return [r for r in rows if abs(r[4] - mode) < self.cfg["same_width_ft"]]
+
     def measure(self, m, osm, names):
         """[(street, sheet px of the middle, map point, map direction, width in ft)]"""
         c, s, back = self.cfg, self.cfg["shrink"], invert(m)
@@ -167,13 +178,15 @@ class Edges:
                     if 5 < p[0] < w - 5 and 5 < p[1] < h - 5:
                         q = apply(back, g + d) / s - p
                         spots.append((name, p, q / np.hypot(*q), g, d))
-        mask = self.street_mask([v[1].astype(int) for v in spots]) if spots else None
-        if mask is None:
+        masks = self.masks_for(spots)
+        if not masks:
             return []
         per_ft = np.mean(shape_of(m)[:2]) / s
         near, far = (int(v * per_ft) for v in c["half_width_ft"])
         solid, found = max(int(c["letter_ft"] * per_ft), 2), {}
         for name, p, q, g, d in spots:
+            if (mask := masks.get(name)) is None:
+                continue
             side, hit = np.array([-q[1], q[0]]), []
             for sign in (-1, 1):
                 xy = np.round(p + np.outer(np.arange(far + solid) * sign, side)).astype(int)
@@ -184,10 +197,8 @@ class Edges:
                 found.setdefault(name, []).append(
                     (name, (p + side * (hit[1] - hit[0]) / 2) * s, g, d, sum(hit) / per_ft))
         keep = []
-        for rows in found.values():            # a street has one width; a gap in a block does not
-            wide = np.array([r[4] for r in rows])
-            mode = max(wide, key=lambda v: (abs(wide - v) < c["same_width_ft"]).sum())
-            rows = [r for r in rows if abs(r[4] - mode) < c["same_width_ft"]]
+        for rows in found.values():
+            rows = self.steady(rows)
             off = offsets(m, rows)
             if len(rows) >= c["min_samples"] and off.std() <= c["max_spread_ft"]:
                 keep += rows

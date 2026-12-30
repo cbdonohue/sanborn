@@ -17,9 +17,11 @@ for _k in ALL:
     _t = float if _k == "stories" else str
     TYPES |= {_k: _t, _k + "_confidence": float, _k + "_model": str, _k + "_machine": _t}
 TYPES |= {"read_model": str, "read_error": str, "review": str}
+# what the hands-off run adds: made-up lot numbers, why to check, and every reading of a doubtful value
+MORE = TYPES | {"lot": str, "lot_confidence": float, "to_check": str, "readings": str}
 
 
-def buildings(feats, px_to_lonlat):
+def buildings(feats, px_to_lonlat, types=TYPES):
     """Flat GeoJSON features. The sheet's pixel box stays; the shape goes on the map."""
     m, out = np.array(px_to_lonlat, float), []
     for f in feats:
@@ -30,11 +32,11 @@ def buildings(feats, px_to_lonlat):
         out.append({"type": "Feature", "id": p["id"],
                     "geometry": mapping(shapely.orient_polygons(shape)),
                     "properties": {k: t(values[k]) if values.get(k) is not None else None
-                                   for k, t in TYPES.items()}})
+                                   for k, t in types.items()}})
     return out
 
 
-def write(feats, about, folder, stem):
+def write(feats, about, folder, stem, types=TYPES, crs="EPSG:4326"):
     """Both files, each swapped in whole so a failed run leaves the old one."""
     folder = Path(folder)
     folder.mkdir(parents=True, exist_ok=True)
@@ -48,7 +50,7 @@ def write(feats, about, folder, stem):
 
     shapes = [shapely.geometry.shape(f["geometry"]) for f in feats]
     data, blank = [], []
-    for k, t in TYPES.items():
+    for k, t in types.items():
         v = [f["properties"][k] for f in feats]
         blank.append(np.array([x is None for x in v]))
         data.append(np.array(v, object) if t is str
@@ -56,8 +58,8 @@ def write(feats, about, folder, stem):
     tmp = folder / f"{stem}.tmp.gpkg"
     tmp.unlink(missing_ok=True)
     single = all(s.geom_type == "Polygon" for s in shapes)
-    pyogrio.raw.write(tmp, shapely.to_wkb(np.array(shapes, object)), data, list(TYPES),
-                      field_mask=blank, layer="buildings", driver="GPKG", crs="EPSG:4326",
+    pyogrio.raw.write(tmp, shapely.to_wkb(np.array(shapes, object)), data, list(types),
+                      field_mask=blank, layer="buildings", driver="GPKG", crs=crs,
                       geometry_type="Polygon" if single else "Unknown",
                       layer_metadata={k: v if isinstance(v, str) else json.dumps(v)
                                       for k, v in about.items()})

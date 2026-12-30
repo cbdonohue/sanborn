@@ -7,7 +7,7 @@ import urllib.request
 import numpy as np
 import pytest
 
-from sanborn.review import Refused, Review, flags, serve
+from sanborn.review import Refused, Review, apply, flags, serve
 
 
 def box(x0, y0, x1, y1):
@@ -182,3 +182,12 @@ def test_a_number_on_the_wrong_side_of_the_street_is_flagged():
     assert flags(ok) == {}
     bad = ok[:2] + [number(row[2], "518", 3)]
     assert [t for _, t in flags(bad)["s-0003"]] == ["Street number 518 is even, its neighbors are not"]
+
+
+def test_a_house_without_a_number_is_flagged_but_a_stable_is_not():
+    house, stable, blank = (machine(A, use=u)[0] for u in ("dwelling", "stable", None))
+    said = lambda f: [t for _, t in flags(apply([f], [])[0]).get("s-0001", [])]
+    assert said(house) == ["No street number read"]
+    assert said(stable) == said(blank) == []
+    house["properties"] |= {"address": "615", "address_confidence": 0.9}
+    assert said(house) == []
