@@ -435,7 +435,7 @@ def report(town, rows, checks, seam, spent, short, files, before):
     kinds = Counter()
     for c in checks:
         for w in c[6].split("; "):
-            kinds[w.split(":")[0] if "disagree" in w or "changed" in w or "confidence" in w or "Very" in w
+            kinds[w.split(":")[0] if "disagree" in w or "changed" in w or "also saw" in w or "confidence" in w or "Very" in w
                   or "Board" in w else "Street or lot number does not fit" if "umber" in w
                   and "no number" not in w else w] += 1
     lines = [f"# {town.cfg['volume']}: hands-off run", "",

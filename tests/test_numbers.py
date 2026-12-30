@@ -94,10 +94,18 @@ def test_a_neighbors_number_found_late_is_flagged():
 
 
 def test_a_number_that_later_looks_changed_is_flagged():
-    for first, later, flagged in (("713", "500; 713", True), ("302; 304", "304", True),
+    for first, later, flagged in (("302; 304", "304", True),
                                   ("705 1/2", "105 1/2", True), ("202; 204", "204, 202", False)):
         f = building(address=first)
         for _ in range(2):
             N.add_look(f["properties"], "address", later, .9)
         got = " ".join(N.to_check([f], 37, INDEX).get("s-0001", []))
         assert ("first read as " + first.replace("; ", " and ") in got) is flagged
+
+
+def test_later_looks_that_only_add_a_number_do_not_change_it():
+    f = building(address="713")
+    for v in ("500; 713", "713; 500"):
+        N.add_look(f["properties"], "address", v, .9)
+    assert f["properties"]["address"] == "713"
+    assert "also saw another number" in " ".join(N.to_check([f], 37, INDEX)["s-0001"])

@@ -65,6 +65,9 @@ def decide(field, looks):
     if len(looks) == 1:
         return *looks[0], True
     keys = [same_key(field, v) for v, _ in looks]
+    if field == "address" and looks[0][0] and len(looks) > 2 and all(
+            isinstance(k, tuple) and set(k) > set(keys[0]) for k in keys[1:]):
+        return *looks[0], True                # the wider pictures only add the number next door
     for i, k in enumerate(keys):
         if k is not None and keys.count(k) > 1:
             return looks[i][0], max(c or 0 for (_, c), o in zip(looks, keys) if o == k), True
@@ -191,6 +194,11 @@ def to_check(feats, sheet, index):
                 why.append(f"Readings of the {k} disagree: {seen.replace('; ', ' and ')}")
         first = p.get("looks", {}).get("address", [[None]])[0][0]
         now = p["address"]
+        later = [v for v, _ in p.get("looks", {}).get("address", [])[1:] if v is not None]
+        if first is not None and now is not None and same_key("address", first) == \
+                same_key("address", now) and len(later) > 1 and all(
+                    same_key("address", v) != same_key("address", now) for v in later):
+            why.append(f"Later looks also saw another number: {later[0].replace('; ', ' and ')}")
         if first is not None and now is not None and \
                 same_key("address", first) != same_key("address", now):
             # a wider picture can also take in the number next door
