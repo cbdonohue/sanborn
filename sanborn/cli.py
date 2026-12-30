@@ -7,6 +7,7 @@ import io
 import json
 import signal
 import subprocess
+import sys
 from pathlib import Path
 
 import cv2
@@ -359,6 +360,7 @@ def cmd_export(a):
 
 def cmd_town(a):
     from . import town
+    sys.stdout.reconfigure(line_buffering=True)      # so a log file shows where the run is
     a.sheets = [str(n) for n in a.sheets or []]
     town.run(a)
 

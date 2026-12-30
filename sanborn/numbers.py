@@ -188,7 +188,13 @@ def to_check(feats, sheet, index):
                     any(v is not None for v, _ in looks):
                 seen = ", ".join("nothing" if v is None else f"{v:g}" if k == "stories" else v
                                  for v, _ in looks)
-                why.append(f"Readings of the {k} disagree: {seen}")
+                why.append(f"Readings of the {k} disagree: {seen.replace('; ', ' and ')}")
+        first = p.get("looks", {}).get("address", [[None]])[0][0]
+        now = p["address"]
+        if first is not None and now is not None and \
+                same_key("address", first) != same_key("address", now):
+            # a wider picture can also take in the number next door
+            why.append(f"Number changed on a later look: first read as {first.replace('; ', ' and ')}")
         if p.get("lot") is None and not any("address" in w for w in why) and \
                 p.get("read_model") and wants_second_look(p, False):
             why.append("A house or shop with no number")
