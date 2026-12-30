@@ -78,7 +78,7 @@ def decide(field, looks):
 
 
 def read_once(looks):
-    """Which later look alone saw a number, or None. Chris chose on 2026-12-30 to keep those,
+    """Which later look alone saw a number, or None. Those are kept,
     marked to check: the closest picture often leaves the number out, which does not
     contradict the look that saw it."""
     got = [i for i, (v, _) in enumerate(looks) if v is not None]

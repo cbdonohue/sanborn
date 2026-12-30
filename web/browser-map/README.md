@@ -11,9 +11,7 @@ New readings for a sheet already there: `python3 add_sheet.py asbury_1890_s35.ge
 If the sheet was placed again (stage 4), give `--tif` too; the script stops if you forget.
 `--site DIR` works on a copy, for tests. Needs numpy and Pillow.
 
-Then publish everything in `site/` to the live page, slug ed90ec4d-150e-44c0-9494-c4bba2417bfd,
-as index.html, sheets.json, today.json and `<key>/buildings.json`, `<key>/scan.webp`, `<key>/scan-small.webp`, `<key>/scan-tiny.webp`.
-The first time, also remove `buildings.json` and `sheet.webp`, which the one-sheet page used.
+To look at it, serve `site/` with any web server. There is a copy at https://chrisdonohue.com/map/.
 
 A building drawn on two sheets is shown once, from the lower-numbered sheet, when each outline's middle
 lies inside the other and their sizes are within a factor of two. Nothing is deleted: a checkbox shows the

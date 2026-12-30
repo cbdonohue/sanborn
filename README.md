@@ -1,11 +1,28 @@
 # sanborn
 
-Turns a Sanborn fire insurance sheet into GIS data, one stage at a time.
-The stages are `segment`, `read`, `review`, `georef` and `export`.
-Run so far on the 1890 Asbury Park, New Jersey volume: 21 of its sheets are on the map, with 2,914 buildings.
-It was built and scored on sheet 35. Sheets 35 and 36 were corrected; nobody has checked the other 19 yet.
+Sanborn fire insurance maps drew nearly every building in a town: its outline, what it was built of, how
+many stories it had and what it was used for. This tool turns those sheets into GIS data, using color, line
+tracing and a vision model.
 
-The scans are not in this repository. Princeton University Library has
+The example is Asbury Park, New Jersey, in 1890: 2,914 buildings from 21 sheets, laid over today's streets.
+
+[![The 1890 buildings over today's streets](docs/map.jpg)](https://chrisdonohue.com/map/)
+
+See it live: [the map](https://chrisdonohue.com/map/), [a walk through the town in 3D](https://chrisdonohue.com/walk/)
+and [SimAsbury 1890](https://chrisdonohue.com/game/), a fire-chief game. To use the data, start with
+[Saved results](#saved-results).
+
+**How far to trust it.** A computer read the maps. The tool was built and scored on sheet 35. Sheets 35 and 36
+were compared with the scans and partly corrected. Nobody has checked the other 19, where hundreds of
+buildings are marked as doubtful. An empty value means that it was unreadable or not there. It is a side
+project for one user, not a finished product.
+
+## Running it
+
+The stages are `segment`, `read`, `review`, `georef` and `export`. Only `read` costs money: it sends pictures of
+the buildings to the Claude API, or to a local model. It needs Python 3.12 and [uv](https://docs.astral.sh/uv/).
+
+The full scans are not in this repository. Princeton University Library has
 [sheet 35](http://arks.princeton.edu/ark:/88435/bn9998323),
 [sheet 36](http://arks.princeton.edu/ark:/88435/6q182m635) and
 [the other Asbury Park sheets](https://static-prod.lib.princeton.edu/sc/aids/sanborn/monmouth/asbury-park.html).
@@ -62,8 +79,7 @@ http://localhost:8000/walk-1890/site/.
 - `results/asbury_1890_s35_read.json`: the model's first answer for sheet 35, without corrections.
 
 `data/corrections/` and `data/points/` hold copies of the correction files for both sheets and the
-hand-set points for sheet 36, and `data/georef/` holds the exact placements used for both sheets. They are a snapshot from 2026-12-29: the working copies are on the
-computer where the review page runs, and later corrections do not arrive here on their own.
+hand-set points for sheet 36, and `data/georef/` holds the exact placements used for both sheets. They are a snapshot from 2026-12-29.
 
 ## Reading
 
@@ -181,3 +197,19 @@ What counts as one building: one fill material bounded by solid ink. A solid
 line divides, a dashed line does not. Porches with a dashed edge join their
 building. A stable's X does not divide it, and one X over
 several rooms makes them one stable. Lettering never divides. Coordinates are sheet pixels, y down.
+
+## Credits and rights
+
+- **Maps:** Sanborn fire insurance map of Asbury Park, New Jersey, 1890. Scans from Princeton University Library, whose
+  catalog lists them as "No Known Copyright", asks for a citation, and speaks of non-commercial, academic use.
+  This repository has reduced copies of the sheets in `web/` and `results/town-1890/overlays/`. Check with the
+  library before using them commercially.
+- **Streets, water and placement:** © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), under the
+  [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/). `web/browser-map/site/today.json` and the
+  shorelines in `web/walk-1890/site/town.json` are taken from it, and the building positions were fitted to it.
+  If you change and share that data, the same license applies.
+- **1892 photos** in `web/walk-1890/site/`: *Asbury Park & Ocean Grove*, George F. Bacon, 1892, from the Library of
+  Congress copy [on archive.org](https://archive.org/details/asburyparkoceang00baco), listed there as not in copyright.
+- **Rough placement of the sheets:** [mapsnap](https://github.com/danvk/mapsnap).
+
+The code has no license yet, so by default all rights to it are reserved.

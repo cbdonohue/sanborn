@@ -8,7 +8,7 @@ From this folder (needs shapely, numpy, Pillow, and an OUT folder):
     python3 tools/prep.py ../browser-map/site OUT tools/blocks.json      # about 20 s, writes OUT/town.json
     python3 tools/images.py ../browser-map/site OUT                      # scans and joined picture; also adds "mosaic" to town.json, so always run it
 
-Then copy OUT into site/ and republish the changed files. prep.py looks at the scans to find porches and writes proofNN.jpg to the temp folder.
+Then copy OUT into site/. prep.py looks at the scans to find porches and writes proofNN.jpg to the temp folder.
 
 ## A new sheet (52, 57)
 blocks.py traces the blocks between ink lines, join.py merges the pieces, assemble.py joins all sheets and holds the corners read by hand. These have /tmp/w paths. streets.py holds the street names and centre lines read off the joined sheets.
