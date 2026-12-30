@@ -6,11 +6,11 @@
 
 Writes into site/: sheets.json, today.json and one folder per sheet. Needs numpy and Pillow.
 """
-import argparse, json, math, re, sys, urllib.request
-import xml.etree.ElementTree as ET
+import argparse, json, math, re, sys
 from pathlib import Path
 import numpy as np
 from PIL import Image
+from streets import add_area
 
 Image.MAX_IMAGE_PIXELS = None
 ap = argparse.ArgumentParser()
@@ -20,6 +20,7 @@ ap.add_argument("--label", help="sheet number as printed, such as 36")
 ap.add_argument("--link", help="page about the scan")
 ap.add_argument("--note", help="what is known about this sheet's errors")
 ap.add_argument("--site", type=Path, default=Path(__file__).resolve().parent / "site")
+ap.add_argument("--full-size", help="WIDTHxHEIGHT of the original, when --tif is a smaller copy")
 ap.add_argument("--no-streets", action="store_true", help="don't fetch OpenStreetMap (tests)")
 a = ap.parse_args()
 site = a.site
@@ -40,7 +41,7 @@ if len(names) != 1:
 name = names.pop()
 key = re.sub(r"[^A-Za-z0-9_-]", "_", Path(name).stem)
 sheets = load("sheets.json", [])
-old = next((s for s in sheets if s["key"] == key), None)
+old = next((s for s in sheets if s.get("key") == key), None)
 if not old and not (a.tif and a.label):
     sys.exit(f"{name} is not on the map yet: give --tif and --label")
 
@@ -87,7 +88,9 @@ out = site / key
 out.mkdir(exist_ok=True)
 if a.tif:
     im = Image.open(a.tif).convert("RGB")
-    w0, h0 = im.size
+    w0, h0 = map(int, a.full_size.split("x")) if a.full_size else im.size
+    if abs(w0 / im.width - h0 / im.height) > .01:
+        sys.exit("The scan and --full-size have different shapes")
     if box[:, 2].max() > w0 + 1 or box[:, 3].max() > h0 + 1:
         sys.exit("The buildings run past the edge of this scan: wrong TIFF?")
     c = to_ll([(0, 0), (w0, 0), (w0, h0), (0, h0)])
@@ -95,11 +98,14 @@ if a.tif:
     w = 4300; h = round(w * (hi[1] - lo[1]) / ((hi[0] - lo[0]) * cos))
     step = (hi - lo) / [w, h]
     t = to_px([lo[0], hi[1]]); dx = to_px([lo[0] + step[0], hi[1]]) - t; dy = to_px([lo[0], hi[1] - step[1]]) - t
-    k = 2 if min(w0, h0) > 5000 else 1
-    north = im.reduce(k).convert("RGBA").transform((w, h), Image.AFFINE,
-        [v / k for v in (dx[0], dy[0], t[0], dx[1], dy[1], t[1])], Image.BICUBIC, fillcolor=(0, 0, 0, 0))
+    if min(im.size) > 5000:
+        im = im.reduce(2)
+    kx, ky = w0 / im.width, h0 / im.height
+    north = im.convert("RGBA").transform((w, h), Image.AFFINE,
+        [dx[0] / kx, dy[0] / kx, t[0] / kx, dx[1] / ky, dy[1] / ky, t[1] / ky], Image.BICUBIC, fillcolor=(0, 0, 0, 0))
     north.save(out / "scan.webp", quality=72, method=6)
     north.resize((1400, round(1400 * h / w)), Image.LANCZOS).save(out / "scan-small.webp", quality=72, method=6)
+    north.resize((512, round(512 * h / w)), Image.LANCZOS).save(out / "scan-tiny.webp", quality=60, method=6)
     T = np.linalg.inv(np.array([[dx[0], dy[0]], [dx[1], dy[1]]])); s = -T @ t
     place = {"bounds": [[lo[1], lo[0]], [hi[1], hi[0]]], "toImage": [*T[0], s[0], *T[1], s[1]]}
 else:                                                # the scan stays: it must still fit
@@ -116,39 +122,16 @@ entry = {**(old or {"key": key, "sheet": name}), **place}
 for k in ("label", "link", "note"):
     if getattr(a, k) is not None:
         entry[k] = getattr(a, k)
-sheets = [s for s in sheets if s["key"] != key] + [entry]
+gone = [s for s in sheets if s.get("missing") and s["label"] != entry["label"]]   # sheets without a place stay listed, last
+sheets = [s for s in sheets if s.get("key") not in (None, key)] + [entry]
 sheets.sort(key=lambda s: [int(x) if x.isdigit() else x for x in re.split(r"(\d+)", s["label"])][1:] or [0])
-save(site / "sheets.json", sheets)
+save(site / "sheets.json", sheets + gone)
 
 # ---- today's streets, buildings and water around the sheet, added to what is there
 if a.tif and not a.no_streets:
     (s_, w_), (n_, e_) = entry["bounds"]
-    url = f"https://api.openstreetmap.org/api/0.6/map?bbox={w_-.002:.5f},{s_-.0015:.5f},{e_+.002:.5f},{n_+.0015:.5f}"
-    req = urllib.request.Request(url, headers={"User-Agent": "sanborn-browser-map/1"})
-    root = ET.fromstring(urllib.request.urlopen(req, timeout=120).read())
-    tags = lambda e: {t.get("k"): t.get("v") for t in e.findall("tag")}
-    node = {n.get("id"): (round(float(n.get("lon")), 6), round(float(n.get("lat")), 6)) for n in root.iter("node")}
-    today = load("today.json", {"streets": {}, "buildings": {}, "water": {}})
-    way = {}
-    roads = {"trunk", "primary", "secondary", "tertiary", "residential", "unclassified", "living_street",
-             "pedestrian", "primary_link", "secondary_link"}
-    for y in root.iter("way"):
-        t, i = tags(y), y.get("id")
-        g = way[i] = [node[n.get("ref")] for n in y.findall("nd") if n.get("ref") in node]
-        if len(g) < 2: continue
-        if t.get("highway") in roads: today["streets"][i] = {"n": t.get("name"), "g": g}
-        elif t.get("building"): today["buildings"][i] = g
-        elif t.get("natural") == "water": today["water"][i] = g
-    for r in root.iter("relation"):
-        if tags(r).get("natural") != "water": continue
-        parts = [way[m.get("ref")] for m in r.findall("member") if m.get("role") != "inner" and len(way.get(m.get("ref"), [])) > 1]
-        while parts:                                 # join the outline's pieces end to end
-            g = list(parts.pop())
-            while g[0] != g[-1]:
-                j = next((q for q in parts if g[-1] in (q[0], q[-1])), None)
-                if j is None: break
-                parts.remove(j); g += (j if j[0] == g[-1] else j[::-1])[1:]
-            if g[0] == g[-1]: today["water"][f"r{r.get('id')}-{len(parts)}"] = g
+    today = load("today.json", {})
+    add_area(today, w_ - .002, s_ - .0015, e_ + .002, n_ + .0015)
     save(site / "today.json", today)
 
 print(f"{'Refreshed' if old else 'Added'} sheet {entry['label']} ({name}): {len(feats)} buildings, placed to within {err:.2f} px")

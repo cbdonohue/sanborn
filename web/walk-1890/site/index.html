@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Walk Asbury Park, 1890</title>
-<meta name="claude:search" content="A walkable 3D town in the browser: downtown Asbury Park, New Jersey, rebuilt from two 1890 Sanborn fire insurance map sheets. Walk Cookman Avenue at street level in first person, read shop signs taken from the map's own labels, look up any building, and switch to a view that shows only what the map records. Works with keyboard and mouse or by touch.">
+<meta name="claude:search" content="A walkable 3D town in the browser: Asbury Park, New Jersey, rebuilt from 21 sheets of the 1890 Sanborn fire insurance map, 2,914 buildings in all. Walk Cookman Avenue, the hotel blocks and the streets west of the railroad at street level in first person, read signs taken from the map's own labels, look up any building, and switch to a view that shows only what the map records. Works with keyboard and mouse or by touch.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Alfa+Slab+One&family=Archivo:wdth,wght@75..125,400..800&family=Oswald:wght@700&family=Playfair+Display+SC:wght@900&family=Rye&display=swap">
 <style>
@@ -29,7 +29,7 @@ body.pale #where{color:var(--ink);text-shadow:none}#where b{display:block;font-s
 #card>div{padding:14px 16px 16px}#card h2{font-size:23px;padding-right:6px}
 h3{margin:16px 0 6px;font-size:14px;font-weight:700;padding:3px 8px;margin-inline:-8px;background:var(--yellow)}h3.up{background:var(--blue)}h3.photo{background:var(--pink)}
 dl{margin:0;display:grid;grid-template-columns:78px minmax(0,1fr);gap:3px 10px}dt{color:#6a5c4a}dd{margin:0}dd small{display:block;color:#6a5c4a;font-size:13px}
-.sheet p{margin:6px 0}.x{position:sticky;top:0;float:right;border-width:0 0 1.5px 1.5px;z-index:2}
+.sheet p{margin:6px 0}#facts .chk{color:#6a5c4a;font-size:14px}.x{position:sticky;top:0;float:right;border-width:0 0 1.5px 1.5px;z-index:2}
 #start{left:var(--l);bottom:calc(var(--b));width:min(430px,calc(100vw - 28px));padding:20px 22px 22px;max-height:calc(100% - 28px)}
 #start h1{font-size:clamp(32px,5vw,44px)}#start .go{width:100%;background:var(--ink);color:var(--paper);font-size:17px;min-height:52px;margin-top:10px}#start .go:disabled{background:linear-gradient(90deg,var(--ink) var(--p,0%),#8d806d var(--p,0%));cursor:progress}
 kbd{font:600 13px Archivo,sans-serif;border:1.5px solid var(--ink);padding:1px 6px;background:#fff;white-space:nowrap}
@@ -63,8 +63,9 @@ kbd{font:600 13px Archivo,sans-serif;border:1.5px solid var(--ink);padding:1px 6
 <div id="stick" hidden></div>
 <section id="start" class="sheet">
   <h1>Asbury Park, 1890</h1>
-  <p>Downtown, rebuilt from two fire insurance maps. The 642 buildings stand where the maps put them, and the words on the shop signs are the maps' own, apart from the name Steinbach, which comes from an 1892 photograph.</p>
+  <p>The town, rebuilt from 21 fire insurance map sheets. The 2,914 buildings stand where the maps put them, and the words on the signs are the maps' own, apart from the name Steinbach, which comes from an 1892 photograph.</p>
   <p>The maps say little about how things looked. Most roofs, windows, paint, trees and people are made up. <b>Map facts only</b> takes them away.</p>
+  <p>A computer read the maps. Only downtown, sheets 35 and 36, has been corrected since, and 782 buildings on the other 19 sheets are marked to check. The sea, the beach, Sunset Lake and Deal Lake follow today's shoreline.</p>
   <div class="keys" id="kb"><span><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd></span><span>Walk. Hold <kbd>Shift</kbd> to run</span><span><kbd>Mouse</kbd></span><span>Look around</span><span><kbd>Click</kbd></span><span>What is known about a building</span><span><kbd>M</kbd> <kbd>F</kbd></span><span>Map facts only. See it from above</span><span><kbd>Esc</kbd></span><span>Free the mouse to use the buttons</span></div>
   <div class="keys" id="tb" hidden><span><kbd>Left thumb</kbd></span><span>Walk</span><span><kbd>Right thumb</kbd></span><span>Look around</span><span><kbd>Tap</kbd></span><span>What is known about a building</span></div>
   <button class="go" id="go" disabled>Raising the town</button>

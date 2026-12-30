@@ -12,9 +12,20 @@ If the sheet was placed again (stage 4), give `--tif` too; the script stops if y
 `--site DIR` works on a copy, for tests. Needs numpy and Pillow.
 
 Then publish everything in `site/` to the live page, slug ed90ec4d-150e-44c0-9494-c4bba2417bfd,
-as index.html, sheets.json, today.json and `<key>/buildings.json`, `<key>/scan.webp`, `<key>/scan-small.webp`.
+as index.html, sheets.json, today.json and `<key>/buildings.json`, `<key>/scan.webp`, `<key>/scan-small.webp`, `<key>/scan-tiny.webp`.
 The first time, also remove `buildings.json` and `sheet.webp`, which the one-sheet page used.
 
 A building drawn on two sheets is shown once, from the lower-numbered sheet, when each outline's middle
 lies inside the other and their sizes are within a factor of two. Nothing is deleted: a checkbox shows the
 second copies, and the building's card gives the other sheet's readings.
+
+## The whole town (2026-12-30)
+
+`add_town.py` puts every placed sheet of a hands-off run on the map in one go (about 90 s):
+
+    python3 add_town.py RESULTS_DIR scans.json --site site --notes town-notes.json --missing town-missing.json
+
+RESULTS_DIR is `../../results/town-1890`. Sheets 35 and 36 are not in it and stay as they are.
+It keeps the scans it fetched in /tmp/sanborn-scans. Streets now come from `streets.py`, which add_sheet.py uses too.
+A sheet that has no place on the map is an entry `{"label", "missing"}` in sheets.json; the page says why.
+The two-sheet version of the page is in this repository's history (commit 9729745).

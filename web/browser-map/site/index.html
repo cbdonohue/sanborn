@@ -32,7 +32,7 @@ button:hover{background:var(--land)}
 .rows button[aria-pressed=false]{opacity:.4;text-decoration:line-through}
 #hits button{border-bottom:1px solid var(--line)}
 #hits small,.dim{color:var(--dim);font-size:14px}
-#hits{max-height:300px;overflow-y:auto;margin-top:6px}
+#hits,#list{max-height:300px;overflow-y:auto;margin-top:6px}
 canvas#crop{width:100%;aspect-ratio:4/3;display:block;border:1px solid var(--line);margin-bottom:10px}
 dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:6px 12px}
 dt{color:var(--dim)}dd{margin:0;overflow-wrap:anywhere}dd.c{color:var(--dim);font-size:14px;text-align:right}
@@ -57,10 +57,10 @@ label.btn{display:inline-block;border:1px solid var(--dim);border-radius:4px;pad
 <div id="map" aria-label="Map of the buildings"></div>
 <main>
 <section id="card" hidden aria-live="polite"></section>
-<section><label for="q">Find a building</label><input id="q" type="search" placeholder="Address, use or name" autocomplete="off"><div id="hits" class="rows"></div></section>
+<section><label for="q">Find a building</label><input id="q" type="search" placeholder="Address, use, name or lot" autocomplete="off"><div id="hits" class="rows"></div></section>
 <section><label for="by">Color by</label><select id="by"><option value="use">Use</option><option value="material">Material</option><option value="stories">Stories</option><option value="check">Readings to check</option></select>
 <div id="key" class="rows" style="margin-top:8px"></div><p id="mix" class="dim" style="margin:8px 0 0">Click a row to hide or show it. A building with several uses is colored by one of them.</p></section>
-<section id="many" hidden><h2>Sheets</h2><div id="list" class="rows"></div></section>
+<section id="many" hidden><h2>Sheets</h2><div id="list" class="rows"></div><p id="gone" class="dim" style="margin:8px 0 0"></p></section>
 <section><label for="op">1890 scan</label><input id="op" type="range" min="0" max="100" value="55" aria-label="How strongly the 1890 scan shows">
 <label class="check"><input type="checkbox" id="fill" checked>1890 buildings</label>
 <label class="check"><input type="checkbox" id="names" checked>Today's street names</label>
@@ -68,8 +68,8 @@ label.btn{display:inline-block;border:1px solid var(--dim);border-radius:4px;pad
 <label class="check" id="twicel" hidden><input type="checkbox" id="twice"><span id="twicet"></span></label></section>
 <section><h2>How far to trust it</h2>
 <p>The values were read from the scan by a model and each has a confidence from 0 to 1. <span id="hand"></span></p>
-<p>A blank means that the value was unreadable or not found. Addresses are the weakest, so the map marks numbers that don't fit their neighbors.</p>
-<div id="fit"></div></section>
+<p>A blank means that the value was unreadable or not found. Addresses are the weakest. Lot numbers are ones that the mapmaker made up where a street had no house numbers.</p>
+<p id="need"></p><details><summary>Notes on each sheet</summary><div id="fit"></div></details></section>
 <section><h2>Newer export</h2><p>Open a GeoJSON file from the export step to see it here. It replaces that sheet's buildings in this tab only and doesn't change the saved map.</p>
 <input type="file" id="file" accept=".geojson,.json"><label class="btn" for="file">Open a GeoJSON file</label> <button id="back" hidden>Back to the saved map</button><p id="msg" class="dim" style="margin-top:8px" role="status"></p></section>
 <section class="dim"><span id="scans"></span> from the 1890 Sanborn map of Asbury Park, Princeton University Library. Today's streets, lake and buildings: © <a href="https://www.openstreetmap.org/copyright" style="color:inherit">OpenStreetMap contributors</a>, ODbL. They were also used to place the sheets.</section>
@@ -81,30 +81,36 @@ const $=i=>document.getElementById(i), esc=s=>String(s).replace(/[&<>"']/g,c=>`&
 const css=v=>{const e=document.createElement('i');e.style.color=`var(${v})`;document.body.append(e);const c=getComputedStyle(e).color;e.remove();return c};
 const GREY='#c9ccce', LOW=.8;
 // Order matters: the first pattern that fits a reading decides its group.
-const USES=[['Public building or hotel','#7d5ba6',/church|school|opera|hotel|\bstage\b|fire eng|hook & ladder|bath house/i],
+const USES=[
+['Hotel, public or amusement','#7d5ba6',/church|chapel|school|college|library|opera|hotel|\bstage\b|^hall|fire eng|fire co\b|hook & ladder|police|(pass|r\.r)[^;]*station|bath house|pavilion|board walk|carrousel|merry go|t[ou]boggan|board(ing|g\.)$/i],
 ['Bank or office','#3a7ca5',/^(real est|bank|office|insurance office$|trust|p\.o)/i],
-['Shop or restaurant','#d9536f',/store|drug|bakery|shoes|gro\.|office|furnish|hardware|cigars|barber|meat|restaurant|tailor|milly|clo\.|stoves|laundry|fish|candy|butter|piano|flour|b\. & s/i],
-['Workshop or factory','#4f8f55',/print|shop|paint|fac\.|b'l'r|oven|carp'?t|cornic/i],
-['Dwelling','#f0cd3e',/dwelling/i],
-['Stable, shed or storage','#9a6a3c',/stable|shed|livery|carr|wagon|buggy|(ice|lamp) house|platform|\bhay\b/i],
+['Shop or restaurant','#d9536f',/\bstores?\b|drug|bakery|shoes|gro\.|office|furni|hardware|cigars|barber|meat|rest(aurant|\.)|cafe|tailor|milly|clo\.|stoves|laun|fish|candy|butter|piano|flour|b\. & s|confec|ice cream|photo|undertak|bill'ds|studio/i],
+['Workshop or factory','#4f8f55',/print|shop|paint|fac\.|mfy|m'f'y|b'l'r|\bblr|oven|carp'?[et]|carp'r|cornic|b(l\.)? ?sm\.|sm'?ith|mill\b|mach|dynamo|power house|pump|purif|saw|stone cut|roofer|chopping|glazing/i],
+['Dwelling','#f0cd3e',/dwelling|cottage|tenement/i],
+['Stable, shed or outbuilding','#9a6a3c',/stable|shed|livery|carr|wagon|buggy|barn|(ice|lamp|hot|coal|lime|tool|car|ware|w\.|wash) house|platf|\bhay\b|stor'?a?ge|lumber|coal|lime|w\.c\./i],
 ['Other','#6d7378',/./]];
+// "D." is the key's short form of dwelling.
+const useOf=p=>p.use&&p.use.replace(/(^|; )d\.?(?=;|$| abv| 2)/gi,'$1dwelling');
 // Traced from the scan, but no model or person has read its text yet.
 const unread=p=>!p.read_model&&!p.read_error&&['use','stories','address','name'].every(k=>p[k]==null&&!p[k+'_model']);
 const MODES={
-use:{rows:[...USES.map(u=>[u[0],u[1]]),['No use read',GREY],['Sheet not read yet','#f4f4f2']],of:p=>unread(p)?USES.length+1:p.use==null?USES.length:USES.findIndex(u=>u[2].test(p.use))},
+use:{rows:[...USES.map(u=>[u[0],u[1]]),['No use read',GREY],['Sheet not read yet','#f4f4f2']],of:p=>unread(p)?USES.length+1:p.use==null?USES.length:USES.findIndex(u=>u[2].test(useOf(p)))},
 material:{rows:[['Frame (wood)','#f0dc62'],['Brick','#eb9fa6'],['Frame, special hazard','#8db274'],['Other or none',GREY]],of:p=>{const i=['frame','brick','frame_special'].indexOf(p.material);return i<0?3:i}},
 stories:{rows:[['Up to 1 story','#cfe6ea'],['1½ to 2','#7fbac6'],['2½ to 3','#2f8196'],['More than 3','#0d4453'],['No count read',GREY],['Sheet not read yet','#f4f4f2']],of:p=>unread(p)?5:p.stories==null?4:p.stories<=1?0:p.stories<=2?1:p.stories<=3?2:3},
-check:{rows:[['Address doesn\'t fit its neighbors','#c62f24'],['A value under 0.8 confidence','#f0a13a'],['No doubts raised','#a9c7b0'],['Corrected after the reading','#3b7d4f'],['Not read yet',GREY]],of:p=>p.review==='checked'?3:unread(p)?4:p._odd?0:p._low?1:2}};
-const FIELDS=[['use','Use'],['material','Material'],['stories','Stories'],['address','Address'],['name','Name']];
-const words=v=>v==null?'':String(v).replace('frame_special','frame, special hazard');
-const title=p=>p.name||p.address||(p.use?p.use[0].toUpperCase()+p.use.slice(1):'Building '+String(p.id).split('-').pop());
+check:{rows:[['Address or lot in doubt','#c62f24'],['Another reading in doubt','#f0a13a'],['No number or story count found','#f3dcae'],['No doubts raised','#a9c7b0'],['Corrected after the reading','#3b7d4f'],['Not read yet',GREY]],
+  of:p=>{if(p.review==='checked')return 4;if(unread(p))return 5;const w=why(p);return w.some(x=>/number|address/i.test(x)&&!/with no number/i.test(x))?0:w.some(x=>!/with no number|^no story/i.test(x))?1:w.length?2:3}}};
+// Why a building needs a look: the run's own reasons, or for the first two sheets the review page's rules.
+const why=p=>'to_check' in p?(p.to_check||'').split('; ').filter(Boolean):[p._odd&&`Number ${p._odd} doesn't fit the numbers nearby`,...FIELDS.filter(([k])=>p[k]!=null&&p[k+'_confidence']!=null&&p[k+'_confidence']<LOW).map(([k,n])=>`Low confidence in ${n.toLowerCase()}: ${(+p[k+'_confidence']).toFixed(2)}`)].filter(Boolean);
+const FIELDS=[['use','Use'],['material','Material'],['stories','Stories'],['address','Address'],['lot','Lot'],['name','Name']];
+const words=(v,k)=>k==='use'?useOf({use:v})||'':v==null?'':String(v).replace('frame_special','frame, special hazard');
+const title=p=>p.name||p.address||(p.lot?'Lot '+p.lot:0)||(p.use?useOf(p)[0].toUpperCase()+useOf(p).slice(1):'Building '+String(p.id).split('-').pop());
 
-const map=L.map('map',{zoomSnap:.25,zoomDelta:.5,maxZoom:22,minZoom:14,preferCanvas:true,attributionControl:true});
+const map=L.map('map',{zoomSnap:.25,zoomDelta:.5,maxZoom:22,minZoom:14,preferCanvas:true,attributionControl:true,scrollWheelZoom:false});
 map.attributionControl.setPrefix(false).addAttribution('© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>');
 L.control.scale({imperial:true}).addTo(map);
 ['base','scan','blds','now','names'].forEach((n,i)=>{const e=map.createPane(n);e.style.zIndex=300+i*20;if(n!=='blds')e.style.pointerEvents='none'});
 const R={base:L.canvas({pane:'base',padding:.5}),blds:L.canvas({pane:'blds',padding:.5,tolerance:4}),now:L.canvas({pane:'now',padding:.5})};
-let today,sheets=[],feats=[],layer,off=new Set(),picked,streets,water,full={};
+let today,gone=[],sheets=[],feats=[],layer,off=new Set(),picked,streets,water,full={};
 const plural=(n,w)=>`${n} ${w}${n===1?'':'s'}`, sorted=()=>sheets.sort((a,b)=>String(a.label).localeCompare(b.label,undefined,{numeric:true}));
 const nowL=L.layerGroup(), nameL=L.layerGroup(), flip=g=>g.map(([x,y])=>[y,x]);
 
@@ -113,17 +119,18 @@ function flag(feats){
   const nums=a=>[...(a||'').matchAll(/(\d+)(?: 1\/\d)?/g)].map(m=>+m[1]);
   const s=feats.map(({properties:p})=>[(p.px_left+p.px_right)/2,(p.px_top+p.px_bottom)/2,nums(p.address)]);
   feats.forEach((f,i)=>{const p=f.properties,[x,y,own]=s[i];p._odd='';
-    if(p.address_model!=='human'&&p.review!=='checked'){
+    if(!('to_check' in p)&&p.address_model!=='human'&&p.review!=='checked'){
       const near=s.flatMap(([a,b,n],j)=>j!==i&&Math.abs(a-x)<500&&Math.abs(b-y)<500?n:[]);
       if(near.length)p._odd=own.filter(n=>Math.min(...near.concat(own.filter(o=>o!==n)).map(m=>Math.abs(n-m)))>12).join(', ')}
     p._from=null;p._low=FIELDS.some(([k])=>p[k]!=null&&p[k+'_confidence']!=null&&p[k+'_confidence']<LOW)})}
 const mode=()=>MODES[$('by').value];
 const style=f=>{const i=mode().of(f.properties),on=!off.has(i)&&$('fill').checked,me=f===picked;
   return{fillColor:mode().rows[i][1],fillOpacity:!on?0:/not read yet/i.test(mode().rows[i][0])?.3:.82,color:me?'#0a5bd3':'#1d1b16',weight:me?4:map.getZoom()<17.5?.4:1,opacity:me||on?1:0,interactive:true}};
-const paint=()=>layer&&layer.setStyle(style);
+const paint=()=>layer&&layer.setStyle(style), mark=(...a)=>a.forEach(f=>f&&f._l&&f._l.setStyle(style(f)));
 function key(){const n={};feats.forEach(f=>{const i=mode().of(f.properties);n[i]=(n[i]||0)+1});
   $('key').innerHTML=mode().rows.map((r,i)=>n[i]?`<button data-i="${i}" aria-pressed="${!off.has(i)}"><i style="background:${r[1]}"></i><span>${esc(r[0])}</span><span>${n[i]}</span></button>`:'').join('')}
-const valid=d=>{if(d?.type!=='FeatureCollection'||!Array.isArray(d.features)||!d.features.length||!d.features.every(f=>/Polygon$/.test(f?.geometry?.type)&&f.properties?.id!=null&&'px_left' in f.properties))throw Error('not a building export');L.geoJSON(d);return d};
+const valid=d=>{if(d?.type!=='FeatureCollection'||!Array.isArray(d.features)||!d.features.length||!d.features.every(f=>/Polygon$/.test(f?.geometry?.type)&&f.properties?.id!=null&&'px_left' in f.properties))throw Error('not a building export');return d};
+const around=d=>{const b=L.latLngBounds();for(const f of d.features)for(const r of f.geometry.type==='Polygon'?[f.geometry.coordinates[0]]:f.geometry.coordinates.map(c=>c[0]))for(const[x,y]of r)b.extend([y,x]);return b};
 // A building drawn on two sheets: each outline's middle lies in the other, and they are about the same size.
 function twins(){
   const info=f=>{const r=f.geometry.type==='Polygon'?f.geometry.coordinates[0]:f.geometry.coordinates.map(c=>c[0]).sort((a,b)=>b.length-a.length)[0];
@@ -140,31 +147,32 @@ function show(){
   $('twicel').hidden=!dup.length;$('twicet').textContent=`Second copies of buildings drawn on two sheets (${dup.length})`;
   feats=$('twice').checked?all:all.filter(f=>!f.properties._from);picked=null;off.clear();
   layer&&layer.remove();layer=L.geoJSON({type:'FeatureCollection',features:feats},{pane:'blds',renderer:R.blds,style}).addTo(map);
-  layer.eachLayer(l=>{l.on('click',()=>pick(l.feature));l.bindTooltip(()=>esc(title(l.feature.properties)),{sticky:true})});
+  layer.eachLayer(l=>{l.feature._l=l;l.on('click',()=>pick(l.feature));l.bindTooltip(()=>esc(title(l.feature.properties)),{sticky:true})});
   const h=feats.filter(f=>f.properties.review||FIELDS.some(([k])=>f.properties[k+'_model']==='human')).length,one=sheets.length===1;
   $('sum').textContent=`${feats.length.toLocaleString()} buildings from ${one?'one fire insurance sheet':sheets.length+' fire insurance sheets'}, over today's streets`;
   $('hand').textContent=h?`${plural(h,'building')} had readings corrected or looked at again afterward, by a person or by Claude.`:'None has been corrected yet.';
   const nr=sheets.filter(s=>s.data.features.every(f=>unread(f.properties))).map(s=>s.label);if(nr.length)$('hand').textContent+=` Sheet ${nr.join(', ')} shows only outlines and materials, because its writing hasn't been read yet.`;
+  const nc=feats.filter(f=>why(f.properties).length&&f.properties.review!=='checked').length;$('need').textContent=`${nc.toLocaleString()} buildings are marked to check. Choose "Readings to check" under "Color by" to see them.`;
   $('fit').innerHTML=sheets.map(s=>{const t=s.data.about?.todays_building_fronts,x=[t?.median_ft!=null&&`Today's building fronts sit a median of ${t.median_ft} ft from its block edges.`,s.note].filter(Boolean).join(' ');return x&&`<p><b>Sheet ${esc(s.label)}.</b> ${esc(x)}</p>`}).join('');
   $('scans').innerHTML='Sheet'+(one?' ':'s ')+sheets.map(s=>/^https:\/\//.test(s.link||'')?`<a href="${esc(s.link)}" style="color:inherit">${esc(s.label)}</a>`:esc(s.label)).join(', ');
-  $('many').hidden=one;$('list').innerHTML=sheets.map((s,i)=>`<button data-s="${i}"><span></span><span>Sheet ${esc(s.label)}</span><span>${plural(feats.filter(f=>f._s===s).length,'building')}</span></button>`).join('');
+  $('many').hidden=one;$('gone').textContent=gone.map(s=>`Sheet ${s.label} isn't on the map. ${s.missing}`).join(' ');$('list').innerHTML=sheets.map((s,i)=>`<button data-s="${i}"><span></span><span>Sheet ${esc(s.label)}</span><span>${plural(feats.filter(f=>f._s===s).length,'building')}</span></button>`).join('');
   $('back').hidden=!sheets.some(s=>s.was!==s.data);
   key();card();find()}
 const fly=b=>map.flyToBounds(b,{maxZoom:20.5,padding:[40,40],animate:!matchMedia('(prefers-reduced-motion:reduce)').matches,duration:.6});
-function pick(f,go){picked=f;paint();card();
+function pick(f,go){const was=picked;picked=f;mark(was,f);card();
   if(go){const b=L.geoJSON(f).getBounds();fly(b)}}
 function card(){
   const c=$('card');c.hidden=!picked;if(!picked){c.innerHTML='';return}
   const p=picked.properties,twin=[p._from,...picked._also].filter(Boolean);
   c.innerHTML=`<div class="top"><h2>${esc(title(p))}</h2><button id="x" aria-label="Close building">Close</button></div>${picked._s.toImage?'<canvas id="crop" role="img" aria-label="This building on the 1890 sheet"></canvas>':''}`+
-  (p._odd?`<p class="warn">Number ${esc(p._odd)} doesn't fit the numbers nearby. It may be misread.</p>`:'')+
-  twin.map(t=>`<p>Also drawn on sheet ${esc(t._s.label)}, where it reads: ${esc(FIELDS.filter(([k])=>t.properties[k]!=null).map(([k,n])=>`${n.toLowerCase()} ${words(t.properties[k])}`).join(', ')||'nothing')}.</p>`).join('')+
+  (why(p).length?`<p class="warn">To check: ${esc(why(p).join('. '))}.</p>`:'')+
+  twin.map(t=>`<p>Also drawn on sheet ${esc(t._s.label)}, where it reads: ${esc(FIELDS.filter(([k])=>t.properties[k]!=null).map(([k,n])=>`${n.toLowerCase()} ${words(t.properties[k],k)}`).join(', ')||'nothing')}.</p>`).join('')+
   (unread(p)?'<p>Only the outline and material are known. The writing on this building hasn\'t been read yet.</p>':'')+
-  '<dl>'+FIELDS.filter(([k])=>k==='material'||!unread(p)).map(([k,n])=>{const v=p[k],q=p[k+'_confidence'],hu=p[k+'_model']==='human';
-    return`<dt>${n}</dt><dd>${v==null?'<span class="dim">Blank</span>':esc(words(v))}</dd><dd class="c${v!=null&&!hu&&q<LOW?' warn':''}">${hu?'corrected':v==null||q==null?'':(+q).toFixed(2)}</dd>`}).join('')+
+  '<dl>'+FIELDS.filter(([k])=>(k!=='lot'||p.lot!=null)&&(k==='material'||!unread(p))).map(([k,n])=>{const v=p[k],q=p[k+'_confidence'],hu=p[k+'_model']==='human';
+    return`<dt>${n}</dt><dd>${v==null?'<span class="dim">Blank</span>':esc(words(v,k))}</dd><dd class="c${v!=null&&!hu&&q<LOW?' warn':''}">${hu?'corrected':v==null||q==null?'':(+q).toFixed(2)}</dd>`}).join('')+
   `</dl><details class="dim"><summary>Source</summary>${esc(p.id)}<br>Sheet ${esc(picked._s.label)}, ${esc(p.sheet)}<br>Pixels ${[p.px_left,p.px_top,p.px_right,p.px_bottom].map(esc).join(', ')}<br>`+
-  FIELDS.filter(([k])=>p[k+'_model']).map(([k,n])=>`${n}: ${p[k+'_model']==='human'?`corrected${p[k+'_machine']!=null?`, first read as ${esc(words(p[k+'_machine']))}`:''}`:esc(p[k+'_model'])}`).join('<br>')+'</details>';
-  $('x').onclick=()=>{picked=null;paint();card()};crop();c.closest('main').scrollTop=0}
+  FIELDS.filter(([k])=>p[k+'_model']).map(([k,n])=>`${n}: ${k==='use'&&useOf(p)!==p.use?`printed "${esc(p.use)}", `:''}${p[k+'_model']==='human'?`corrected${p[k+'_machine']!=null?`, first read as ${esc(words(p[k+'_machine']))}`:''}`:esc(p[k+'_model'])}`).join('<br>')+'</details>';
+  $('x').onclick=()=>{const was=picked;picked=null;mark(was);card()};crop();c.closest('main').scrollTop=0}
 function crop(){ // the scan around the building, turned back the way the sheet reads
   const cv=$('crop'),s=picked&&picked._s;if(!cv)return;
   if(full.key!==s.key){full={key:s.key,im:new Image()};full.im.onload=crop;full.im.src=s.key+'/scan.webp'}
@@ -179,8 +187,8 @@ function crop(){ // the scan around the building, turned back the way the sheet 
   x.setTransform(1,0,0,1,0,0)}
 function find(){
   const q=$('q').value.trim().toLowerCase();if(!q){$('hits').innerHTML='';return}
-  const r=feats.filter(({properties:p})=>/^\d+( 1\/2)?$/.test(q)?(p.address||'').split(/;\s*/).includes(q):[p.name,p.use,p.address].some(v=>v&&v.toLowerCase().includes(q)));
-  $('hits').innerHTML=r.slice(0,100).map(f=>{const p=f.properties;return`<button data-f="${feats.indexOf(f)}"><span></span><span>${esc(title(p))}<br><small>${esc([p.name&&p.address,p.use!==title(p).toLowerCase()&&p.use,sheets.length>1&&'sheet '+f._s.label].filter(Boolean).join(', ')||words(p.material))}</small></span></button>`}).join('')+(r.length>100?`<p class="dim">Showing 100 of ${r.length.toLocaleString()}. Type more to narrow it down.</p>`:'')||'<p class="dim">No building has that reading. It may be one of the blanks.</p>'}
+  const r=feats.filter(({properties:p})=>/^\d+( 1\/2)?$/.test(q)?[p.address,p.lot].some(v=>(v||'').split(/;\s*/).includes(q)):[p.name,useOf(p),p.address,p.lot&&'lot '+p.lot].some(v=>v&&v.toLowerCase().includes(q)));
+  $('hits').innerHTML=r.slice(0,100).map(f=>{const p=f.properties;return`<button data-f="${feats.indexOf(f)}"><span></span><span>${esc(title(p))}<br><small>${esc([p.name&&p.address,p.lot&&title(p)!=='Lot '+p.lot&&'lot '+p.lot,useOf(p)!==title(p).toLowerCase()&&useOf(p),sheets.length>1&&'sheet '+f._s.label].filter(Boolean).join(', ')||words(p.material))}</small></span></button>`}).join('')+(r.length>100?`<p class="dim">Showing 100 of ${r.length.toLocaleString()}. Type more to narrow it down.</p>`:'')||'<p class="dim">No building has that reading. It may be one of the blanks.</p>'}
 function base(){streets&&streets.remove();water&&water.remove();
   water=L.polygon(Object.values(today.water).map(flip),{pane:'base',renderer:R.base,stroke:false,fillColor:css('--water'),fillOpacity:1,interactive:false}).addTo(map);
   streets=L.polyline(Object.values(today.streets).map(s=>flip(s.g)),{pane:'base',renderer:R.base,color:css('--road'),interactive:false}).addTo(map);wide();
@@ -194,31 +202,48 @@ function labels(){const best={};
     let r=s.r;if(r>90)r-=180;if(r<-90)r+=180;
     L.marker([s.y,s.x],{pane:'names',interactive:false,keyboard:false,icon:L.divIcon({className:'st',iconSize:[0,0],html:`<b style="--r:${r.toFixed(1)}deg">${esc(s.n)}</b>`})}).addTo(nameL)}}
 const get=async u=>{const r=await fetch(u);if(!r.ok)throw Error(u+' '+r.status);return r.json()};
-// Far out each sheet shows a small copy of its scan; close up, only the ones in view load at full size.
-function scans(){const v=map.getBounds(),near=map.getZoom()>=18.75;
-  for(const s of sheets)if(s.img){const u=s.key+(near&&v.intersects(s.bounds)?'/scan.webp':'/scan-small.webp');if(s.url!==u){s.url=u;s.img.setUrl(u)}}}
+// Each sheet shows the smallest copy that is sharp enough. The new copy replaces the old one only once it is ready, so a sheet never blinks.
+function scans(){const v=map.getBounds(),z=map.getZoom(),d=Math.log2(Math.min(2,devicePixelRatio||1));
+  for(const s of sheets)if(s.img){const seen=v.intersects(s.bounds),u=s.key+(seen&&z>=18.75?'/scan.webp':seen&&z+d>=17.25?'/scan-small.webp':'/scan-tiny.webp');
+    if(s.url===u)continue;s.url=u;const im=new Image();im.src=u;im.decode().then(()=>{if(s.url===u)s.img.setUrl(u)},()=>{if(s.url===u)s.url=null})}}
 async function start(){
-  let list;try{[today,list]=await Promise.all([get('today.json'),get('sheets.json')])}
+  let list;const now=get('today.json');now.catch(()=>{});try{list=await get('sheets.json');list.forEach(s=>{if(!s.missing){s.load=get(s.key+'/buildings.json');s.load.catch(()=>{})}});today=await now}
   catch(e){$('sum').textContent='The map data didn\'t load. Reload the page to try again.';console.error(e);return}
   map.setView([40.2159,-74.011],16);base();labels();
-  let n=0;const lost=[];
-  await Promise.all(list.map(async s=>{try{s.was=s.data=valid(await get(s.key+'/buildings.json'));sheets.push(s)}catch(e){lost.push(s.label);console.error(e)}
+  gone=list.filter(s=>s.missing);list=list.filter(s=>!s.missing);let n=0;const lost=[];
+  await Promise.all(list.map(async s=>{try{s.was=s.data=valid(await s.load);sheets.push(s)}catch(e){lost.push(s.label);console.error(e)}
     if(list.length>1)$('sum').textContent=`Loading sheets: ${++n} of ${list.length}`}));
   if(!sheets.length){$('sum').textContent='The buildings didn\'t load. Reload the page to try again.';return}
-  map.fitBounds(L.latLngBounds(sheets.flatMap(s=>{const b=L.geoJSON(s.data).getBounds();return[b.getSouthWest(),b.getNorthEast()]})),{padding:[16,16],animate:false});
-  sorted();for(const s of sheets){s.url=s.key+'/scan-small.webp';s.img=L.imageOverlay(s.url,s.bounds,{pane:'scan',alt:`1890 Sanborn sheet ${s.label}`}).addTo(map)}
+  map.fitBounds(L.latLngBounds(sheets.flatMap(s=>{const b=around(s.data);return[b.getSouthWest(),b.getNorthEast()]})),{padding:[16,16],animate:false});
+  sorted();for(const s of sheets){s.url=s.key+'/scan-tiny.webp';s.img=L.imageOverlay(s.url,s.bounds,{pane:'scan',alt:`1890 Sanborn sheet ${s.label}`}).addTo(map)}
   scans();zoomed();show();
   if(lost.length)$('sum').textContent+=`. Sheet ${lost.join(', ')} didn't load.`}
 let far;const zoomed=()=>{wide();const f=map.getZoom()<17.5;if(f!==far){far=f;paint()}map.getPane('names').style.display=map.getZoom()<16.25?'none':''};
-map.on('zoomend',zoomed).on('moveend',scans);
+// Wheel and touchpad zoom that glides under the pointer. The drawing stretches while it moves and is redrawn at the end, or after a long zoom.
+{let goal,z,drawn,at,spot,raf=0;const calm=matchMedia('(prefers-reduced-motion:reduce)');
+  const end=()=>{if(raf){cancelAnimationFrame(raf);raf=0;map._moveEnd(true)}};
+  const step=()=>{const d=goal-z,done=calm.matches||Math.abs(d)<.008;z=done?goal:z+d*.28;
+    map._move(map.unproject(map.project(spot,z).subtract(at.subtract(map.getSize().divideBy(2))),z),z);
+    if(done){raf=0;map._moveEnd(true);return}
+    if(Math.abs(z-drawn)>.9){drawn=z;map._moveEnd(true);map._moveStart(true,false)}
+    raf=requestAnimationFrame(step)};
+  map.getContainer().addEventListener('wheel',e=>{e.preventDefault();if(!map._loaded)return;
+    if(!raf){map.stop();goal=z=drawn=map.getZoom();map._moveStart(true,false)}
+    at=map.mouseEventToContainerPoint(e);spot=map.containerPointToLatLng(at);
+    goal=Math.max(map.getMinZoom(),Math.min(map.getMaxZoom(),goal-e.deltaY*(e.deltaMode===1?33:e.deltaMode?300:1)/(e.ctrlKey?60:220)));
+    if(!raf)raf=requestAnimationFrame(step)},{passive:false});
+  map.getContainer().addEventListener('pointerdown',end,true)}
+// Street names far outside the view needn't follow every step.
+const nearby=()=>{const v=map.getBounds().pad(.6);nameL.eachLayer(m=>{const e=m.getElement();if(e)e.style.display=v.contains(m.getLatLng())?'':'none'})};
+map.on('zoomend',zoomed).on('moveend',scans).on('moveend',nearby);
 $('by').onchange=()=>{$('mix').textContent='Click a row to hide or show it.'+($('by').value==='use'?' A building with several uses is colored by one of them.':'');off.clear();key();paint()};
 $('key').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;off.has(i)?off.delete(i):off.add(i);b.setAttribute('aria-pressed',!off.has(i));paint()};
 $('q').oninput=find;$('hits').onclick=e=>{const b=e.target.closest('button');if(b){pick(feats[+b.dataset.f],true);if(innerWidth<=640)$('map').scrollIntoView()}};
 $('op').oninput=e=>map.getPane('scan').style.opacity=e.target.value/100;map.getPane('scan').style.opacity=.55;nameL.addTo(map);
-$('twice').onchange=()=>show();$('list').onclick=e=>{const b=e.target.closest('button');if(b){fly(L.geoJSON(sheets[+b.dataset.s].data).getBounds());if(innerWidth<=640)$('map').scrollIntoView()}};
-$('fill').onchange=paint;$('names').onchange=e=>e.target.checked?nameL.addTo(map):nameL.remove();$('now').onchange=e=>e.target.checked?nowL.addTo(map):nowL.remove();
+$('twice').onchange=()=>show();$('list').onclick=e=>{const b=e.target.closest('button');if(b){fly(around(sheets[+b.dataset.s].data));if(innerWidth<=640)$('map').scrollIntoView()}};
+$('fill').onchange=paint;$('names').onchange=e=>{if(e.target.checked){nameL.addTo(map);nearby()}else nameL.remove()};$('now').onchange=e=>e.target.checked?nowL.addTo(map):nowL.remove();
 $('file').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;
-  try{const d=valid(JSON.parse(await f.text())),n=d.features[0].properties.sheet,s=sheets.find(s=>s.sheet===n);
+  try{const d=valid(JSON.parse(await f.text()));L.geoJSON(d);const n=d.features[0].properties.sheet,s=sheets.find(s=>s.sheet===n);
     if(s)s.data=d;else sheets.push({key:'',sheet:n,label:String(n).replace(/\.\w+$/,''),data:d});
     show();$('msg').textContent=`Showing ${f.name} for ${s?'sheet '+s.label:n+', which has no scan on this map'}: ${plural(d.features.length,'building')}.`}catch(x){$('msg').textContent=`${f.name} isn't a building export from the tool. The map is unchanged.`}};
 $('back').onclick=()=>{sheets=sheets.filter(s=>s.was);sheets.forEach(s=>s.data=s.was);show();$('msg').textContent=''};

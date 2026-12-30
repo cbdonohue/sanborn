@@ -2,6 +2,7 @@
 const Art = (() => {
   let seed = 7;
   const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const reseed = n => { seed = n % 2147483646 + 1; };
   const cv = (w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return [c, c.getContext('2d')]; };
   const tex = (c, rep = true) => {
     const t = new THREE.CanvasTexture(c);
@@ -69,6 +70,12 @@ const Art = (() => {
     for (let y = 0; y < 4; y++) for (let x = 0; x < 4; x++) { const v = 192 + rnd() * 30; g.fillStyle = `rgb(${v},${v - 9},${v - 24})`; g.fillRect(x * 128 + 2, y * 128 + 2, 124, 124); }
     grain(g, 512, 512, 4200, .09); return tex(c);
   }
+  function far() {                        // one storey, one bay of a wall seen from a distance; the lower left corner stays plain
+    const [c, g] = cv(64, 96); g.fillStyle = '#fff'; g.fillRect(0, 0, 64, 96); g.fillStyle = '#f6f1e4'; g.fillRect(17, 20, 30, 50); g.fillStyle = '#5b6b70'; g.fillRect(20, 23, 24, 44); g.fillStyle = '#c9c4b4'; g.fillRect(20, 23, 24, 14); g.fillStyle = '#efe9da'; g.fillRect(20, 44, 24, 3); return tex(c);
+  }
+  function track() {                      // 2.4 m of ties on cinders, 3 m wide
+    const [c, g] = cv(256, 320); g.fillStyle = '#8d8273'; g.fillRect(0, 0, 256, 320); grain(g, 256, 320, 5000, .35, 2); for (let i = 0; i < 4; i++) { g.fillStyle = ['#6b5744', '#75604b', '#5f4e3e', '#6f5a46'][i]; g.fillRect(i * 64 + 18, 26, 26, 268); } grain(g, 256, 320, 1500, .2, 2); return tex(c);
+  }
   /* window atlas: 4 cells of 256 x 512 */
   function windows() {
     const [c, g] = cv(1024, 512);
@@ -131,23 +138,23 @@ const Art = (() => {
   /* sign boards, packed into sheets. Words come from the map; paint and lettering do not. */
   const FACES = ['400 100px "Alfa Slab One"', '900 100px "Playfair Display SC"', '400 100px Rye', '700 104px Oswald', '400 104px "Abril Fatface"'];
   const PAINT = [['#1f3328', '#f0d98a'], ['#f3ead2', '#24201c'], ['#5a1f1a', '#f4e3b0'], ['#1f2b45', '#f5ecd2'], ['#2b2622', '#e9c767'], ['#efe2bd', '#7a231b']];
-  function Signs(rows = 64) {
-    const H = 64, W = 1024, sheets = []; let y = 0, cur = null;
+  function Signs(rows = 64, q = 1) {
+    const H = Math.round(64 * q), W = Math.round(1024 * q), sheets = []; let y = 0, cur = null;
     return {
       add(text, no, ratio, pick) {
         if (!cur || y + H > rows * H) { cur = cv(W, rows * H); sheets.push(cur); y = 0; }
-        const g = cur[1], [bg, fg] = PAINT[pick % PAINT.length], w = Math.min(W, H * ratio), sx = W / (H * ratio);
-        g.save(); g.translate(0, y); g.scale(sx, 1); const TW = H * ratio;
-        g.fillStyle = bg; g.fillRect(0, 0, TW, H); g.strokeStyle = fg; g.lineWidth = 2; g.strokeRect(5, 5, TW - 10, H - 10);
+        const g = cur[1], [bg, fg] = PAINT[pick % PAINT.length], w = Math.min(W, H * ratio), sx = 1024 / (64 * ratio);
+        g.save(); g.translate(0, y); g.scale(sx * q, q); const TW = 64 * ratio, HH = 64;
+        g.fillStyle = bg; g.fillRect(0, 0, TW, HH); g.strokeStyle = fg; g.lineWidth = 2; g.strokeRect(5, 5, TW - 10, HH - 10);
         g.textBaseline = 'middle'; g.fillStyle = fg; let x0 = 16;
-        if (no && ratio > 4) { g.font = '700 26px Oswald, sans-serif'; g.textAlign = 'left'; g.fillText(no, 15, H / 2 + 1); x0 = 24 + g.measureText(no).width; }
+        if (no && ratio > 4) { g.font = '700 26px Oswald, sans-serif'; g.textAlign = 'left'; g.fillText(no, 15, HH / 2 + 1); x0 = 24 + g.measureText(no).width; }
         g.font = FACES[pick % FACES.length] + ', serif'; g.textAlign = 'center';
-        const m = g.measureText(text).width, s = Math.min(.5, (TW - x0 - 18) / m); g.translate(x0 + (TW - x0 - 14) / 2, H / 2 + 2); g.scale(s, s); g.fillText(text, 0, 0); g.restore();
+        const m = g.measureText(text).width, s = Math.min(.5, (TW - x0 - 18) / m); g.translate(x0 + (TW - x0 - 14) / 2, HH / 2 + 2); g.scale(s, s); g.fillText(text, 0, 0); g.restore();
         const v = [0, 1 - (y + H) / (rows * H), 1, 1 - y / (rows * H)]; y += H;
         return { sheet: sheets.length - 1, uv: v };
       },
       done: () => sheets.map(s => tex(s[0], false))
     };
   }
-  return { rnd, ripples, clap, batten, brick, stone, shingle, tin, ground, walk, windows, shops, stripes, fence, rail, lace, leaves, Signs, cv, tex };
+  return { rnd, seed: reseed, far, track, ripples, clap, batten, brick, stone, shingle, tin, ground, walk, windows, shops, stripes, fence, rail, lace, leaves, Signs, cv, tex };
 })();

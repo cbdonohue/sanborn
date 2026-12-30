@@ -2,8 +2,8 @@
 
 Turns a Sanborn fire insurance sheet into GIS data, one stage at a time.
 The stages are `segment`, `read`, `review`, `georef` and `export`.
-Run so far on sheets 35 (335 buildings) and 36 (307) of the 1890 Asbury Park, New Jersey volume.
-It was built and scored on sheet 35.
+Run so far on the 1890 Asbury Park, New Jersey volume: 21 of its sheets are on the map, with 2,914 buildings.
+It was built and scored on sheet 35. Sheets 35 and 36 were corrected; nobody has checked the other 19 yet.
 
 The scans are not in this repository. Princeton University Library has
 [sheet 35](http://arks.princeton.edu/ark:/88435/bn9998323),
@@ -39,10 +39,10 @@ The scans are not in this repository. Princeton University Library has
 | data/overlay/ | The overlay PNG from the latest run |
 | data/truth/ | Hand labels for blocks 2 and 6. `verified: false` means a draft |
 | data/label/ | The label-correcting page |
-| results/ | Saved results for sheets 35 and 36, see below |
-| web/browser-map/ | Browser map of both sheets over today's streets |
+| results/ | Saved results, see below |
+| web/browser-map/ | Browser map of the whole town over today's streets |
 | web/simasbury/ | SimAsbury 1890, a fire-chief game on sheet 35. It still has the addresses from before the corrections |
-| web/walk-1890/ | Walk through 1890 Asbury Park in 3D, all 642 buildings, plus a model file for Blender and game engines |
+| web/walk-1890/ | Walk through the whole town in 3D, plus model files for Blender and game engines |
 
 To open the map, the game or the walk, run `python3 -m http.server -d web 8000` and go to
 http://localhost:8000/browser-map/site/, http://localhost:8000/simasbury/ or
@@ -50,11 +50,16 @@ http://localhost:8000/walk-1890/site/.
 
 ## Saved results
 
-`results/` has the GeoJSON and GeoPackage exports of both sheets with corrections applied: 9 on
-sheet 35 and 31 on sheet 36. Claude entered them at the owner's request after comparing the readings with the
-scans, so here `human` and `checked` do not mean that a person looked. The other readings are
-uncorrected and some are wrong. `asbury_1890_s35_read.json` is the model's first answer for
-sheet 35, without corrections.
+- `results/asbury_1890_s35.*` and `results/asbury_1890_s36.*`: these two sheets with corrections applied, 9 on
+  sheet 35 and 31 on sheet 36. Claude entered them at the owner's request after comparing the readings
+  with the scans, so here `human` and `checked` do not mean that a person looked. The other readings are
+  uncorrected and some are wrong. Sheet 35 also has 27 street numbers from a second reading that were
+  checked on the scan. They are not in `data/corrections/`, so a new export will not have them.
+- `results/town-1890/`: the hands-off run of 2026-12-30 over the other 21 sheets. Start with `report.md`.
+  `to_check.csv` lists the buildings with something to check. Sheets 52 and 57 have no place on the map.
+  Its joined town file has an older sheet 35, without the 27 numbers.
+- `results/model-test-s35.md`: how three models compared on sheet 35. `tools/compare_models.py` ran it.
+- `results/asbury_1890_s35_read.json`: the model's first answer for sheet 35, without corrections.
 
 `data/corrections/` and `data/points/` hold copies of the correction files for both sheets and the
 hand-set points for sheet 36, and `data/georef/` holds the exact placements used for both sheets. They are a snapshot from 2026-12-29: the working copies are on the
