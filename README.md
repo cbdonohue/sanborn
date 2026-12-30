@@ -129,6 +129,47 @@ corrections or a new placement.
 | read_error | Why the model gave no usable answer, if it did not |
 | review | `checked` by you; `changed` if you edited it without checking it, or a rerun changed it since; or empty |
 
+## A whole volume without a person
+
+`town` takes every sheet listed in config/town.yaml from scan to map data:
+
+    uv run sanborn town --mapsnap ../mapsnap                         # free: about half an hour the first time
+    uv run --env-file .env sanborn town --yes --max-cost 35          # paid: reads everything
+    uv run python tools/rehearse.py                                  # made-up answers, no cost
+
+The free part fetches the scans from Princeton's public image service, traces them, places
+them on the map, then prints the count and a cost range. The paid part goes through the Batch
+API at half price. It first tests the number check on sheets 35 and 36, where the right
+answers are known, and stops there if that goes badly.
+
+mapsnap's rough placements of the 1890 sheets come with the tool in data/mapsnap/, so
+`--mapsnap` is only needed for other sheets. The whole run needs about 10 GB of disk.
+
+- **Cap.** `--max-cost` covers the whole run, restarts included. No more goes out than would
+  still fit if every answer were as long as it can be.
+- **Stopping.** The same command goes on where it left off. Answers are saved as they come,
+  and a batch that was out is picked up, not sent again. A crop that fails is asked up to
+  three times. A lost connection is waited out for up to about 1.7 hours.
+- **Doubtful values.** A number that is missing, odd or outside the ranges printed in the
+  map's own street index gets a second look, and so does any value under 0.8 confidence. Two
+  readings that differ get a third. A value stays only if two agree. Otherwise it is empty.
+- **Lot numbers.** The map calls consecutive numbers "arbitrary". They go to a `lot` column,
+  not `address`.
+- **Placement.** A sheet goes on the map if two crossing streets were measured, three match in
+  all, they are within 3 ft on average, the scale is right, and it does not lie on top of its
+  neighbors. Otherwise it is exported in sheet pixels as `<sheet>_not_placed`.
+
+| Path | What |
+|---|---|
+| data/town/report.md | What was read, what is not on the map, what to check |
+| data/town/to_check.csv | Every building to check, and why |
+| data/town/batches.json | Every batch sent and its cost. Deleting it forgets what was spent |
+| data/export/asbury_1890_town.* | All placed sheets together, sheets 35 and 36 included |
+| data/finished/, data/known/ | Sheets 35 and 36 as corrected, and their right numbers. Only read |
+
+Three more columns: `lot`, `to_check` (why to look at it) and `readings` (every reading of a
+doubtful value). Corrections made later with `review` apply the next time `export` runs.
+
 ## Rules
 
 What counts as one building: one fill material bounded by solid ink. A solid

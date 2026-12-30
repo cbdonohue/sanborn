@@ -1,0 +1,29 @@
+# The street index printed on sheet 34: which house numbers each sheet shows, per street.
+# Read by claude-opus-5-6 from Princeton's scan on 2026-12-30, at full size, not checked
+# by a person. A star marks a range printed for one side of the street only. Streets printed
+# without a range are left out: the title page says their consecutive numbers are "arbitrary".
+source: asbury_1890_s34
+model: claude-opus-5-6
+ranges:
+  35: {Bangs: 500-714*, Bond: 100-325, Cookman: [500-520*, 522-735], Emory: 100-315, Grand: 101-109*, Lake: 500-725, Main: 100-318*, Mattison: 600-735}
+  36: {Bangs: 501-713*, Bond: 400-611, Cookman: 501-521*, Emory: 400-615, Grand: 201-615*, Main: 400-614*, Munroe: 500-719, Sewall: 500-718*, Summerfield: 500-713}
+  37: {Asbury: 500-615, Bond: 700-912*, Emory: 700-911, First: 500-615, Grand: 701-911*, Second: 500-614*, Sewall: 501-621*}
+  38: {Asbury: 300-417, Bergh: 801-915*, First: 300-419, Grand: 700-912*, Heck: 700-915, Second: 300-416*, Sewall: 301-415*}
+  39: {Cookman: 300-435, Grand: 100-614*, Heck: 100-611, Lake: 300-417, Munroe: 400-419, Sewall: 300-416*, Summerfield: 100-419, Webb: 101-111*}
+  40: {Asbury: 100-221, Bergh: 800-916*, Cookman: 200-225, First: 100-221, Kingsley: 100-916, Lake: 100-215, Ocean: 801-915*, Second: 100-220*, Webb: 100-112*}
+  41: {Fifth: 800-1006*, Fourth: 800-1007, Langford: 1000-1215, Main: 1001-1215*, W. Railroad: 1000-1215, Second: 801-1005*, Third: 800-1005}
+  42: {Bond: 1000-1211, Emory: 1000-1211, Fifth: 508-711, Fourth: 508-713, Main: 1000-1212*, Second: 509-711*, Third: 508-712}
+  43: {Bergh: 1001-1215*, Fifth: 300-507, Fourth: 300-507, Grand: 1000-1211, Heck: 1000-1215, Second: 301-507*, Third: 300-507}
+  44: {Bergh: 1000-1216*, Fifth: 100-222*, Fourth: 100-223, Kingsley: 1000-1215, Ocean: 1001-1215*, Second: 101-219*, Third: 100-221}
+  45: {Eighth: 400-516*, Seventh: 400-517, Sixth: 400-517, Sunset: 400-517}
+  46: {Eighth: 200-320*, Kingsley: 1401-1621*, Seventh: 200-321, Sixth: 200-321, Sunset: 200-321}
+  47: {Eighth: 600-615, Seventh: 600-811, Sixth: 600-811, Sunset: 600-811}
+  48: {Fifth: 801-1005*, Sixth: 900-1005}
+  49: {Asbury: 700-921, Bond: 701-911*, First: 700-921, Langford: [700-810*, 900-915], Main: 700-911, W. Railroad: 700-915, Second: 700-920*, Sewall: 701-715*}
+  50: {Bangs: 800-925, Langford: 300-616*, Main: 301-611*, Mattison: 801-925*, Munroe: 800-925, W. Railroad: 600-615, Sewall: 800-812*, Summerfield: 800-925}
+  51: {Cookman: 800-925, Lake: 800-925, Langford: 100-210*, Main: 101-227*, Mattison: 800-924*}
+  52: {}
+  53: {}
+  54: {Cookman: 1000-1015, Langford: 101-211*, Mattison: 1000-1140*}
+  55: {Bangs: 1000-1135, Langford: 301-515*, Mattison: 1001-1135*, Munroe: 1000-1136*, Summerfield: 1000-1135}
+  56: {Asbury: 1000-1139, First: 1000-1140*, Langford: 601-811*, Munroe: 1001-1137*, Sewall: 1000-1137}

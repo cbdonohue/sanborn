@@ -113,8 +113,9 @@ class ClaudeReader:
 
     def estimate(self, sizes):
         """(low, high) in USD. An image costs one token per 28 x 28 px patch."""
-        # 3 characters a token is on the safe side; 500 covers the answer schema
-        text = len(self.prompt) / 3 + 500
+        # 3 characters a token is on the safe side; the rest covers the answer schema.
+        # Measured on sheet 35: about 1,550 tokens besides the picture
+        text = len(self.prompt) / 3 + 750
         tokens_in = sum(math.ceil(w / 28) * math.ceil(h / 28) + text for w, h in sizes)
         return tuple(self.price(tokens_in, n * len(sizes))
                      for n in self.cfg["output_tokens"])
