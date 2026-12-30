@@ -1,6 +1,6 @@
 """The self-test once more on answers already paid for. Sends nothing: there is no API client.
 
-    uv run python tools/replay_self_test.py
+    uv run python tools/replay_known.py
 """
 import sys
 from collections import Counter
