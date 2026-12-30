@@ -212,4 +212,5 @@ several rooms makes them one stable. Lettering never divides. Coordinates are sh
   Congress copy [on archive.org](https://archive.org/details/asburyparkoceang00baco), listed there as not in copyright.
 - **Rough placement of the sheets:** [mapsnap](https://github.com/danvk/mapsnap).
 
-The code has no license yet, so by default all rights to it are reserved.
+The code is under the [MIT license](LICENSE). That covers the code only, not the scans, the photos or the
+OpenStreetMap data above, which keep their own terms.
