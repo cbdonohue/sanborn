@@ -1,0 +1,32 @@
+{
+ "sheet": "asbury_1890_s47.tif",
+ "crs": "EPSG:4326",
+ "model": "affine",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   4.4701918896595077e-07,
+   -1.2251862411546007e-07,
+   -74.00915041332952
+  ],
+  [
+   -9.60996362003042e-08,
+   -3.3593971785903255e-07,
+   40.23047977721153
+  ]
+ ],
+ "start": "mapsnap, without a person",
+ "px_per_ft": [
+  7.713,
+  7.869
+ ],
+ "bearing_of_right_deg": 105.67,
+ "streets": {
+  "6th Avenue": 46,
+  "7th Avenue": 32,
+  "Bond Street": 26,
+  "Main Street": 29
+ },
+ "rms_ft": 0.8,
+ "check_against_todays_buildings": null
+}

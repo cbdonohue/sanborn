@@ -1,0 +1,38 @@
+{
+ "sheet": "asbury_1890_s48.tif",
+ "crs": "EPSG:4326",
+ "model": "affine",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   1.1852594734986786e-07,
+   4.3137289232122087e-07,
+   -74.01393581969504
+  ],
+  [
+   3.298003882068526e-07,
+   -9.261610567119658e-08,
+   40.22632331595632
+  ]
+ ],
+ "start": "mapsnap, without a person",
+ "px_per_ft": [
+  7.986,
+  8.032
+ ],
+ "bearing_of_right_deg": 15.4,
+ "streets": {
+  "5th Avenue": 33,
+  "Langford Street": 21,
+  "Main Street": 34,
+  "Memorial Drive": 32,
+  "Steiner Place": 13,
+  "Sunset Avenue": 35
+ },
+ "rms_ft": 2.03,
+ "check_against_todays_buildings": {
+  "places": 67,
+  "median_ft": 19.2,
+  "p80_ft": 22.7
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "sheet": "asbury_1890_s50.tif",
+ "crs": "EPSG:4326",
+ "model": "affine",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   4.3902404971677897e-07,
+   -1.1706346494521018e-07,
+   -74.01517743532271
+  ],
+  [
+   -9.059357029762018e-08,
+   -3.32053402943353e-07,
+   40.220469156776204
+  ]
+ ],
+ "start": "mapsnap, without a person",
+ "px_per_ft": [
+  7.876,
+  7.981
+ ],
+ "bearing_of_right_deg": 105.07,
+ "streets": {
+  "Bangs Avenue": 28,
+  "Langford Street": 35,
+  "Mattison Avenue": 18,
+  "Memorial Drive": 15,
+  "Monroe Avenue": 21,
+  "Summerfield Avenue": 25
+ },
+ "rms_ft": 1.43,
+ "check_against_todays_buildings": {
+  "places": 98,
+  "median_ft": 9.0,
+  "p80_ft": 13.5
+ }
+}

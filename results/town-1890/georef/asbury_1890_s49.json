@@ -1,0 +1,35 @@
+{
+ "sheet": "asbury_1890_s49.tif",
+ "crs": "EPSG:4326",
+ "model": "similarity",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   1.217221347043177e-07,
+   4.424044904486477e-07,
+   -74.01513926537379
+  ],
+  [
+   3.3912226485363185e-07,
+   -9.33053052013235e-08,
+   40.22033043599863
+  ]
+ ],
+ "start": "mapsnap, without a person",
+ "px_per_ft": [
+  7.804,
+  7.804
+ ],
+ "bearing_of_right_deg": 15.38,
+ "streets": {
+  "1st Avenue": 18,
+  "Langford Street": 38,
+  "Main Street": 20
+ },
+ "rms_ft": 1.79,
+ "check_against_todays_buildings": {
+  "places": 42,
+  "median_ft": 4.8,
+  "p80_ft": 14.0
+ }
+}

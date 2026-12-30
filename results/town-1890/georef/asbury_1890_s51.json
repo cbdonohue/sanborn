@@ -1,0 +1,35 @@
+{
+ "sheet": "asbury_1890_s51.tif",
+ "crs": "EPSG:4326",
+ "model": "similarity",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   4.406876730289774e-07,
+   -1.2054539533197868e-07,
+   -74.01621832805108
+  ],
+  [
+   -9.240328334190394e-08,
+   -3.3780624970399283e-07,
+   40.217519617546785
+  ]
+ ],
+ "start": "mapsnap, without a person",
+ "px_per_ft": [
+  7.838,
+  7.838
+ ],
+ "bearing_of_right_deg": 105.3,
+ "streets": {
+  "Langford Street": 21,
+  "Mattison Avenue": 19,
+  "Prospect Avenue": 9
+ },
+ "rms_ft": 2.47,
+ "check_against_todays_buildings": {
+  "places": 25,
+  "median_ft": 5.6,
+  "p80_ft": 9.8
+ }
+}

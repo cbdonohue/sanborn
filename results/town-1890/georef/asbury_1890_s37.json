@@ -1,0 +1,37 @@
+{
+ "sheet": "asbury_1890_s37.tif",
+ "crs": "EPSG:4326",
+ "model": "affine",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   4.391608018412571e-07,
+   -1.207915662293227e-07,
+   -74.00990567951034
+  ],
+  [
+   -9.274963288624739e-08,
+   -3.392645554828424e-07,
+   40.22236278578331
+  ]
+ ],
+ "start": "mapsnap, without a person",
+ "px_per_ft": [
+  7.804,
+  7.863
+ ],
+ "bearing_of_right_deg": 105.4,
+ "streets": {
+  "1st Avenue": 38,
+  "Asbury Avenue": 41,
+  "Bond Street": 27,
+  "Emory Street": 48,
+  "Sewall Avenue": 39
+ },
+ "rms_ft": 1.29,
+ "check_against_todays_buildings": {
+  "places": 118,
+  "median_ft": 11.9,
+  "p80_ft": 17.2
+ }
+}

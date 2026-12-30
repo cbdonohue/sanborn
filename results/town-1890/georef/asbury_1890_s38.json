@@ -1,0 +1,38 @@
+{
+ "sheet": "asbury_1890_s38.tif",
+ "crs": "EPSG:4326",
+ "model": "affine",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   4.4391718229763056e-07,
+   -1.196987636648215e-07,
+   -74.00665851853918
+  ],
+  [
+   -9.161646129423883e-08,
+   -3.35710699546267e-07,
+   40.22177744613787
+  ]
+ ],
+ "start": "mapsnap, without a person",
+ "px_per_ft": [
+  7.787,
+  7.89
+ ],
+ "bearing_of_right_deg": 105.07,
+ "streets": {
+  "1st Avenue": 30,
+  "2nd Avenue": 11,
+  "Asbury Avenue": 33,
+  "Bergh Street": 14,
+  "Heck Street": 45,
+  "Sewall Avenue": 18
+ },
+ "rms_ft": 1.15,
+ "check_against_todays_buildings": {
+  "places": 126,
+  "median_ft": 9.5,
+  "p80_ft": 16.8
+ }
+}

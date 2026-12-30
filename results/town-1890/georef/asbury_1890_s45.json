@@ -1,0 +1,36 @@
+{
+ "sheet": "asbury_1890_s45.tif",
+ "crs": "EPSG:4326",
+ "model": "affine",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   4.3790802454803335e-07,
+   -1.2333829869750951e-07,
+   -74.00566590373329
+  ],
+  [
+   -9.526094566888344e-08,
+   -3.344493077771023e-07,
+   40.22973041512203
+  ]
+ ],
+ "start": "mapsnap, without a person",
+ "px_per_ft": [
+  7.866,
+  7.898
+ ],
+ "bearing_of_right_deg": 105.84,
+ "streets": {
+  "6th Avenue": 35,
+  "7th Avenue": 32,
+  "Grand Avenue": 46,
+  "Park Avenue": 14
+ },
+ "rms_ft": 0.64,
+ "check_against_todays_buildings": {
+  "places": 27,
+  "median_ft": 17.9,
+  "p80_ft": 20.5
+ }
+}

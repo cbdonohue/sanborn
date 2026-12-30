@@ -1,0 +1,37 @@
+{
+ "sheet": "asbury_1890_s55.tif",
+ "crs": "EPSG:4326",
+ "model": "affine",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   1.2214085168452306e-07,
+   4.3833106100993476e-07,
+   -74.02035909189696
+  ],
+  [
+   3.324234521905349e-07,
+   -9.131587891237103e-08,
+   40.217958457168734
+  ]
+ ],
+ "start": "mapsnap, without a person",
+ "px_per_ft": [
+  7.868,
+  7.965
+ ],
+ "bearing_of_right_deg": 15.73,
+ "streets": {
+  "Bangs Avenue": 49,
+  "Comstock Street": 30,
+  "Mattison Avenue": 23,
+  "Prospect Avenue": 29,
+  "Summerfield Avenue": 38
+ },
+ "rms_ft": 2.67,
+ "check_against_todays_buildings": {
+  "places": 20,
+  "median_ft": 11.7,
+  "p80_ft": 21.3
+ }
+}

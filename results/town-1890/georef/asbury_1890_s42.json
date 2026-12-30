@@ -1,0 +1,36 @@
+{
+ "sheet": "asbury_1890_s42.tif",
+ "crs": "EPSG:4326",
+ "model": "affine",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   4.454250177520609e-07,
+   -1.2183073087594732e-07,
+   -74.00984506994529
+  ],
+  [
+   -9.651977975134178e-08,
+   -3.351150657434679e-07,
+   40.22580392192825
+  ]
+ ],
+ "start": "mapsnap, without a person",
+ "px_per_ft": [
+  7.735,
+  7.892
+ ],
+ "bearing_of_right_deg": 105.78,
+ "streets": {
+  "3rd Avenue": 34,
+  "4th Avenue": 33,
+  "Bond Street": 41,
+  "Emory Street": 15
+ },
+ "rms_ft": 1.31,
+ "check_against_todays_buildings": {
+  "places": 72,
+  "median_ft": 15.3,
+  "p80_ft": 20.0
+ }
+}
