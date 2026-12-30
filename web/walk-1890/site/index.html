@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Walk Asbury Park, 1890</title>
+<meta name="claude:search" content="A walkable 3D town in the browser: downtown Asbury Park, New Jersey, rebuilt from two 1890 Sanborn fire insurance map sheets. Walk Cookman Avenue at street level in first person, read shop signs taken from the map's own labels, look up any building, and switch to a view that shows only what the map records. Works with keyboard and mouse or by touch.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Alfa+Slab+One&family=Archivo:wdth,wght@75..125,400..800&family=Oswald:wght@700&family=Playfair+Display+SC:wght@900&family=Rye&display=swap">
+<style>
+:root{--paper:#fbf3dc;--ink:#231b14;--pink:#efa9b4;--yellow:#f7dc5e;--blue:#a5d0d8;--l:max(14px,env(safe-area-inset-left,0px));--r:max(14px,env(safe-area-inset-right,0px));--t:max(14px,env(safe-area-inset-top,0px));--b:max(14px,env(safe-area-inset-bottom,0px))}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;overflow:hidden;color-scheme:light;background:#e9dfc6;color:var(--ink);font:15px/1.45 Archivo,"Helvetica Neue",Arial,sans-serif;-webkit-user-select:none;user-select:none}
+canvas#view{position:fixed;inset:0;width:100%;height:100%;touch-action:none;outline:0;cursor:grab}
+button,input{font:inherit;color:inherit}
+button{min-height:44px;padding:0 14px;border:1.5px solid var(--ink);background:var(--paper);cursor:pointer;font-weight:600}
+button:hover{background:#fff}button:focus-visible,canvas#view:focus-visible{outline:3px solid #2f6f86;outline-offset:2px}
+[hidden]{display:none!important}
+h1,h2{margin:0;font-stretch:118%;font-weight:800;line-height:1.05;text-wrap:balance}
+#where{position:fixed;left:var(--l);top:var(--t);pointer-events:none;color:#fff;text-shadow:0 1px 2px #0009,0 0 14px #0006}
+body.pale #where{color:var(--ink);text-shadow:none}#where b{display:block;font-size:clamp(20px,3.2vw,30px);font-stretch:120%;font-weight:800;line-height:1.05}
+#tools{position:fixed;right:var(--r);top:var(--t);display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;max-width:62vw}
+#mode{display:flex;border:1.5px solid var(--ink);background:var(--paper)}#mode button{border:0;background:none}#mode [aria-pressed=true]{background:var(--ink);color:var(--paper)}
+#mini{position:fixed;left:var(--l);bottom:var(--b);width:148px;height:148px;padding:0;border:1.5px solid var(--ink);background:#e9dfc6;overflow:hidden}#mini canvas{width:100%;height:100%;display:block}
+#look{position:fixed;left:50%;bottom:calc(var(--b) + 6px);transform:translateX(-50%);max-width:min(440px,calc(100vw - 340px));display:flex;gap:12px;align-items:center;text-align:left;padding:8px 14px;line-height:1.25}
+#look i{font-style:normal;font-weight:400;display:block;font-size:14px}
+#dot{position:fixed;left:50%;top:50%;width:6px;height:6px;margin:-3px;border-radius:9px;background:#fff;box-shadow:0 0 0 1.5px #0007;pointer-events:none}
+.sheet{position:fixed;background:var(--paper);border:1.5px solid var(--ink);box-shadow:0 10px 40px #0004;overflow:auto;-webkit-user-select:text;user-select:text}
+#card{right:var(--r);top:calc(var(--t) + 58px);width:min(350px,calc(100vw - 28px));max-height:calc(100% - var(--t) - var(--b) - 70px)}
+#card canvas{display:block;width:100%;height:150px;background:#efe6cc;border-bottom:1.5px solid var(--ink)}
+#card>div{padding:14px 16px 16px}#card h2{font-size:23px;padding-right:6px}
+h3{margin:16px 0 6px;font-size:14px;font-weight:700;padding:3px 8px;margin-inline:-8px;background:var(--yellow)}h3.up{background:var(--blue)}h3.photo{background:var(--pink)}
+dl{margin:0;display:grid;grid-template-columns:78px minmax(0,1fr);gap:3px 10px}dt{color:#6a5c4a}dd{margin:0}dd small{display:block;color:#6a5c4a;font-size:13px}
+.sheet p{margin:6px 0}.x{position:sticky;top:0;float:right;border-width:0 0 1.5px 1.5px;z-index:2}
+#start{left:var(--l);bottom:calc(var(--b));width:min(430px,calc(100vw - 28px));padding:20px 22px 22px;max-height:calc(100% - 28px)}
+#start h1{font-size:clamp(32px,5vw,44px)}#start .go{width:100%;background:var(--ink);color:var(--paper);font-size:17px;min-height:52px;margin-top:10px}#start .go:disabled{background:linear-gradient(90deg,var(--ink) var(--p,0%),#8d806d var(--p,0%));cursor:progress}
+kbd{font:600 13px Archivo,sans-serif;border:1.5px solid var(--ink);padding:1px 6px;background:#fff;white-space:nowrap}
+.keys{display:grid;grid-template-columns:auto minmax(0,1fr);gap:7px 12px;align-items:center;margin:12px 0}
+#big{inset:max(14px,var(--t)) var(--r) var(--b) var(--l);display:flex;flex-direction:column;overflow:hidden}
+#big header{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:10px 14px;border-bottom:1.5px solid var(--ink)}#big h2{font-size:20px}
+#big .row{display:flex;gap:8px;overflow-x:auto;padding:10px 14px}#big .row button{flex:none}
+#big canvas{flex:1;min-height:0;width:100%;cursor:crosshair;touch-action:manipulation;background:#ddd2b6}
+#photo{position:fixed;inset:0;pointer-events:none;display:grid;place-items:center}#photo img{position:absolute}
+#fade{position:fixed;left:50%;top:var(--t);transform:translateX(-50%);width:min(460px,calc(100vw - 28px));background:var(--paper);border:1.5px solid var(--ink);padding:10px 14px;display:grid;gap:6px}
+#fade div{display:flex;gap:8px;align-items:center;justify-content:space-between}#fade input{width:100%;height:32px;accent-color:var(--ink)}
+#stick{position:fixed;width:112px;height:112px;margin:-56px;border-radius:50%;border:2px solid #fff9;background:#0002;pointer-events:none}#stick:after{content:"";position:absolute;left:50%;top:50%;width:46px;height:46px;margin:-23px;border-radius:50%;background:#fffc;transform:translate(var(--x,0px),var(--y,0px))}
+#fail{inset:auto var(--l) var(--b);padding:16px}
+@media(max-width:700px){#mini{width:104px;height:104px}#look{left:calc(var(--l) + 114px);right:var(--r);transform:none;max-width:none}#tools{max-width:none;left:var(--l);top:calc(var(--t) + 56px);justify-content:flex-start}#tools button{padding:0 10px;font-size:14px}body.pale #where{color:var(--ink);text-shadow:none}#where b{font-size:22px}#card{left:var(--l);width:auto;top:auto;bottom:var(--b);max-height:62%}#card canvas{height:110px}}
+@media(max-height:480px){#start{max-height:calc(100% - 20px);padding:12px 16px}#start h1{font-size:26px}}
+</style></head>
+<body>
+<canvas id="view" tabindex="0" aria-label="3D view of the town. Use W A S D to walk, drag to look around."></canvas>
+<div id="photo" hidden><img id="old" alt="Photograph of the same view"></div>
+<div id="dot" hidden></div>
+<div id="where" hidden><b id="street"></b><span id="cross"></span></div>
+<div id="tools" hidden>
+  <div id="mode" role="group" aria-label="View"><button id="asTown" aria-pressed="true">Town</button><button id="asMap" aria-pressed="false">Map facts only</button></div>
+  <button id="up">From above</button><button id="photos">1892 photo</button><button id="help" aria-label="Help">?</button>
+</div>
+<button id="mini" hidden aria-label="Open the map and choose where to stand"><canvas id="minic" width="296" height="296"></canvas></button>
+<button id="look" hidden><span><b id="lname"></b><i id="ldesc"></i></span></button>
+<aside id="card" class="sheet" hidden aria-live="polite"><button class="x" id="cardx" aria-label="Close">Close</button><canvas id="crop" width="700" height="300"></canvas><div id="facts"></div></aside>
+<section id="big" class="sheet" hidden><header><h2>Choose where to stand</h2><button id="bigx">Close</button></header><div class="row" id="places"></div><canvas id="bigc"></canvas></section>
+<div id="fade" hidden><div><b id="ptitle"></b><button id="fadex">Back to walking</button></div><input id="mix" type="range" min="0" max="100" value="60" aria-label="Fade between the model and the photograph"><div><span>Model</span><button id="other">Other photo</button><span>Photograph</span></div></div>
+<div id="stick" hidden></div>
+<section id="start" class="sheet">
+  <h1>Asbury Park, 1890</h1>
+  <p>Downtown, rebuilt from two fire insurance maps. The 642 buildings stand where the maps put them, and the words on the shop signs are the maps' own, apart from the name Steinbach, which comes from an 1892 photograph.</p>
+  <p>The maps say little about how things looked. Most roofs, windows, paint, trees and people are made up. <b>Map facts only</b> takes them away.</p>
+  <div class="keys" id="kb"><span><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd></span><span>Walk. Hold <kbd>Shift</kbd> to run</span><span><kbd>Mouse</kbd></span><span>Look around</span><span><kbd>Click</kbd></span><span>What is known about a building</span><span><kbd>M</kbd> <kbd>F</kbd></span><span>Map facts only. See it from above</span><span><kbd>Esc</kbd></span><span>Free the mouse to use the buttons</span></div>
+  <div class="keys" id="tb" hidden><span><kbd>Left thumb</kbd></span><span>Walk</span><span><kbd>Right thumb</kbd></span><span>Look around</span><span><kbd>Tap</kbd></span><span>What is known about a building</span></div>
+  <button class="go" id="go" disabled>Raising the town</button>
+</section>
+<section id="fail" class="sheet" hidden></section>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script src="art.js"></script><script src="town.js"></script><script src="life.js"></script><script src="main.js"></script>
+</body></html>

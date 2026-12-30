@@ -42,9 +42,11 @@ The scans are not in this repository. Princeton University Library has
 | results/ | Saved results for sheets 35 and 36, see below |
 | web/browser-map/ | Browser map of both sheets over today's streets |
 | web/simasbury/ | SimAsbury 1890, a fire-chief game on sheet 35. It still has the addresses from before the corrections |
+| web/walk-1890/ | Walk through 1890 Asbury Park in 3D, all 642 buildings, plus a model file for Blender and game engines |
 
-To open the map or the game, run `python3 -m http.server -d web 8000` and go to
-http://localhost:8000/browser-map/site/ or http://localhost:8000/simasbury/.
+To open the map, the game or the walk, run `python3 -m http.server -d web 8000` and go to
+http://localhost:8000/browser-map/site/, http://localhost:8000/simasbury/ or
+http://localhost:8000/walk-1890/site/.
 
 ## Saved results
 
