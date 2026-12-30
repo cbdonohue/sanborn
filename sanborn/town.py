@@ -437,7 +437,7 @@ def report(town, rows, checks, seam, spent, short, files, before):
         for w in c[6].split("; "):
             kinds[w.split(":")[0] if "disagree" in w or "changed" in w or "also saw" in w or "confidence" in w or "Very" in w
                   or "Board" in w else "Street or lot number does not fit" if "umber" in w
-                  and "no number" not in w else w] += 1
+                  and "no number" not in w and "only once" not in w else w] += 1
     lines = [f"# {town.cfg['volume']}: hands-off run", "",
              f"{got} of {total} outlines on {len(rows)} sheets were read. {on} are on the map, "
              f"next to the {before} finished before. {len(checks)} have something to check. "

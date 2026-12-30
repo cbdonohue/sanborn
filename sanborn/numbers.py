@@ -1,7 +1,8 @@
 """Deciding a value from several readings without a person, and checking street numbers.
 
 The rule: a doubtful value is kept only when two readings agree. Otherwise it is left blank,
-and every reading stays on record.
+and every reading stays on record. One exception: a street number that a single look saw, with
+the others blank, is kept and marked to check.
 """
 import re
 
@@ -71,7 +72,17 @@ def decide(field, looks):
     for i, k in enumerate(keys):
         if k is not None and keys.count(k) > 1:
             return looks[i][0], max(c or 0 for (_, c), o in zip(looks, keys) if o == k), True
+    if field == "address" and (i := read_once(looks)):
+        return *looks[i], len(looks) > 2
     return None, None, all(k is None for k in keys) or len(looks) > 2
+
+
+def read_once(looks):
+    """Which later look alone saw a number, or None. Chris chose on 2026-12-30 to keep those,
+    marked to check: the closest picture often leaves the number out, which does not
+    contradict the look that saw it."""
+    got = [i for i, (v, _) in enumerate(looks) if v is not None]
+    return got[0] if len(looks) > 1 and len(got) == 1 and got[0] else None
 
 
 def add_look(p, field, value, confidence):
@@ -192,6 +203,8 @@ def to_check(feats, sheet, index):
                 seen = ", ".join("nothing" if v is None else f"{v:g}" if k == "stories" else v
                                  for v, _ in looks)
                 why.append(f"Readings of the {k} disagree: {seen.replace('; ', ' and ')}")
+        if (p["address"] or p.get("lot")) and read_once(p.get("looks", {}).get("address", [])):
+            why.append("Number read only once")
         first = p.get("looks", {}).get("address", [[None]])[0][0]
         now = p["address"]
         later = [v for v, _ in p.get("looks", {}).get("address", [])[1:] if v is not None]

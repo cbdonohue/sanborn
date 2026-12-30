@@ -23,7 +23,9 @@ def building(i=1, x=0, **values):
     ([("615", .9)], "615", True), ([("675", .9), ("615", .8)], None, False),
     ([("675", .9), ("615", .8), ("615", .7)], "615", True),
     ([("675", .9), ("615", .8), ("613", .7)], None, True),
-    ([(None, None), (None, None)], None, True), ([(None, None), ("615", .9)], None, False),
+    ([(None, None), (None, None)], None, True), ([(None, None), ("615", .9)], "615", False),
+    ([(None, None), ("615", .9), (None, None)], "615", True),
+    ([("615", .9), (None, None), (None, None)], None, True),
     ([(None, None), ("615", .9), ("615", .9)], "615", True),
     ([("202; 204", .9), ("204, 202", .9)], "202; 204", True), ([("7", .9), ("7 1/2", .9)], None, False)])
 def test_two_readings_have_to_agree(looks, value, settled):
@@ -109,3 +111,11 @@ def test_later_looks_that_only_add_a_number_do_not_change_it():
         N.add_look(f["properties"], "address", v, .9)
     assert f["properties"]["address"] == "713"
     assert "also saw another number" in " ".join(N.to_check([f], 37, INDEX)["s-0001"])
+
+
+def test_a_number_read_once_is_kept_and_marked():
+    f = building(address=None)
+    for v in ("615", None):
+        N.add_look(f["properties"], "address", v, .9)
+    assert f["properties"]["address"] == "615"
+    assert N.to_check([f], 37, INDEX)["s-0001"] == ["Number read only once"]
