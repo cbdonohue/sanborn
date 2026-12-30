@@ -97,10 +97,12 @@ const MODES={
 use:{rows:[...USES.map(u=>[u[0],u[1]]),['No use read',GREY],['Sheet not read yet','#f4f4f2']],of:p=>unread(p)?USES.length+1:p.use==null?USES.length:USES.findIndex(u=>u[2].test(useOf(p)))},
 material:{rows:[['Frame (wood)','#f0dc62'],['Brick','#eb9fa6'],['Frame, special hazard','#8db274'],['Other or none',GREY]],of:p=>{const i=['frame','brick','frame_special'].indexOf(p.material);return i<0?3:i}},
 stories:{rows:[['Up to 1 story','#cfe6ea'],['1½ to 2','#7fbac6'],['2½ to 3','#2f8196'],['More than 3','#0d4453'],['No count read',GREY],['Sheet not read yet','#f4f4f2']],of:p=>unread(p)?5:p.stories==null?4:p.stories<=1?0:p.stories<=2?1:p.stories<=3?2:3},
-check:{rows:[['Address or lot in doubt','#c62f24'],['Another reading in doubt','#f0a13a'],['No number or story count found','#f3dcae'],['No doubts raised','#a9c7b0'],['Corrected after the reading','#3b7d4f'],['Not read yet',GREY]],
-  of:p=>{if(p.review==='checked')return 4;if(unread(p))return 5;const w=why(p);return w.some(x=>/number|address/i.test(x)&&!/with no number/i.test(x))?0:w.some(x=>!/with no number|^no story/i.test(x))?1:w.length?2:3}}};
-// Why a building needs a look: the run's own reasons, or for the first two sheets the review page's rules.
-const why=p=>'to_check' in p?(p.to_check||'').split('; ').filter(Boolean):[p._odd&&`Number ${p._odd} doesn't fit the numbers nearby`,...FIELDS.filter(([k])=>p[k]!=null&&p[k+'_confidence']!=null&&p[k+'_confidence']<LOW).map(([k,n])=>`Low confidence in ${n.toLowerCase()}: ${(+p[k+'_confidence']).toFixed(2)}`)].filter(Boolean);
+check:{rows:[['Address or lot in doubt','#c62f24'],['Another reading in doubt','#f0a13a'],['No number or story count found','#f3dcae'],['No doubts raised','#a9c7b0'],['Checked on the scan','#3b7d4f'],['Not read yet',GREY]],
+  of:p=>{const w=why(p);if(!w.length&&seen(p))return 4;if(unread(p))return 5;return w.some(x=>/number|address/i.test(x)&&!/with no number/i.test(x))?0:w.some(x=>!/with no number|^no story/i.test(x))?1:w.length?2:3}}};
+// Claude compared these with the scan after the first reading. "human" is the tool's word for a correction; Claude made those too.
+const fixed=(p,k)=>/^human$|checked on the scan/.test(p[k+'_model']), seen=p=>!!p.review||FIELDS.some(([k])=>fixed(p,k));
+// Why a building needs a look: the reasons in the export, or for an export without them the review page's rules.
+const why=p=>'to_check' in p?(p.to_check||'').split('; ').filter(Boolean):p.review==='checked'?[]:[p._odd&&`Number ${p._odd} doesn't fit the numbers nearby`,...FIELDS.filter(([k])=>p[k]!=null&&p[k+'_confidence']!=null&&p[k+'_confidence']<LOW).map(([k,n])=>`Low confidence in ${n.toLowerCase()}: ${(+p[k+'_confidence']).toFixed(2)}`)].filter(Boolean);
 const FIELDS=[['use','Use'],['material','Material'],['stories','Stories'],['address','Address'],['lot','Lot'],['name','Name']];
 const words=(v,k)=>k==='use'?useOf({use:v})||'':v==null?'':String(v).replace('frame_special','frame, special hazard');
 const title=p=>p.name||p.address||(p.lot?'Lot '+p.lot:0)||(p.use?useOf(p)[0].toUpperCase()+useOf(p).slice(1):'Building '+String(p.id).split('-').pop());
@@ -148,11 +150,11 @@ function show(){
   feats=$('twice').checked?all:all.filter(f=>!f.properties._from);picked=null;off.clear();
   layer&&layer.remove();layer=L.geoJSON({type:'FeatureCollection',features:feats},{pane:'blds',renderer:R.blds,style}).addTo(map);
   layer.eachLayer(l=>{l.feature._l=l;l.on('click',()=>pick(l.feature));l.bindTooltip(()=>esc(title(l.feature.properties)),{sticky:true})});
-  const h=feats.filter(f=>f.properties.review||FIELDS.some(([k])=>f.properties[k+'_model']==='human')).length,one=sheets.length===1;
+  const h=feats.filter(f=>seen(f.properties)).length,one=sheets.length===1;
   $('sum').textContent=`${feats.length.toLocaleString()} buildings from ${one?'one fire insurance sheet':sheets.length+' fire insurance sheets'}, over today's streets`;
-  $('hand').textContent=h?`${plural(h,'building')} had readings corrected or looked at again afterward, by a person or by Claude.`:'None has been corrected yet.';
+  $('hand').textContent=h?`Claude then checked ${h.toLocaleString()} buildings against the scan and corrected what was wrong. No person has checked them.`:'None has been checked yet.';
   const nr=sheets.filter(s=>s.data.features.every(f=>unread(f.properties))).map(s=>s.label);if(nr.length)$('hand').textContent+=` Sheet ${nr.join(', ')} shows only outlines and materials, because its writing hasn't been read yet.`;
-  const nc=feats.filter(f=>why(f.properties).length&&f.properties.review!=='checked').length;$('need').textContent=`${nc.toLocaleString()} buildings are marked to check. Choose "Readings to check" under "Color by" to see them.`;
+  const nc=feats.filter(f=>why(f.properties).length).length;$('need').textContent=`${nc===1?'1 building is':nc.toLocaleString()+' buildings are'} still marked to check. Choose "Readings to check" under "Color by" to see them.`;
   $('fit').innerHTML=sheets.map(s=>{const t=s.data.about?.todays_building_fronts,x=[t?.median_ft!=null&&`Today's building fronts sit a median of ${t.median_ft} ft from its block edges.`,s.note].filter(Boolean).join(' ');return x&&`<p><b>Sheet ${esc(s.label)}.</b> ${esc(x)}</p>`}).join('');
   $('scans').innerHTML='Sheet'+(one?' ':'s ')+sheets.map(s=>/^https:\/\//.test(s.link||'')?`<a href="${esc(s.link)}" style="color:inherit">${esc(s.label)}</a>`:esc(s.label)).join(', ');
   $('many').hidden=one;$('gone').textContent=gone.map(s=>`Sheet ${s.label} isn't on the map. ${s.missing}`).join(' ');$('list').innerHTML=sheets.map((s,i)=>`<button data-s="${i}"><span></span><span>Sheet ${esc(s.label)}</span><span>${plural(feats.filter(f=>f._s===s).length,'building')}</span></button>`).join('');
@@ -168,10 +170,10 @@ function card(){
   (why(p).length?`<p class="warn">To check: ${esc(why(p).join('. '))}.</p>`:'')+
   twin.map(t=>`<p>Also drawn on sheet ${esc(t._s.label)}, where it reads: ${esc(FIELDS.filter(([k])=>t.properties[k]!=null).map(([k,n])=>`${n.toLowerCase()} ${words(t.properties[k],k)}`).join(', ')||'nothing')}.</p>`).join('')+
   (unread(p)?'<p>Only the outline and material are known. The writing on this building hasn\'t been read yet.</p>':'')+
-  '<dl>'+FIELDS.filter(([k])=>(k!=='lot'||p.lot!=null)&&(k==='material'||!unread(p))).map(([k,n])=>{const v=p[k],q=p[k+'_confidence'],hu=p[k+'_model']==='human';
-    return`<dt>${n}</dt><dd>${v==null?'<span class="dim">Blank</span>':esc(words(v,k))}</dd><dd class="c${v!=null&&!hu&&q<LOW?' warn':''}">${hu?'corrected':v==null||q==null?'':(+q).toFixed(2)}</dd>`}).join('')+
+  '<dl>'+FIELDS.filter(([k])=>(k!=='lot'||p.lot!=null)&&(k==='material'||!unread(p))).map(([k,n])=>{const v=p[k],q=p[k+'_confidence'],hu=fixed(p,k);
+    return`<dt>${n}</dt><dd>${v==null?'<span class="dim">Blank</span>':esc(words(v,k))}</dd><dd class="c${v!=null&&!hu&&p.review!=='checked'&&q<LOW?' warn':''}">${hu?'checked':v==null||q==null?'':(+q).toFixed(2)}</dd>`}).join('')+
   `</dl><details class="dim"><summary>Source</summary>${esc(p.id)}<br>Sheet ${esc(picked._s.label)}, ${esc(p.sheet)}<br>Pixels ${[p.px_left,p.px_top,p.px_right,p.px_bottom].map(esc).join(', ')}<br>`+
-  FIELDS.filter(([k])=>p[k+'_model']).map(([k,n])=>`${n}: ${k==='use'&&useOf(p)!==p.use?`printed "${esc(p.use)}", `:''}${p[k+'_model']==='human'?`corrected${p[k+'_machine']!=null?`, first read as ${esc(words(p[k+'_machine']))}`:''}`:esc(p[k+'_model'])}`).join('<br>')+'</details>';
+  FIELDS.filter(([k])=>p[k+'_model']).map(([k,n])=>`${n}: ${k==='use'&&useOf(p)!==p.use?`printed "${esc(p.use)}", `:''}${fixed(p,k)?`checked on the scan by Claude${p[k+'_machine']!=null&&p[k+'_machine']!==p[k]?`, first read as ${esc(words(p[k+'_machine']))}`:''}`:esc(p[k+'_model'])}`).join('<br>')+'</details>';
   $('x').onclick=()=>{const was=picked;picked=null;mark(was);card()};crop();c.closest('main').scrollTop=0}
 function crop(){ // the scan around the building, turned back the way the sheet reads
   const cv=$('crop'),s=picked&&picked._s;if(!cv)return;

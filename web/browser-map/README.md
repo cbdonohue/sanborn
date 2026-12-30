@@ -27,3 +27,9 @@ RESULTS_DIR is `../../results/town-1890`. Sheets 35 and 36 are not in it and sta
 It keeps the scans it fetched in /tmp/sanborn-scans. Streets now come from `streets.py`, which add_sheet.py uses too.
 A sheet that has no place on the map is an entry `{"label", "missing"}` in sheets.json; the page says why.
 The two-sheet version of the page is in this repository's history (commit 9729745).
+
+## Checked readings (2026-12-30)
+
+The buildings come from `../../results/checked/`: the readings after every building marked as doubtful was compared
+with its scan by Claude. Refresh a sheet from there with `python3 add_sheet.py ../../results/checked/asbury_1890_sNN.geojson`.
+Don't run `add_town.py` on `results/town-1890/`, because that would undo the check.

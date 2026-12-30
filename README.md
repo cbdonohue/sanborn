@@ -4,14 +4,14 @@ Sanborn fire insurance maps drew nearly every building in a town: its outline, w
 many stories it had and what it was used for. This tool turns those sheets into GIS data, using color, line
 tracing and a vision model.
 
-The example is Asbury Park, New Jersey, in 1890: 2,914 buildings from 21 sheets, laid over today's streets.
+The example is Asbury Park, New Jersey, in 1890: 2,895 buildings from 21 sheets, laid over today's streets.
 
 [![The 1890 buildings over today's streets](docs/map.jpg)](https://chrisdonohue.com/map/)
 
 See it live: [the map](https://chrisdonohue.com/map/), [a walk through the town in 3D](https://chrisdonohue.com/walk/)
 and [SimAsbury 1890](https://chrisdonohue.com/game/), a fire-chief game. To use the data, take the whole
-town from [results/checked/](results/checked/), and see [Saved results](#saved-results). The map and the walk don't
-have the checked values yet.
+town from [results/checked/](results/checked/), and see [Saved results](#saved-results). The map shows the same
+data. The walk doesn't have the checked values yet.
 
 **How far to trust it.** A computer read the maps. The tool was built and scored on sheet 35. Every reading that
 looked doubtful, 895 buildings in all, was then compared with the scan by Claude, not by a person, and 29 are
