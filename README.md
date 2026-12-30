@@ -75,6 +75,11 @@ http://localhost:8000/walk-1890/site/.
 - `results/town-1890/`: the hands-off run of 2026-12-30 over the other 21 sheets. Start with `report.md`.
   `to_check.csv` lists the buildings with something to check. Sheets 52 and 57 have no place on the map.
   Its joined town file has an older sheet 35, without the 27 numbers.
+- `results/checked/`: the newest data. All 21 placed sheets after every building marked to check was compared
+  with its scan on 2026-12-30, by Claude and not by a person. `asbury_1890_town.*` is the whole town, and
+  `to_check.csv` lists the 29 buildings the scans don't settle. `data/checks/marked.csv` has the outcome for each
+  marked building, plus 115 others found on the way (mostly named hotels and cottages whose number the run
+  missed), and `tools/apply_checks.py` lays it over `web/browser-map/site` as of commit bb2284f.
 - `results/model-test-s35.md`: how three models compared on sheet 35. `tools/compare_models.py` ran it.
 - `results/asbury_1890_s35_read.json`: the model's first answer for sheet 35, without corrections.
 

@@ -1,0 +1,1010 @@
+id,outcome,set,pieces,open,note,marked_because
+asbury_1890_s35-0002,confirmed,,,,,Low confidence in address: 0.72
+asbury_1890_s35-0003,confirmed,,,,,Low confidence in stories: 0.60; Low confidence in address: 0.70
+asbury_1890_s35-0007,confirmed,,,,,Number [720] odd
+asbury_1890_s35-0008,confirmed,,,,,Low confidence in stories: 0.75
+asbury_1890_s35-0009,confirmed,,,,,Low confidence in address: 0.66
+asbury_1890_s35-0011,confirmed,,,,,Low confidence in use: 0.66; Low confidence in address: 0.77
+asbury_1890_s35-0012,confirmed,,,,,Low confidence in stories: 0.72
+asbury_1890_s35-0013,confirmed,,,,,Low confidence in use: 0.66
+asbury_1890_s35-0015,confirmed,,,,,Low confidence in address: 0.66
+asbury_1890_s35-0016,confirmed,,,,,Low confidence in use: 0.62; Low confidence in address: 0.60
+asbury_1890_s35-0019,confirmed,,,,,Low confidence in stories: 0.70
+asbury_1890_s35-0021,confirmed,,,,,Low confidence in use: 0.72
+asbury_1890_s35-0029,confirmed,,,,,Low confidence in use: 0.77
+asbury_1890_s35-0032,confirmed,,,,,Number [220] odd
+asbury_1890_s35-0040,confirmed,,,,,Low confidence in use: 0.50
+asbury_1890_s35-0049,confirmed,,,,,Low confidence in use: 0.60
+asbury_1890_s35-0050,confirmed,,,,,Low confidence in address: 0.72
+asbury_1890_s35-0052,confirmed,,,,,Low confidence in address: 0.50
+asbury_1890_s35-0053,changed,"{""stories"": 2.0}",,,,Low confidence in stories: 0.72
+asbury_1890_s35-0058,confirmed,,,,,Low confidence in use: 0.72; Low confidence in address: 0.60
+asbury_1890_s35-0062,confirmed,,,,,Low confidence in stories: 0.66
+asbury_1890_s35-0067,confirmed,,,,,Low confidence in use: 0.66; Low confidence in address: 0.70
+asbury_1890_s35-0078,confirmed,,,,,Low confidence in stories: 0.72
+asbury_1890_s35-0097,confirmed,,,,,Low confidence in address: 0.72
+asbury_1890_s35-0099,confirmed,,,,,Low confidence in use: 0.55
+asbury_1890_s35-0107,confirmed,,,,,Low confidence in address: 0.66
+asbury_1890_s35-0108,confirmed,,,,,Low confidence in address: 0.50
+asbury_1890_s35-0109,confirmed,,,,,Low confidence in address: 0.55
+asbury_1890_s35-0112,confirmed,,,,,Low confidence in address: 0.72
+asbury_1890_s35-0114,changed,"{""stories"": 2.0}",,,,Low confidence in stories: 0.55
+asbury_1890_s35-0118,confirmed,,,,,Low confidence in address: 0.72
+asbury_1890_s35-0120,confirmed,,,,,Low confidence in address: 0.77
+asbury_1890_s35-0123,confirmed,,,,,Low confidence in address: 0.70
+asbury_1890_s35-0125,confirmed,,,,,Low confidence in address: 0.72
+asbury_1890_s35-0143,confirmed,,,,,Low confidence in stories: 0.66
+asbury_1890_s35-0144,confirmed,,,,,Low confidence in address: 0.60
+asbury_1890_s35-0156,confirmed,,,,,Low confidence in address: 0.60
+asbury_1890_s35-0162,confirmed,,,,,Low confidence in address: 0.72
+asbury_1890_s35-0165,confirmed,,,,,Low confidence in use: 0.72
+asbury_1890_s35-0167,confirmed,,,,,Low confidence in use: 0.72; Low confidence in stories: 0.50
+asbury_1890_s35-0171,confirmed,,,,,Low confidence in stories: 0.77
+asbury_1890_s35-0173,confirmed,,,,,Number [17] odd
+asbury_1890_s35-0174,confirmed,,,,,Low confidence in use: 0.72; Low confidence in stories: 0.50
+asbury_1890_s35-0181,confirmed,,,,,Low confidence in stories: 0.75
+asbury_1890_s35-0189,confirmed,,,,,Low confidence in address: 0.70
+asbury_1890_s35-0207,confirmed,,,,,Low confidence in address: 0.77
+asbury_1890_s35-0209,confirmed,,,,,Low confidence in address: 0.72
+asbury_1890_s35-0215,confirmed,,,,,Low confidence in address: 0.72
+asbury_1890_s35-0221,confirmed,,,,,Low confidence in address: 0.66
+asbury_1890_s35-0227,confirmed,,,,,Low confidence in address: 0.72
+asbury_1890_s35-0228,changed,"{""stories"": 2.0}",,,,Low confidence in stories: 0.60
+asbury_1890_s35-0234,confirmed,,,,,Low confidence in address: 0.62
+asbury_1890_s35-0235,confirmed,,,,,Low confidence in stories: 0.77
+asbury_1890_s35-0243,changed,"{""stories"": 3.0}",,,,Low confidence in stories: 0.50
+asbury_1890_s35-0245,changed,"{""address"": ""603; 604; 605""}",,,,Low confidence in address: 0.55
+asbury_1890_s35-0246,confirmed,,,,,Low confidence in address: 0.77
+asbury_1890_s35-0248,confirmed,,,,,Low confidence in address: 0.66
+asbury_1890_s35-0252,confirmed,,,,,Low confidence in address: 0.77
+asbury_1890_s35-0259,confirmed,,,,,Low confidence in stories: 0.77
+asbury_1890_s35-0260,confirmed,,,,,Number [1308] odd; Low confidence in address: 0.70
+asbury_1890_s35-0267,confirmed,,,,,Low confidence in address: 0.70
+asbury_1890_s35-0273,confirmed,,,,,Low confidence in use: 0.70; Low confidence in address: 0.60
+asbury_1890_s35-0275,changed,"{""address"": ""601""}",,,,"not marked, found in the same check"
+asbury_1890_s35-0277,confirmed,,,,,Low confidence in address: 0.60; Low confidence in name: 0.60
+asbury_1890_s35-0288,confirmed,,,,,Low confidence in address: 0.55
+asbury_1890_s35-0289,confirmed,,,,,Number [106] odd
+asbury_1890_s35-0303,confirmed,,,,,Low confidence in stories: 0.70
+asbury_1890_s35-0311,changed,"{""address"": ""527""}",,,,"not marked, found in the same check"
+asbury_1890_s35-0317,changed,"{""address"": ""525""}",,,,"not marked, found in the same check"
+asbury_1890_s35-0322,confirmed,,,,,Low confidence in address: 0.77
+asbury_1890_s35-0324,confirmed,,,,,Low confidence in address: 0.50
+asbury_1890_s35-0328,confirmed,,,,,Low confidence in address: 0.77
+asbury_1890_s35-0330,confirmed,,,,,Low confidence in address: 0.50
+asbury_1890_s35-0335,confirmed,,,,,Low confidence in stories: 0.72
+asbury_1890_s36-0001,confirmed,,,,,Low confidence in stories: 0.70
+asbury_1890_s36-0002,confirmed,,,,,Low confidence in name: 0.72
+asbury_1890_s36-0005,confirmed,,,,,Number [716] odd
+asbury_1890_s36-0009,confirmed,,,,,Low confidence in use: 0.66
+asbury_1890_s36-0010,changed,"{""address"": ""500; 713""}",,,,Low confidence in address: 0.66
+asbury_1890_s36-0011,confirmed,,,,,Low confidence in address: 0.60
+asbury_1890_s36-0012,confirmed,,,,,Low confidence in use: 0.50; Low confidence in name: 0.50
+asbury_1890_s36-0020,confirmed,,,,,Low confidence in stories: 0.66
+asbury_1890_s36-0049,confirmed,,,,,Low confidence in address: 0.66
+asbury_1890_s36-0050,confirmed,,,,,Low confidence in stories: 0.72; Low confidence in address: 0.72
+asbury_1890_s36-0057,confirmed,,,,,Low confidence in stories: 0.62
+asbury_1890_s36-0062,confirmed,,,,,Number [605] odd; Low confidence in stories: 0.75
+asbury_1890_s36-0063,changed,"{""address"": ""607; 609; 700""}",,,,Low confidence in address: 0.62
+asbury_1890_s36-0067,confirmed,,,,,Number [421] odd
+asbury_1890_s36-0072,confirmed,,,,,Number [601] odd; Low confidence in address: 0.66
+asbury_1890_s36-0084,confirmed,,,,,Low confidence in address: 0.66
+asbury_1890_s36-0089,confirmed,,,,,Number [414] odd
+asbury_1890_s36-0092,confirmed,,,,,Low confidence in stories: 0.66
+asbury_1890_s36-0100,confirmed,,,,,Low confidence in address: 0.72
+asbury_1890_s36-0129,confirmed,,,,,Low confidence in address: 0.62
+asbury_1890_s36-0141,confirmed,,,,,Low confidence in address: 0.66
+asbury_1890_s36-0161,confirmed,,,,,Low confidence in address: 0.66
+asbury_1890_s36-0173,confirmed,,,,,Low confidence in stories: 0.75
+asbury_1890_s36-0177,confirmed,,,,,Low confidence in address: 0.66
+asbury_1890_s36-0187,confirmed,,,,,Number [507] odd
+asbury_1890_s36-0192,changed,"{""address"": ""600; 602""}",,,,Low confidence in address: 0.50
+asbury_1890_s36-0204,confirmed,,,,,Number [405] odd
+asbury_1890_s36-0208,confirmed,,,,,Low confidence in address: 0.35
+asbury_1890_s36-0209,confirmed,,,,,Low confidence in stories: 0.70
+asbury_1890_s36-0211,confirmed,,,,,Number [408] odd; Low confidence in address: 0.66
+asbury_1890_s36-0213,confirmed,,,,,Low confidence in stories: 0.70
+asbury_1890_s36-0216,changed,"{""address"": ""527; 601; 603""}",,,,Low confidence in stories: 0.77; Low confidence in address: 0.70
+asbury_1890_s36-0217,confirmed,,,,,Low confidence in stories: 0.66; Low confidence in address: 0.72
+asbury_1890_s36-0219,confirmed,,,,,Low confidence in address: 0.72
+asbury_1890_s36-0226,confirmed,,,,,Low confidence in address: 0.77
+asbury_1890_s36-0249,confirmed,,,,,Low confidence in use: 0.50; Low confidence in stories: 0.77
+asbury_1890_s36-0268,confirmed,,,,,Low confidence in address: 0.72
+asbury_1890_s36-0280,confirmed,,,,,Low confidence in address: 0.60
+asbury_1890_s36-0289,confirmed,,,,,Low confidence in use: 0.50
+asbury_1890_s36-0292,confirmed,,,,,Low confidence in address: 0.70
+asbury_1890_s36-0300,confirmed,,,,,Low confidence in stories: 0.55
+asbury_1890_s36-0304,changed,"{""address"": ""501; 503; 504""}",,,,Low confidence in address: 0.50
+asbury_1890_s37-0006,confirmed,,,,,Low confidence in address: 0.72
+asbury_1890_s37-0007,confirmed,,,,,Number read only once
+asbury_1890_s37-0009,changed,"{""address"": ""608""}",,,,"not marked, found in the same check"
+asbury_1890_s37-0011,confirmed,,,,,Number read only once
+asbury_1890_s37-0012,confirmed,,,,,Number read only once
+asbury_1890_s37-0013,confirmed,,,,,Number read only once; Low confidence in address: 0.60
+asbury_1890_s37-0014,confirmed,,,,,Number read only once
+asbury_1890_s37-0015,confirmed,,,,,No story count read
+asbury_1890_s37-0016,confirmed,,,,,No story count read
+asbury_1890_s37-0020,confirmed,,,,,No story count read
+asbury_1890_s37-0021,confirmed,,,,,Low confidence in stories: 0.62
+asbury_1890_s37-0022,confirmed,,,,,Number read only once
+asbury_1890_s37-0024,confirmed,,,,,Low confidence in address: 0.66
+asbury_1890_s37-0025,confirmed,,,,,Street number 906 does not fit the numbers nearby
+asbury_1890_s37-0029,confirmed,,,,,Low confidence in use: 0.75
+asbury_1890_s37-0036,confirmed,,,,,A house or shop with no number
+asbury_1890_s37-0037,confirmed,,,,,No story count read
+asbury_1890_s37-0043,confirmed,,,,,Number read only once
+asbury_1890_s37-0048,changed,"{""address"": ""515""}",,,,"not marked, found in the same check"
+asbury_1890_s37-0051,changed,"{""address"": ""603""}",,,,"not marked, found in the same check"
+asbury_1890_s37-0052,changed,"{""address"": ""517""}",,,,"not marked, found in the same check"
+asbury_1890_s37-0053,confirmed,,,,,No story count read
+asbury_1890_s37-0055,confirmed,,,,,Low confidence in use: 0.75
+asbury_1890_s37-0056,confirmed,,,,,No story count read
+asbury_1890_s37-0057,changed,"{""address"": ""607""}",,,,"not marked, found in the same check"
+asbury_1890_s37-0059,changed,"{""address"": ""601; 901""}",,,,Street number 901 does not fit the numbers nearby; Later looks also saw another number: 601 and 901
+asbury_1890_s37-0060,changed,"{""address"": ""503""}",,,,"not marked, found in the same check"
+asbury_1890_s37-0061,confirmed,,,,,No story count read
+asbury_1890_s37-0066,confirmed,,,,,Number read only once
+asbury_1890_s37-0067,confirmed,,,,,No story count read
+asbury_1890_s37-0072,confirmed,,,,,No story count read
+asbury_1890_s37-0074,changed,"{""address"": ""512""}",,,,"not marked, found in the same check"
+asbury_1890_s37-0076,changed,"{""address"": ""514""}",,,,"not marked, found in the same check"
+asbury_1890_s37-0078,changed,"{""address"": ""508""}",,,,"not marked, found in the same check"
+asbury_1890_s37-0079,confirmed,,,,,A house or shop with no number
+asbury_1890_s37-0080,confirmed,,,,,Number read only once; Low confidence in use: 0.75
+asbury_1890_s37-0083,confirmed,,,,,A house or shop with no number
+asbury_1890_s37-0088,changed,"{""address"": ""804""}",,,,"Readings of the address disagree: nothing, 804, 504"
+asbury_1890_s37-0091,confirmed,,,,,"Street number found late, and a neighbor has the same"
+asbury_1890_s37-0101,open,,,yes,"Stands between numbers 802 and 804, and neither is level with it",A house or shop with no number
+asbury_1890_s37-0102,changed,"{""use"": null}",,,,No story count read; Low confidence in use: 0.60
+asbury_1890_s37-0105,confirmed,,,,,No story count read
+asbury_1890_s37-0111,confirmed,,,,,Number read only once
+asbury_1890_s37-0112,confirmed,,,,,Number read only once
+asbury_1890_s37-0113,changed,"{""address"": ""519""}",,,,"not marked, found in the same check"
+asbury_1890_s37-0114,confirmed,,,,,Number read only once
+asbury_1890_s37-0115,confirmed,,,,,Number read only once
+asbury_1890_s37-0123,confirmed,,,,,No story count read
+asbury_1890_s37-0124,confirmed,,,,,No story count read
+asbury_1890_s37-0131,confirmed,,,,,Low confidence in use: 0.75
+asbury_1890_s37-0137,confirmed,,,,,No story count read
+asbury_1890_s37-0138,confirmed,,,,,Street number 600 does not fit the numbers nearby
+asbury_1890_s37-0140,confirmed,,,,,No story count read
+asbury_1890_s37-0141,confirmed,,,,,No story count read
+asbury_1890_s37-0142,confirmed,,,,,No story count read
+asbury_1890_s37-0149,confirmed,,,,,No story count read
+asbury_1890_s37-0150,confirmed,,,,,No story count read
+asbury_1890_s37-0152,confirmed,,,,,A house or shop with no number
+asbury_1890_s37-0158,confirmed,,,,,No story count read
+asbury_1890_s37-0159,confirmed,,,,,No story count read
+asbury_1890_s37-0160,confirmed,,,,,No story count read
+asbury_1890_s37-0161,confirmed,,,,,Street number 702 does not fit the numbers nearby; Low confidence in use: 0.75
+asbury_1890_s37-0175,confirmed,,,,,Low confidence in use: 0.70
+asbury_1890_s37-0184,confirmed,,,,,No story count read
+asbury_1890_s37-0186,changed,"{""address"": ""701""}",,,,A house or shop with no number
+asbury_1890_s38-0001,confirmed,,,,,Low confidence in address: 0.72
+asbury_1890_s38-0004,changed,"{""address"": ""302""}",,,,"not marked, found in the same check"
+asbury_1890_s38-0005,changed,"{""address"": ""304""}",,,,"not marked, found in the same check"
+asbury_1890_s38-0006,changed,"{""address"": ""300""}",,,,"not marked, found in the same check"
+asbury_1890_s38-0008,confirmed,,,,,A house or shop with no number
+asbury_1890_s38-0010,confirmed,,,,,"Street number 412 1/2 is even, its neighbors are not"
+asbury_1890_s38-0013,changed,"{""use"": ""womens christian associat'n of phila.""}",,,,"Readings of the use disagree: womens christian associat'n of phil'a., nothing, nothing; Low confidence in address: 0.77"
+asbury_1890_s38-0016,confirmed,,,,,A house or shop with no number
+asbury_1890_s38-0018,confirmed,,,,,A house or shop with no number
+asbury_1890_s38-0020,changed,"{""address"": ""305""}",,,,"not marked, found in the same check"
+asbury_1890_s38-0022,confirmed,,,,,Low confidence in use: 0.75
+asbury_1890_s38-0023,confirmed,,,,,Low confidence in use: 0.75
+asbury_1890_s38-0024,changed,"{""address"": ""411""}",,,,"not marked, found in the same check"
+asbury_1890_s38-0027,changed,"{""address"": ""302""}",,,,"not marked, found in the same check"
+asbury_1890_s38-0028,changed,"{""address"": ""300; 813""}",,,,Later looks also saw another number: 300 and 813; Low confidence in address: 0.72
+asbury_1890_s38-0029,confirmed,,,,,No story count read
+asbury_1890_s38-0030,confirmed,,,,,A house or shop with no number
+asbury_1890_s38-0034,confirmed,,,,,A house or shop with no number; Low confidence in use: 0.66
+asbury_1890_s38-0037,confirmed,,,,,Street number 710 does not fit the numbers nearby
+asbury_1890_s38-0041,changed,"{""address"": ""803""}",,,,A house or shop with no number
+asbury_1890_s38-0042,changed,"{""address"": ""803""}",,,,A house or shop with no number
+asbury_1890_s38-0043,confirmed,,,,,No story count read
+asbury_1890_s38-0056,confirmed,,,,,"Street number found late, and a neighbor has the same"
+asbury_1890_s38-0058,confirmed,,,,,No story count read; Low confidence in name: 0.66
+asbury_1890_s38-0060,confirmed,,,,,No story count read
+asbury_1890_s38-0061,confirmed,,,,,No story count read
+asbury_1890_s38-0062,changed,"{""address"": ""302""}",,,,"not marked, found in the same check"
+asbury_1890_s38-0063,confirmed,,,,,No story count read
+asbury_1890_s38-0069,confirmed,,,,,A house or shop with no number
+asbury_1890_s38-0070,confirmed,,,,,Street number 503 does not fit the numbers nearby; Street number 503 is outside the ranges the map's own index gives for this sheet
+asbury_1890_s38-0072,confirmed,,,,,A house or shop with no number
+asbury_1890_s38-0074,confirmed,,,,,No story count read
+asbury_1890_s38-0089,confirmed,,,,,Street number 411 does not fit the numbers nearby
+asbury_1890_s38-0091,confirmed,,,,,No story count read
+asbury_1890_s38-0100,changed,"{""address"": ""415; 700""}",,,,"Readings of the address disagree: nothing, 700, 415"
+asbury_1890_s38-0106,confirmed,,,,,No story count read
+asbury_1890_s39-0002,changed,"{""address"": ""416; 605; 606""}",,,,"Readings of the address disagree: 1883, 605 and 606 and 476, 605 and 606"
+asbury_1890_s39-0005,confirmed,,,,,Street number 419 does not fit the numbers nearby
+asbury_1890_s39-0006,confirmed,,,,,Low confidence in use: 0.60
+asbury_1890_s39-0012,confirmed,,,,,A house or shop with no number
+asbury_1890_s39-0014,confirmed,,,,,No story count read
+asbury_1890_s39-0016,changed,"{""address"": ""417""}",,,,"not marked, found in the same check"
+asbury_1890_s39-0017,changed,"{""stories"": 2.0}",,,,Low confidence in stories: 0.60
+asbury_1890_s39-0024,confirmed,,,,,No story count read
+asbury_1890_s39-0025,changed,"{""address"": ""417""}",,,,Low confidence in address: 0.66
+asbury_1890_s39-0026,confirmed,,,,,Street number 1913 does not fit the numbers nearby; Street number 1913 is outside the ranges the map's own index gives for this sheet
+asbury_1890_s39-0031,confirmed,,,,,No story count read
+asbury_1890_s39-0032,changed,"{""address"": ""415""}",,,,"not marked, found in the same check"
+asbury_1890_s39-0033,confirmed,,,,,No story count read
+asbury_1890_s39-0034,changed,"{""address"": ""413""}",,,,Low confidence in address: 0.72
+asbury_1890_s39-0035,confirmed,,,,,A house or shop with no number
+asbury_1890_s39-0036,confirmed,,,,,No story count read
+asbury_1890_s39-0038,confirmed,,,,,No story count read
+asbury_1890_s39-0040,confirmed,,,,,No story count read
+asbury_1890_s39-0042,confirmed,,,,,A house or shop with no number
+asbury_1890_s39-0043,changed,"{""address"": ""413""}",,,,Street number 418 does not fit the numbers nearby; Low confidence in address: 0.68
+asbury_1890_s39-0046,confirmed,,,,,"Readings of the stories disagree: nothing, 1, nothing"
+asbury_1890_s39-0050,confirmed,,,,,Low confidence in stories: 0.77
+asbury_1890_s39-0053,confirmed,,,,,No story count read
+asbury_1890_s39-0054,changed,"{""address"": ""411""}",,,,"not marked, found in the same check"
+asbury_1890_s39-0056,confirmed,,,,,No story count read
+asbury_1890_s39-0062,confirmed,,,,,No story count read
+asbury_1890_s39-0064,confirmed,,,,,Low confidence in name: 0.60
+asbury_1890_s39-0065,changed,"{""address"": ""400"", ""name"": ""Hotel Alhambra""}",,,,A house or shop with no number
+asbury_1890_s39-0069,confirmed,,,,,A house or shop with no number; No story count read
+asbury_1890_s39-0070,confirmed,,,,,No story count read
+asbury_1890_s39-0071,changed,"{""use"": null, ""stories"": null}",,,,Low confidence in use: 0.60; Low confidence in stories: 0.62
+asbury_1890_s39-0074,confirmed,,,,,"Street number found late, and a neighbor has the same; Number read only once"
+asbury_1890_s39-0075,changed,"{""stories"": 2.0}",,,,Number changed on a later look: first read as 825; Low confidence in stories: 0.60
+asbury_1890_s39-0077,confirmed,,,,,"Street number found late, and a neighbor has the same"
+asbury_1890_s39-0080,confirmed,,,,,A house or shop with no number; Low confidence in use: 0.72
+asbury_1890_s39-0081,changed,"{""address"": ""321""}",,,,"not marked, found in the same check"
+asbury_1890_s39-0086,confirmed,,,,,A house or shop with no number
+asbury_1890_s39-0088,confirmed,,,,,No story count read
+asbury_1890_s39-0090,confirmed,,,,,Number changed on a later look: first read as 37 1/2; Low confidence in address: 0.66
+asbury_1890_s39-0091,changed,"{""name"": ""Excursion House""}",,,,"Readings of the name disagree: Excursion House, nothing, nothing; A house or shop with no number"
+asbury_1890_s39-0100,changed,"{""address"": ""304""}",,,,Street number 804 is outside the ranges the map's own index gives for this sheet
+asbury_1890_s39-0108,changed,"{""address"": ""300""}",,,,Street number 800 is outside the ranges the map's own index gives for this sheet; Low confidence in stories: 0.72
+asbury_1890_s39-0113,confirmed,,,,,A house or shop with no number
+asbury_1890_s40-0002,changed,"{""address"": ""212""}",,,,"not marked, found in the same check"
+asbury_1890_s40-0003,confirmed,,,,,Low confidence in use: 0.60
+asbury_1890_s40-0007,changed,"{""address"": ""204""}",,,,"not marked, found in the same check"
+asbury_1890_s40-0013,confirmed,,,,,No story count read
+asbury_1890_s40-0015,changed,"{""address"": ""110""}",,,,"not marked, found in the same check"
+asbury_1890_s40-0018,confirmed,,,,,No story count read
+asbury_1890_s40-0020,open,"{""use"": ""chinese laundry""}",,yes,"The number looks like 942, but 912 would fit the row",Street number 942 does not fit the numbers nearby; Street number 942 is outside the ranges the map's own index gives for this sheet; Low confidence in use: 0.70; Low confidence in address: 0.66
+asbury_1890_s40-0022,confirmed,,,,,No story count read
+asbury_1890_s40-0029,confirmed,,,,,A house or shop with no number
+asbury_1890_s40-0030,confirmed,,,,,A house or shop with no number
+asbury_1890_s40-0037,confirmed,,,,,No story count read
+asbury_1890_s40-0038,confirmed,,,,,No story count read
+asbury_1890_s40-0040,confirmed,,,,,No story count read
+asbury_1890_s40-0042,changed,"{""address"": ""215""}",,,,"not marked, found in the same check"
+asbury_1890_s40-0045,changed,"{""address"": ""209""}",,,,"not marked, found in the same check"
+asbury_1890_s40-0048,changed,"{""use"": null}",,,,Low confidence in use: 0.50
+asbury_1890_s40-0050,changed,"{""address"": ""203""}",,,,A house or shop with no number
+asbury_1890_s40-0051,changed,"{""address"": ""101; 901""}",,,,Later looks also saw another number: 901 and 101; Low confidence in address: 0.68
+asbury_1890_s40-0052,confirmed,,,,,A house or shop with no number
+asbury_1890_s40-0053,changed,"{""address"": ""213""}",,,,"not marked, found in the same check"
+asbury_1890_s40-0058,changed,"{""address"": ""220""}",,,,"not marked, found in the same check"
+asbury_1890_s40-0060,confirmed,,,,,Low confidence in use: 0.75; Low confidence in stories: 0.70
+asbury_1890_s40-0064,confirmed,,,,,No story count read
+asbury_1890_s40-0065,confirmed,,,,,Number read only once
+asbury_1890_s40-0066,changed,"{""address"": ""819""}",,,,"not marked, found in the same check"
+asbury_1890_s40-0069,confirmed,,,,,A house or shop with no number
+asbury_1890_s40-0070,confirmed,,,,,No story count read
+asbury_1890_s40-0073,changed,"{""stories"": null}",,,,Low confidence in stories: 0.50
+asbury_1890_s40-0083,confirmed,,,,,No story count read
+asbury_1890_s40-0084,confirmed,,,,,Street number 806 does not fit the numbers nearby; Number changed on a later look: first read as 800
+asbury_1890_s40-0086,confirmed,,,,,A house or shop with no number
+asbury_1890_s40-0087,confirmed,,,,,No story count read
+asbury_1890_s40-0090,confirmed,,,,,"Street number found late, and a neighbor has the same; Number read only once; Low confidence in use: 0.72; Low confidence in name: 0.60"
+asbury_1890_s40-0096,confirmed,,,,,"Readings of the name disagree: West End Hotel, nothing, nothing"
+asbury_1890_s40-0098,changed,"{""name"": ""Ocean Hotel""}",,,,A house or shop with no number
+asbury_1890_s40-0100,confirmed,,,,,No story count read
+asbury_1890_s40-0101,confirmed,,,,,A house or shop with no number
+asbury_1890_s40-0102,confirmed,,,,,No story count read
+asbury_1890_s40-0105,changed,"{""use"": ""store; drugs; lodgings""}",,,,"Readings of the use disagree: store and drugs and lodgings 2 & 3d, store and drugs and lodgings 2 & 3, store and drugs and lodgings"
+asbury_1890_s40-0106,confirmed,,,,,No story count read
+asbury_1890_s40-0109,confirmed,,,,,Street number 107 does not fit the numbers nearby
+asbury_1890_s40-0112,confirmed,,,,,"Readings of the use disagree: house, nothing, nothing"
+asbury_1890_s40-0113,confirmed,,,,,A house or shop with no number
+asbury_1890_s40-0117,confirmed,,,,,No story count read
+asbury_1890_s40-0128,confirmed,,,,,A house or shop with no number
+asbury_1890_s40-0134,confirmed,,,,,Low confidence in use: 0.60
+asbury_1890_s41-0004,confirmed,,,,,Number read only once
+asbury_1890_s41-0005,confirmed,,,,,Low confidence in address: 0.66
+asbury_1890_s41-0006,confirmed,,,,,A house or shop with no number
+asbury_1890_s41-0007,confirmed,,,,,Number read only once
+asbury_1890_s41-0008,confirmed,,,,,A house or shop with no number
+asbury_1890_s41-0009,confirmed,,,,,No story count read
+asbury_1890_s41-0012,confirmed,,,,,A house or shop with no number
+asbury_1890_s41-0013,confirmed,,,,,Low confidence in stories: 0.60
+asbury_1890_s41-0014,confirmed,,,,,No story count read
+asbury_1890_s41-0015,confirmed,,,,,A house or shop with no number
+asbury_1890_s41-0017,confirmed,,,,,Street number 103 does not fit the numbers nearby; Street number 103 is outside the ranges the map's own index gives for this sheet; Number read only once; Low confidence in address: 0.77
+asbury_1890_s41-0018,confirmed,,,,,A house or shop with no number
+asbury_1890_s41-0019,confirmed,,,,,No story count read
+asbury_1890_s41-0020,confirmed,,,,,A house or shop with no number
+asbury_1890_s41-0023,confirmed,,,,,"Street number 1001, 801 does not fit the numbers nearby; Number changed on a later look: first read as 909; Low confidence in address: 0.62"
+asbury_1890_s42-0001,changed,"{""address"": ""514; 1210""}",,,,"Street number 514 does not fit the numbers nearby; Readings of the use disagree: house, nothing, nothing"
+asbury_1890_s42-0004,changed,"{""address"": ""510""}",,,,"not marked, found in the same check"
+asbury_1890_s42-0006,changed,"{""address"": ""702""}",,,,"not marked, found in the same check"
+asbury_1890_s42-0007,confirmed,,,,,"Readings of the use disagree: cottage, nothing, nothing"
+asbury_1890_s42-0009,changed,"{""address"": ""612""}",,,,"not marked, found in the same check"
+asbury_1890_s42-0011,changed,"{""address"": ""600; 1211""}",,,,Street number 1211 does not fit the numbers nearby; Later looks also saw another number: 600 and 1211; Low confidence in address: 0.66
+asbury_1890_s42-0013,changed,"{""address"": ""614; 1210""}",,,,"not marked, found in the same check"
+asbury_1890_s42-0018,confirmed,,,,,"Street number found late, and a neighbor has the same"
+asbury_1890_s42-0021,confirmed,,,,,No story count read
+asbury_1890_s42-0033,confirmed,,,,,Street number 1204 does not fit the numbers nearby
+asbury_1890_s42-0034,confirmed,,,,,Street number 1205 does not fit the numbers nearby
+asbury_1890_s42-0036,confirmed,,,,,Street number 511 does not fit the numbers nearby; Low confidence in address: 0.66
+asbury_1890_s42-0039,changed,"{""address"": ""515; 1200""}",,,,"not marked, found in the same check"
+asbury_1890_s42-0040,merged,,asbury_1890_s42-0055,,,"not marked, found in the same check"
+asbury_1890_s42-0043,confirmed,,,,,A house or shop with no number; Low confidence in use: 0.70
+asbury_1890_s42-0048,confirmed,,,,,Low confidence in use: 0.75
+asbury_1890_s42-0053,confirmed,,,,,Number read only once
+asbury_1890_s42-0054,confirmed,,,,,Low confidence in use: 0.75
+asbury_1890_s42-0058,confirmed,,,,,Street number 512 does not fit the numbers nearby
+asbury_1890_s42-0059,changed,"{""address"": ""614; 1110""}",,,,Number changed on a later look: first read as 1108 and 1110
+asbury_1890_s42-0060,changed,"{""address"": ""514; 1110""}",,,,Later looks also saw another number: 514 and 1110; Low confidence in address: 0.77
+asbury_1890_s42-0062,changed,"{""address"": ""600; 1111""}",,,,"Readings of the address disagree: 1111, 600, 600 and 1111"
+asbury_1890_s42-0063,confirmed,,,,,Low confidence in use: 0.75
+asbury_1890_s42-0066,confirmed,,,,,Number read only once
+asbury_1890_s42-0067,confirmed,,,,,Number read only once
+asbury_1890_s42-0070,changed,"{""address"": ""604""}",,,,A house or shop with no number
+asbury_1890_s42-0071,deleted,,,,strip of bare paper between two stables,No story count read
+asbury_1890_s42-0073,confirmed,,,,,Low confidence in use: 0.75
+asbury_1890_s42-0085,confirmed,,,,,Street number 507 is outside the ranges the map's own index gives for this sheet
+asbury_1890_s42-0097,confirmed,,,,,A house or shop with no number
+asbury_1890_s42-0099,confirmed,,,,,Low confidence in use: 0.70
+asbury_1890_s42-0101,confirmed,,,,,No story count read
+asbury_1890_s42-0103,confirmed,,,,,No story count read
+asbury_1890_s42-0105,changed,"{""address"": ""507""}",,,,"not marked, found in the same check"
+asbury_1890_s42-0106,changed,"{""address"": ""509""}",,,,"not marked, found in the same check"
+asbury_1890_s42-0107,changed,"{""address"": ""1102""}",,,,"Readings of the address disagree: 1102, 7702, 7102"
+asbury_1890_s42-0108,changed,"{""address"": ""601; 1101""}",,,,Street number 601 does not fit the numbers nearby; Low confidence in use: 0.70
+asbury_1890_s42-0113,confirmed,,,,,A house or shop with no number
+asbury_1890_s42-0114,changed,"{""address"": ""617; 1000""}",,,,Number changed on a later look: first read as 1000
+asbury_1890_s42-0117,confirmed,,,,,Low confidence in address: 0.72
+asbury_1890_s42-0118,changed,"{""address"": ""701; 1101""}",,,,"Readings of the address disagree: nothing, 701, 701 and 1101"
+asbury_1890_s42-0120,changed,"{""address"": ""705 1/2""}",,,,"not marked, found in the same check"
+asbury_1890_s42-0121,merged,"{""address"": ""603""}",asbury_1890_s42-0123,,,"not marked, found in the same check"
+asbury_1890_s42-0124,changed,"{""address"": ""600; 1011""}",,,,"Readings of the address disagree: 1011, 600, 600 and 1011"
+asbury_1890_s42-0127,changed,"{""address"": ""616; 1010""}",,,,Number changed on a later look: first read as 1010
+asbury_1890_s42-0128,changed,"{""address"": ""700; 700 1/2; 1011""}",,,,Number changed on a later look: first read as 1011; Low confidence in use: 0.75
+asbury_1890_s42-0134,confirmed,,,,,Number read only once
+asbury_1890_s42-0135,confirmed,,,,,"Street number found late, and a neighbor has the same"
+asbury_1890_s42-0146,confirmed,,,,,Street number 1006 does not fit the numbers nearby
+asbury_1890_s42-0148,confirmed,,,,,Street number 1106 does not fit the numbers nearby
+asbury_1890_s42-0151,confirmed,,,,,Street number 1004 does not fit the numbers nearby
+asbury_1890_s42-0157,confirmed,,,,,Street number 707 does not fit the numbers nearby
+asbury_1890_s42-0160,confirmed,,,,,A house or shop with no number
+asbury_1890_s42-0165,changed,"{""address"": ""605""}",,,,"not marked, found in the same check"
+asbury_1890_s42-0166,confirmed,,,,,Street number 1001 does not fit the numbers nearby
+asbury_1890_s42-0168,changed,"{""address"": ""617; 1000""}",,,,"Readings of the address disagree: 1000, 617, 617 and 1000"
+asbury_1890_s42-0171,changed,"{""address"": ""711; 1000; 1002""}",,,,Low confidence in use: 0.70
+asbury_1890_s42-0173,confirmed,,,,,"Street number found late, and a neighbor has the same"
+asbury_1890_s42-0174,confirmed,,,,,"Street number found late, and a neighbor has the same; Number read only once; Low confidence in use: 0.75"
+asbury_1890_s43-0001,changed,"{""address"": ""500; 1211""}",,,,"Readings of the address disagree: nothing, 500 and 1211, 500"
+asbury_1890_s43-0002,changed,"{""address"": ""408""}",,,,"not marked, found in the same check"
+asbury_1890_s43-0004,confirmed,,,,,Low confidence in use: 0.60
+asbury_1890_s43-0006,confirmed,,,,,Street number 504 does not fit the numbers nearby
+asbury_1890_s43-0008,changed,"{""address"": ""400""}",,,,"not marked, found in the same check"
+asbury_1890_s43-0011,changed,"{""address"": ""302""}",,,,"not marked, found in the same check"
+asbury_1890_s43-0012,confirmed,,,,,Number read only once
+asbury_1890_s43-0014,confirmed,,,,,No story count read
+asbury_1890_s43-0017,confirmed,,,,,No story count read
+asbury_1890_s43-0021,confirmed,,,,,Number read only once
+asbury_1890_s43-0022,confirmed,,,,,No story count read
+asbury_1890_s43-0024,confirmed,,,,,A house or shop with no number
+asbury_1890_s43-0026,open,,,yes,"The number can be read as 1810 or 1310, and neither fits the street",Street number 1810 is outside the ranges the map's own index gives for this sheet
+asbury_1890_s43-0030,changed,"{""address"": ""305 1/2""}",,,,Street number 805 does not fit the numbers nearby; Street number 805 is outside the ranges the map's own index gives for this sheet
+asbury_1890_s43-0033,confirmed,,,,,A house or shop with no number
+asbury_1890_s43-0036,confirmed,,,,,Number read only once
+asbury_1890_s43-0037,open,"{""address"": ""301; 1808""}",,yes,"The number on Bergh Avenue can be read as 1808 or 1308, and neither fits the street",Street number 1808 is outside the ranges the map's own index gives for this sheet; Later looks also saw another number: 301 and 1808; Low confidence in address: 0.50
+asbury_1890_s43-0042,confirmed,,,,,Low confidence in stories: 0.72
+asbury_1890_s43-0044,changed,"{""address"": ""303""}",,,,A house or shop with no number
+asbury_1890_s43-0046,confirmed,,,,,"Street number found late, and a neighbor has the same"
+asbury_1890_s43-0048,changed,"{""address"": ""409""}",,,,"not marked, found in the same check"
+asbury_1890_s43-0049,changed,"{""address"": ""305""}",,,,"Readings of the address disagree: nothing, 305, 805"
+asbury_1890_s43-0050,changed,"{""address"": ""413""}",,,,"Readings of the address disagree: nothing, 473, 413"
+asbury_1890_s43-0051,changed,"{""address"": ""501; 1201"", ""stories"": 2.0}",,,,"Readings of the address disagree: nothing, 501 and 1201, 501; Low confidence in stories: 0.72"
+asbury_1890_s43-0056,changed,"{""address"": ""309""}",,,,"not marked, found in the same check"
+asbury_1890_s43-0059,changed,"{""address"": ""414; 1110""}",,,,Street number 1110 does not fit the numbers nearby; Later looks also saw another number: 414 and 1110; Low confidence in address: 0.60
+asbury_1890_s43-0061,changed,"{""address"": ""402""}",,,,"not marked, found in the same check"
+asbury_1890_s43-0066,changed,"{""address"": ""302""}",,,,"not marked, found in the same check"
+asbury_1890_s43-0067,changed,"{""address"": ""300""}",,,,Street number 800 does not fit the numbers nearby; Street number 800 is outside the ranges the map's own index gives for this sheet
+asbury_1890_s43-0068,changed,"{""stories"": 2.0}",,,,Low confidence in stories: 0.77
+asbury_1890_s43-0069,confirmed,,,,,Street number 308 does not fit the numbers nearby; Number read only once
+asbury_1890_s43-0072,confirmed,,,,,No story count read
+asbury_1890_s43-0073,confirmed,,,,,"Street number found late, and a neighbor has the same"
+asbury_1890_s43-0078,confirmed,,,,,Street number 718 does not fit the numbers nearby; Street number 718 is outside the ranges the map's own index gives for this sheet
+asbury_1890_s43-0082,confirmed,,,,,Street number 715 does not fit the numbers nearby; Street number 715 is outside the ranges the map's own index gives for this sheet; Low confidence in address: 0.77
+asbury_1890_s43-0088,changed,"{""address"": ""507""}",,,,Also drawn on sheet 42
+asbury_1890_s43-0091,changed,"{""address"": ""415""}",,,,"Readings of the address disagree: nothing, 415, 418"
+asbury_1890_s43-0092,changed,"{""address"": ""301""}",,,,"Readings of the address disagree: nothing, 801, 301"
+asbury_1890_s43-0099,changed,"{""address"": ""404""}",,,,"not marked, found in the same check"
+asbury_1890_s43-0104,changed,"{""address"": ""402""}",,,,"not marked, found in the same check"
+asbury_1890_s43-0106,confirmed,,,,,Street number 400 does not fit the numbers nearby
+asbury_1890_s43-0108,confirmed,,,,,Street number 1010 does not fit the numbers nearby; Number read only once
+asbury_1890_s43-0110,confirmed,,,,,No story count read
+asbury_1890_s43-0112,confirmed,,,,,No story count read
+asbury_1890_s43-0113,confirmed,,,,,A house or shop with no number
+asbury_1890_s43-0114,confirmed,,,,,A house or shop with no number; Low confidence in use: 0.60
+asbury_1890_s43-0117,confirmed,,,,,A house or shop with no number
+asbury_1890_s43-0121,confirmed,,,,,A house or shop with no number
+asbury_1890_s43-0122,confirmed,,,,,Street number 300 does not fit the numbers nearby
+asbury_1890_s43-0123,confirmed,,,,,A house or shop with no number
+asbury_1890_s43-0126,confirmed,,,,,A house or shop with no number
+asbury_1890_s43-0128,confirmed,,,,,Street number 1502 does not fit the numbers nearby; Street number 1502 is outside the ranges the map's own index gives for this sheet
+asbury_1890_s43-0132,open,,,yes,Rear wing has a digit that could be a 3 or an S,Street number 1005 does not fit the numbers nearby
+asbury_1890_s43-0133,confirmed,,,,,No story count read
+asbury_1890_s43-0137,confirmed,,,,,Number read only once
+asbury_1890_s43-0140,confirmed,,,,,Number read only once
+asbury_1890_s43-0143,confirmed,,,,,Number read only once
+asbury_1890_s43-0148,confirmed,,,,,No story count read
+asbury_1890_s43-0149,confirmed,,,,,Number read only once
+asbury_1890_s44-0001,changed,"{""address"": ""210""}",,,,"not marked, found in the same check"
+asbury_1890_s44-0003,confirmed,,,,,Low confidence in use: 0.70
+asbury_1890_s44-0006,changed,"{""address"": ""214""}",,,,"not marked, found in the same check"
+asbury_1890_s44-0007,changed,"{""stories"": 2.0}",,,,Low confidence in stories: 0.66
+asbury_1890_s44-0008,confirmed,,,,,"Street number 203 is odd, its neighbors are not; Number read only once"
+asbury_1890_s44-0009,confirmed,,,,,Number read only once
+asbury_1890_s44-0010,confirmed,,,,,No story count read
+asbury_1890_s44-0011,confirmed,,,,,A house or shop with no number
+asbury_1890_s44-0012,confirmed,,,,,"Readings of the stories disagree: nothing, 1, nothing"
+asbury_1890_s44-0015,confirmed,,,,,A house or shop with no number; Low confidence in use: 0.50
+asbury_1890_s44-0016,changed,"{""address"": ""207; 209; 211; 213""}",,,,"not marked, found in the same check"
+asbury_1890_s44-0018,confirmed,,,,,No story count read
+asbury_1890_s44-0020,changed,"{""use"": ""stable; dwelling""}",,,,"Readings of the use disagree: stable and d. 2 & 3d, stable and dwelling, stable and d. 2 & 3"
+asbury_1890_s44-0022,confirmed,,,,,Street number 1207 does not fit the numbers nearby
+asbury_1890_s44-0024,confirmed,,,,,"Readings of the use disagree: hotel, nothing, nothing; Readings of the name disagree: Hotel Brunswick, nothing, nothing; Low confidence in address: 0.66"
+asbury_1890_s44-0026,confirmed,,,,,A house or shop with no number; No story count read
+asbury_1890_s44-0029,changed,"{""name"": ""Hotel Brunswick""}",,,,Low confidence in name: 0.72
+asbury_1890_s44-0030,changed,"{""address"": ""223""}",,,,"not marked, found in the same check"
+asbury_1890_s44-0031,confirmed,,,,,Low confidence in use: 0.70
+asbury_1890_s44-0033,confirmed,,,,,No story count read
+asbury_1890_s44-0036,confirmed,,,,,Low confidence in use: 0.60
+asbury_1890_s44-0037,confirmed,,,,,No story count read
+asbury_1890_s44-0039,confirmed,,,,,Low confidence in use: 0.60
+asbury_1890_s44-0040,changed,"{""name"": ""Monmouth Cottages"", ""address"": ""212""}",,,,"Readings of the name disagree: Monmouth Cottages, nothing, Monmouth Cottage"
+asbury_1890_s44-0041,changed,"{""address"": ""210""}",,,,"not marked, found in the same check"
+asbury_1890_s44-0042,confirmed,,,,,Street number 25 does not fit the numbers nearby; Street number 25 is outside the ranges the map's own index gives for this sheet; Low confidence in name: 0.60; Low confidence in address: 0.77
+asbury_1890_s44-0043,changed,"{""address"": ""208""}",,,,"not marked, found in the same check"
+asbury_1890_s44-0044,confirmed,,,,,Number read only once; Low confidence in use: 0.60
+asbury_1890_s44-0046,confirmed,,,,,Number changed on a later look: first read as 112 1/2
+asbury_1890_s44-0047,confirmed,,,,,"Readings of the use disagree: house, nothing, nothing"
+asbury_1890_s44-0050,changed,"{""address"": ""25; 100; 102""}",,,,"not marked, found in the same check"
+asbury_1890_s44-0051,confirmed,,,,,Low confidence in stories: 0.77
+asbury_1890_s44-0052,confirmed,,,,,A house or shop with no number
+asbury_1890_s44-0054,confirmed,,,,,Street number 1106 does not fit the numbers nearby
+asbury_1890_s44-0055,changed,"{""address"": ""24""}",,,,"not marked, found in the same check"
+asbury_1890_s44-0057,changed,"{""stories"": 2.0}",,,,"Readings of the stories disagree: nothing, 1.5, nothing"
+asbury_1890_s44-0059,confirmed,,,,,Low confidence in stories: 0.66
+asbury_1890_s44-0066,confirmed,,,,,No story count read
+asbury_1890_s44-0069,changed,"{""address"": ""109""}",,,,"not marked, found in the same check"
+asbury_1890_s44-0071,confirmed,,,,,A house or shop with no number
+asbury_1890_s44-0072,changed,"{""address"": ""1004"", ""stories"": 2.0}",,,,"Readings of the stories disagree: 1.5, 0.5, 2"
+asbury_1890_s44-0073,changed,"{""address"": ""205""}",,,,"not marked, found in the same check"
+asbury_1890_s44-0074,confirmed,,,,,A house or shop with no number
+asbury_1890_s44-0080,confirmed,,,,,Low confidence in stories: 0.72
+asbury_1890_s44-0083,confirmed,,,,,A house or shop with no number
+asbury_1890_s44-0084,changed,"{""address"": ""207""}",,,,"not marked, found in the same check"
+asbury_1890_s44-0085,changed,"{""address"": ""215""}",,,,"not marked, found in the same check"
+asbury_1890_s44-0088,changed,"{""address"": ""213""}",,,,"not marked, found in the same check"
+asbury_1890_s44-0089,confirmed,,,,,Street number 24 is outside the ranges the map's own index gives for this sheet; Number read only once
+asbury_1890_s44-0090,changed,"{""address"": ""203""}",,,,"not marked, found in the same check"
+asbury_1890_s44-0092,changed,"{""address"": ""209""}",,,,"not marked, found in the same check"
+asbury_1890_s44-0093,confirmed,,,,,Low confidence in use: 0.75
+asbury_1890_s44-0094,changed,"{""address"": ""219""}",,,,"not marked, found in the same check"
+asbury_1890_s44-0096,changed,"{""address"": ""216""}",,,,"not marked, found in the same check"
+asbury_1890_s44-0100,changed,"{""name"": null, ""use"": ""livery""}",,,,Low confidence in use: 0.75; Low confidence in name: 0.60
+asbury_1890_s44-0103,confirmed,,,,,Number read only once; No story count read; Low confidence in address: 0.62
+asbury_1890_s44-0105,confirmed,,,,,"Street number found late, and a neighbor has the same; Low confidence in use: 0.70"
+asbury_1890_s44-0106,confirmed,,,,,"Street number found late, and a neighbor has the same"
+asbury_1890_s44-0107,changed,"{""stories"": 2.0}",,,,Low confidence in stories: 0.66
+asbury_1890_s44-0108,confirmed,,,,,Low confidence in stories: 0.72
+asbury_1890_s44-0110,confirmed,,,,,No story count read
+asbury_1890_s44-0112,changed,"{""use"": ""livery""}",,,,"Readings of the use disagree: stable, nothing, livery stable; No story count read"
+asbury_1890_s44-0113,confirmed,,,,,No story count read
+asbury_1890_s44-0114,confirmed,,,,,Low confidence in use: 0.66
+asbury_1890_s44-0116,confirmed,,,,,Low confidence in stories: 0.70
+asbury_1890_s44-0117,confirmed,,,,,A house or shop with no number
+asbury_1890_s44-0119,confirmed,,,,,Low confidence in use: 0.62
+asbury_1890_s44-0120,confirmed,,,,,Low confidence in address: 0.72
+asbury_1890_s44-0123,confirmed,,,,,A house or shop with no number
+asbury_1890_s44-0124,confirmed,,,,,A house or shop with no number
+asbury_1890_s44-0126,confirmed,,,,,A house or shop with no number
+asbury_1890_s44-0129,changed,"{""address"": ""205""}",,,,"not marked, found in the same check"
+asbury_1890_s44-0130,confirmed,,,,,Low confidence in use: 0.55
+asbury_1890_s44-0131,changed,"{""stories"": 2.0}",,,,No story count read
+asbury_1890_s44-0135,confirmed,,,,,A house or shop with no number; Low confidence in use: 0.72
+asbury_1890_s44-0137,confirmed,,,,,Low confidence in stories: 0.66
+asbury_1890_s44-0138,confirmed,,,,,A house or shop with no number
+asbury_1890_s44-0140,confirmed,,,,,Low confidence in stories: 0.66
+asbury_1890_s44-0142,confirmed,,,,,"Readings of the use disagree: house, nothing, nothing"
+asbury_1890_s44-0144,confirmed,,,,,Number read only once; Low confidence in use: 0.72; Low confidence in stories: 0.50
+asbury_1890_s44-0146,changed,"{""address"": ""209""}",,,,"Readings of the address disagree: nothing, 209, 207"
+asbury_1890_s44-0147,changed,"{""stories"": 2.0}",,,,Low confidence in stories: 0.72
+asbury_1890_s44-0149,confirmed,,,,,No story count read
+asbury_1890_s45-0001,confirmed,,,,,Number read only once
+asbury_1890_s45-0011,confirmed,,,,,Number read only once
+asbury_1890_s45-0012,confirmed,,,,,Number read only once; Low confidence in use: 0.75
+asbury_1890_s45-0018,confirmed,,,,,Number read only once
+asbury_1890_s45-0019,confirmed,,,,,Number read only once
+asbury_1890_s45-0021,changed,"{""address"": ""404""}",,,,"not marked, found in the same check"
+asbury_1890_s45-0022,confirmed,,,,,No story count read
+asbury_1890_s45-0023,changed,"{""address"": ""408; 410""}",,,,"not marked, found in the same check"
+asbury_1890_s45-0024,changed,"{""address"": ""406""}",,,,"not marked, found in the same check"
+asbury_1890_s45-0028,changed,"{""address"": ""504""}",,,,"not marked, found in the same check"
+asbury_1890_s45-0029,changed,"{""address"": ""500""}",,,,"Readings of the address disagree: nothing, 500, 300"
+asbury_1890_s45-0032,confirmed,,,,,Number read only once; Low confidence in address: 0.62
+asbury_1890_s45-0033,confirmed,,,,,Number read only once
+asbury_1890_s45-0043,changed,"{""address"": ""411""}",,,,"not marked, found in the same check"
+asbury_1890_s45-0045,confirmed,,,,,Number read only once
+asbury_1890_s45-0046,changed,"{""address"": ""413""}",,,,"not marked, found in the same check"
+asbury_1890_s45-0047,confirmed,,,,,Number read only once
+asbury_1890_s45-0051,confirmed,,,,,Number read only once
+asbury_1890_s45-0056,changed,"{""address"": ""401; 403""}",,,,"Readings of the address disagree: nothing, 401 and 403, 401"
+asbury_1890_s46-0002,confirmed,,,,,Number read only once
+asbury_1890_s46-0003,changed,"{""address"": ""310""}",,,,"not marked, found in the same check"
+asbury_1890_s46-0005,confirmed,,,,,Number read only once
+asbury_1890_s46-0006,confirmed,,,,,Number read only once; Low confidence in address: 0.77
+asbury_1890_s46-0008,confirmed,,,,,A house or shop with no number
+asbury_1890_s46-0012,changed,"{""stories"": 2.0}",,,,Low confidence in stories: 0.50
+asbury_1890_s46-0016,confirmed,,,,,Low confidence in address: 0.77
+asbury_1890_s46-0021,changed,"{""address"": ""319; 321""}",,,,"not marked, found in the same check"
+asbury_1890_s46-0022,changed,"{""address"": ""305""}",,,,"not marked, found in the same check"
+asbury_1890_s46-0024,confirmed,,,,,Number read only once
+asbury_1890_s46-0027,confirmed,,,,,Low confidence in use: 0.70
+asbury_1890_s46-0028,changed,"{""address"": ""201""}",,,,"not marked, found in the same check"
+asbury_1890_s46-0031,changed,"{""address"": ""207""}",,,,"not marked, found in the same check"
+asbury_1890_s46-0035,confirmed,,,,,Number read only once; Low confidence in use: 0.72
+asbury_1890_s46-0038,confirmed,,,,,No story count read
+asbury_1890_s46-0041,confirmed,,,,,No story count read
+asbury_1890_s46-0042,confirmed,,,,,No story count read
+asbury_1890_s46-0043,confirmed,,,,,No story count read
+asbury_1890_s46-0044,confirmed,,,,,No story count read
+asbury_1890_s46-0045,changed,"{""address"": ""320""}",,,,"not marked, found in the same check"
+asbury_1890_s46-0046,confirmed,,,,,"Readings of the name disagree: The Howard, nothing, nothing; No story count read"
+asbury_1890_s46-0048,changed,"{""address"": ""310""}",,,,"not marked, found in the same check"
+asbury_1890_s46-0054,changed,"{""address"": ""208; 518""}",,,,Street number 518 does not fit the numbers nearby; Street number 518 is outside the ranges the map's own index gives for this sheet; Later looks also saw another number: 208 and 518; Low confidence in address: 0.74
+asbury_1890_s46-0055,confirmed,,,,,Number read only once
+asbury_1890_s46-0056,changed,"{""address"": ""300""}",,,,"not marked, found in the same check"
+asbury_1890_s46-0057,changed,"{""address"": ""206""}",,,,"not marked, found in the same check"
+asbury_1890_s46-0060,changed,"{""address"": ""200""}",,,,"not marked, found in the same check"
+asbury_1890_s46-0071,confirmed,,,,,"Street number found late, and a neighbor has the same"
+asbury_1890_s46-0082,changed,"{""address"": ""309""}",,,,"not marked, found in the same check"
+asbury_1890_s46-0088,changed,"{""address"": ""301; 303""}",,,,"Readings of the address disagree: nothing, 301 and 303, 301"
+asbury_1890_s46-0090,confirmed,,,,,No story count read
+asbury_1890_s46-0094,changed,"{""address"": ""306""}",,,,"not marked, found in the same check"
+asbury_1890_s46-0095,changed,"{""address"": ""308""}",,,,"not marked, found in the same check"
+asbury_1890_s46-0096,changed,"{""address"": ""304""}",,,,"not marked, found in the same check"
+asbury_1890_s46-0097,changed,"{""address"": ""208; 515""}",,,,Street number 515 is outside the ranges the map's own index gives for this sheet; Later looks also saw another number: 208 and 515; Low confidence in address: 0.68
+asbury_1890_s46-0100,changed,"{""address"": ""300; 506""}",,,,Street number 506 is outside the ranges the map's own index gives for this sheet
+asbury_1890_s46-0101,confirmed,,,,,No story count read
+asbury_1890_s46-0103,changed,"{""address"": ""208; 515""}",,,,Street number 515 is outside the ranges the map's own index gives for this sheet
+asbury_1890_s46-0104,changed,"{""address"": ""200""}",,,,"not marked, found in the same check"
+asbury_1890_s46-0106,changed,"{""address"": ""202""}",,,,"not marked, found in the same check"
+asbury_1890_s46-0113,confirmed,,,,,Street number 504 is outside the ranges the map's own index gives for this sheet
+asbury_1890_s46-0119,confirmed,,,,,A house or shop with no number
+asbury_1890_s46-0120,confirmed,,,,,"Readings of the use disagree: hotel, nothing, nothing; No story count read"
+asbury_1890_s46-0123,changed,"{""name"": ""Atlanta Hotel""}",,,,"Street number found late, and a neighbor has the same"
+asbury_1890_s46-0124,confirmed,,,,,A house or shop with no number
+asbury_1890_s46-0125,confirmed,,,,,No story count read
+asbury_1890_s46-0129,changed,"{""address"": ""203""}",,,,"not marked, found in the same check"
+asbury_1890_s46-0131,changed,"{""address"": ""201; 1401; 1403""}",,,,"Readings of the address disagree: nothing, 1401 and 1403 and 201, 1401 and 1403"
+asbury_1890_s46-0132,confirmed,,,,,Low confidence in stories: 0.77; Low confidence in name: 0.60; Low confidence in address: 0.72
+asbury_1890_s46-0134,changed,"{""address"": ""205""}",,,,"not marked, found in the same check"
+asbury_1890_s46-0138,confirmed,,,,,"Street number found late, and a neighbor has the same"
+asbury_1890_s46-0140,confirmed,,,,,No story count read
+asbury_1890_s47-0006,confirmed,,,,,Number read only once
+asbury_1890_s47-0009,confirmed,,,,,A house or shop with no number
+asbury_1890_s47-0011,confirmed,,,,,A house or shop with no number
+asbury_1890_s47-0012,changed,"{""address"": ""609""}",,,,A house or shop with no number
+asbury_1890_s47-0013,confirmed,,,,,"Street number 703, 703 does not fit the numbers nearby"
+asbury_1890_s47-0021,confirmed,,,,,A house or shop with no number
+asbury_1890_s47-0022,changed,"{""use"": ""station"", ""name"": ""N. Asbury Park Station""}",,,,"not marked, found in the same check"
+asbury_1890_s48-0001,confirmed,,,,,Low confidence in use: 0.75
+asbury_1890_s48-0003,changed,"{""lot"": ""18""}",,,,A house or shop with no number
+asbury_1890_s48-0004,changed,"{""lot"": ""18""}",,,,A house or shop with no number; Low confidence in use: 0.75
+asbury_1890_s48-0006,open,,,yes,Stands behind lot 14 on a parcel with no number of its own,A house or shop with no number
+asbury_1890_s48-0011,confirmed,,,,,Number read only once
+asbury_1890_s48-0014,changed,"{""lot"": ""8""}",,,,"Readings of the address disagree: nothing, 5, 8"
+asbury_1890_s48-0018,changed,"{""lot"": ""11""}",,,,"not marked, found in the same check"
+asbury_1890_s48-0022,confirmed,,,,,A house or shop with no number
+asbury_1890_s48-0025,changed,"{""lot"": ""10""}",,,,"not marked, found in the same check"
+asbury_1890_s48-0030,confirmed,,,,,Number read only once
+asbury_1890_s48-0031,confirmed,,,,,Number read only once
+asbury_1890_s48-0034,confirmed,,,,,Low confidence in name: 0.70
+asbury_1890_s48-0035,confirmed,,,,,Low confidence in use: 0.75
+asbury_1890_s48-0036,confirmed,,,,,No story count read
+asbury_1890_s48-0037,confirmed,,,,,Number read only once
+asbury_1890_s48-0039,confirmed,,,,,Number read only once
+asbury_1890_s48-0041,confirmed,,,,,A house or shop with no number; Low confidence in use: 0.72
+asbury_1890_s48-0042,confirmed,,,,,A house or shop with no number
+asbury_1890_s48-0043,confirmed,,,,,A house or shop with no number
+asbury_1890_s49-0001,confirmed,,,,,A house or shop with no number; No story count read
+asbury_1890_s49-0006,confirmed,,,,,Number read only once
+asbury_1890_s49-0008,merged,,asbury_1890_s49-0009,yes,"Stands between lots 5 and 6, and neither number is level with it",A house or shop with no number; Low confidence in use: 0.75
+asbury_1890_s49-0012,changed,"{""lot"": ""5""}",,,,A house or shop with no number
+asbury_1890_s49-0015,changed,"{""lot"": ""4""}",,,,A house or shop with no number
+asbury_1890_s49-0017,changed,"{""lot"": ""4""}",,,,A house or shop with no number
+asbury_1890_s49-0020,open,,,yes,"Stands between lots 3 and 4, and neither number is level with it",A house or shop with no number
+asbury_1890_s49-0021,open,,,yes,"Stands behind lots 3 and 4, and neither number is level with it",A house or shop with no number
+asbury_1890_s49-0026,confirmed,,,,,A house or shop with no number
+asbury_1890_s49-0032,confirmed,,,,,Low confidence in use: 0.55
+asbury_1890_s49-0034,deleted,,,,part of a boiler drawing,No story count read
+asbury_1890_s49-0036,deleted,,,,part of a boiler drawing,No story count read
+asbury_1890_s49-0037,deleted,,,,part of a boiler drawing,No story count read
+asbury_1890_s49-0038,deleted,,,,part of a boiler drawing,No story count read
+asbury_1890_s49-0042,deleted,,,,part of a boiler drawing,No story count read
+asbury_1890_s49-0044,deleted,,,,brick fire wall between two rooms of the power house,No story count read
+asbury_1890_s49-0045,deleted,,,,part of a boiler drawing,No story count read
+asbury_1890_s49-0046,confirmed,,,,,Number read only once
+asbury_1890_s49-0047,confirmed,,,,,A house or shop with no number
+asbury_1890_s49-0048,deleted,,,,part of a boiler drawing,No story count read
+asbury_1890_s49-0051,confirmed,,,,,Low confidence in stories: 0.72
+asbury_1890_s49-0055,deleted,,,,part of a boiler drawing,No story count read
+asbury_1890_s49-0056,changed,"{""lot"": ""D""}",,,,A house or shop with no number
+asbury_1890_s49-0058,changed,"{""lot"": ""C"", ""name"": ""Asbury Park Electric Light & Power Co.""}",,,,A house or shop with no number
+asbury_1890_s49-0059,changed,"{""lot"": ""C""}",,,,A house or shop with no number; Low confidence in name: 0.60
+asbury_1890_s49-0060,changed,"{""lot"": ""B""}",,,,A house or shop with no number
+asbury_1890_s49-0061,changed,"{""lot"": ""A""}",,,,A house or shop with no number
+asbury_1890_s49-0065,confirmed,,,,,Number read only once
+asbury_1890_s49-0066,merged,,asbury_1890_s49-0067 asbury_1890_s49-0068,,,No story count read
+asbury_1890_s49-0069,confirmed,,,,,A house or shop with no number
+asbury_1890_s49-0070,confirmed,,,,,A house or shop with no number
+asbury_1890_s49-0072,confirmed,,,,,Number read only once; Low confidence in address: 0.77
+asbury_1890_s49-0073,confirmed,,,,,A house or shop with no number; Low confidence in stories: 0.70
+asbury_1890_s49-0075,confirmed,,,,,A house or shop with no number; No story count read
+asbury_1890_s49-0079,confirmed,,,,,Number changed on a later look: first read as 708
+asbury_1890_s49-0081,confirmed,,,,,A house or shop with no number
+asbury_1890_s49-0087,confirmed,,,,,A house or shop with no number; No story count read
+asbury_1890_s49-0089,confirmed,,,,,"Street number found late, and a neighbor has the same; Number read only once"
+asbury_1890_s49-0091,confirmed,,,,,Low confidence in use: 0.72
+asbury_1890_s49-0092,confirmed,,,,,No story count read
+asbury_1890_s49-0094,changed,"{""name"": ""N. E. Buchanon & Co.""}",,,,"Readings of the name disagree: N. E. Bucha, nothing, N. E. Buchan"
+asbury_1890_s49-0102,confirmed,,,,,No story count read
+asbury_1890_s49-0103,changed,"{""name"": ""N. E. Buchanon & Co.""}",,,,"Readings of the name disagree: E. Buchanon &, E. Buchanon, N. E. Buchanon & C"
+asbury_1890_s49-0106,confirmed,,,,,Number read only once
+asbury_1890_s49-0108,changed,"{""address"": ""905""}",,,,A house or shop with no number
+asbury_1890_s49-0111,confirmed,,,,,No story count read
+asbury_1890_s49-0112,confirmed,,,,,A house or shop with no number; No story count read; Low confidence in use: 0.62
+asbury_1890_s49-0114,changed,"{""use"": ""bl. sm. 1st; painting 2nd; storage 1st; wood shop 1st""}",,,,"Readings of the use disagree: bl. sm. 1st and painting 2nd and storage 1st and wood shop 1st, bl. sm. and painting and storage and wood shop, bl.sm. 1st and painting 2nd and storage 1st and wood shop 1st; Low confidence in address: 0.72"
+asbury_1890_s49-0116,changed,"{""address"": ""800; 811""}",,,,Later looks also saw another number: 811 and 800; Low confidence in use: 0.75; Low confidence in address: 0.70
+asbury_1890_s49-0117,changed,"{""lot"": ""E""}",,,,A house or shop with no number
+asbury_1890_s49-0121,confirmed,,,,,Low confidence in use: 0.70
+asbury_1890_s49-0123,changed,"{""address"": ""712; 714; 808; 810""}",,,,A house or shop with no number; Low confidence in use: 0.70
+asbury_1890_s49-0124,confirmed,,,,,Street number 806 does not fit the numbers nearby
+asbury_1890_s49-0126,changed,"{""address"": ""702""}",,,,Low confidence in name: 0.72
+asbury_1890_s49-0127,changed,"{""address"": ""704""}",,,,"not marked, found in the same check"
+asbury_1890_s49-0140,confirmed,,,,,No story count read
+asbury_1890_s49-0145,confirmed,,,,,Number read only once
+asbury_1890_s49-0146,changed,"{""address"": ""707""}",,,,"not marked, found in the same check"
+asbury_1890_s49-0151,confirmed,,,,,Number read only once
+asbury_1890_s49-0153,confirmed,,,,,Low confidence in use: 0.72
+asbury_1890_s49-0154,confirmed,,,,,Low confidence in use: 0.75
+asbury_1890_s49-0157,confirmed,,,,,No story count read
+asbury_1890_s49-0158,confirmed,,,,,Number read only once
+asbury_1890_s49-0160,confirmed,,,,,Number read only once
+asbury_1890_s49-0161,confirmed,,,,,Number changed on a later look: first read as 765; Low confidence in use: 0.77
+asbury_1890_s49-0173,confirmed,,,,,A house or shop with no number
+asbury_1890_s49-0174,confirmed,,,,,Low confidence in address: 0.50
+asbury_1890_s49-0176,confirmed,,,,,Low confidence in use: 0.75
+asbury_1890_s49-0178,changed,"{""address"": ""700; 809; 811""}",,,,"Readings of the address disagree: nothing, 700, 809 and 811"
+asbury_1890_s49-0181,changed,"{""address"": ""701; 901; 903""}",,,,Number changed on a later look: first read as 901 and 903; Low confidence in use: 0.75
+asbury_1890_s49-0184,changed,"{""address"": ""701; 801""}",,,,"not marked, found in the same check"
+asbury_1890_s50-0001,confirmed,,,,,Low confidence in address: 0.72
+asbury_1890_s50-0002,changed,"{""lot"": ""E""}",,,,A house or shop with no number; Low confidence in use: 0.66
+asbury_1890_s50-0004,changed,"{""use"": ""ice cream mfy.""}",,,,Low confidence in name: 0.75
+asbury_1890_s50-0005,changed,"{""lot"": ""A""}",,,,A house or shop with no number; Low confidence in use: 0.66
+asbury_1890_s50-0011,changed,"{""lot"": ""H""}",,,,A house or shop with no number; Low confidence in use: 0.72
+asbury_1890_s50-0013,confirmed,,,,,A house or shop with no number
+asbury_1890_s50-0015,confirmed,,,,,Low confidence in stories: 0.66
+asbury_1890_s50-0019,changed,"{""use"": ""carriage mfy.; b. sm. 1st; wood wkg 1st; paint'g 2nd""}",,,,"Readings of the use disagree: carriage mfy. and b. sm. 1st and wood wkg 1st and paint'g 2nd, carriage mfy. and b. sm. 1st and wood wk. 1st and paint'g 2d, carriage mfy. and b. sm. 1st and wood wk. 1st and paint'g 2nd; Low confidence in name: 0.72"
+asbury_1890_s50-0022,changed,"{""use"": ""b. sm. 1st; wood wkg 1st; paint'g 2nd"", ""name"": ""R. Rose""}",,,,"Readings of the use disagree: b. sm. 1st and wood wk. and paint'g 2nd, b. sm. and wood w. and paint'g, b. sm. 1st and wood wk. 1st and paint'g 2nd; Low confidence in stories: 0.72"
+asbury_1890_s50-0023,confirmed,,,,,No story count read
+asbury_1890_s50-0028,confirmed,,,,,A house or shop with no number
+asbury_1890_s50-0032,deleted,,,,part of a boiler drawing,No story count read
+asbury_1890_s50-0034,confirmed,,,,,A house or shop with no number
+asbury_1890_s50-0041,confirmed,,,,,Low confidence in use: 0.70
+asbury_1890_s50-0045,changed,"{""address"": ""501; 801""}",,,,Street number 801 does not fit the numbers nearby
+asbury_1890_s50-0048,confirmed,,,,,Low confidence in use: 0.70
+asbury_1890_s50-0051,confirmed,,,,,A house or shop with no number
+asbury_1890_s50-0055,confirmed,,,,,No story count read
+asbury_1890_s50-0056,confirmed,,,,,A house or shop with no number; Low confidence in use: 0.72; Low confidence in name: 0.60
+asbury_1890_s50-0060,confirmed,,,,,A house or shop with no number
+asbury_1890_s50-0061,confirmed,,,,,Low confidence in use: 0.75
+asbury_1890_s50-0062,confirmed,,,,,A house or shop with no number
+asbury_1890_s50-0063,confirmed,,,,,No story count read
+asbury_1890_s50-0064,changed,"{""lot"": ""D""}",,,,A house or shop with no number
+asbury_1890_s50-0065,confirmed,,,,,A house or shop with no number; No story count read
+asbury_1890_s50-0066,changed,"{""lot"": ""C""}",,,,A house or shop with no number
+asbury_1890_s50-0068,changed,"{""lot"": ""B""}",,,,A house or shop with no number
+asbury_1890_s50-0069,confirmed,,,,,No story count read
+asbury_1890_s50-0070,changed,"{""use"": ""passenger station"", ""name"": ""Ocean Grove and Asbury Park Pass. Station""}",,,,Low confidence in name: 0.50
+asbury_1890_s51-0001,confirmed,,,,,A house or shop with no number
+asbury_1890_s51-0011,changed,"{""address"": ""108; 109""}",,,,"Street number 1018, 1019 is outside the ranges the map's own index gives for this sheet; Low confidence in use: 0.70; Low confidence in address: 0.60"
+asbury_1890_s51-0012,confirmed,,,,,No story count read; Low confidence in address: 0.66
+asbury_1890_s51-0014,confirmed,,,,,A house or shop with no number
+asbury_1890_s51-0026,changed,"{""address"": ""159 1/2""}",,,,Number changed on a later look: first read as 159 1/2
+asbury_1890_s51-0028,confirmed,,,,,"Readings of the stories disagree: 2, nothing, 1"
+asbury_1890_s51-0033,changed,"{""address"": ""153 1/3""}",,,,"Readings of the address disagree: 153 1/2, 153 1/3, 153"
+asbury_1890_s51-0038,confirmed,,,,,No story count read
+asbury_1890_s51-0046,confirmed,,,,,Low confidence in address: 0.77
+asbury_1890_s51-0050,confirmed,,,,,A house or shop with no number
+asbury_1890_s51-0051,confirmed,,,,,Low confidence in use: 0.75
+asbury_1890_s51-0055,merged,,asbury_1890_s51-0058,,,A house or shop with no number; Low confidence in use: 0.77
+asbury_1890_s51-0060,changed,"{""lot"": ""6""}",,,,A house or shop with no number; Low confidence in use: 0.60
+asbury_1890_s51-0067,confirmed,,,,,A house or shop with no number; Low confidence in stories: 0.77
+asbury_1890_s51-0070,confirmed,,,,,A house or shop with no number; Low confidence in use: 0.50
+asbury_1890_s51-0085,changed,"{""use"": ""warehouse""}",,,,"Readings of the use disagree: w. house, nothing, w. houses"
+asbury_1890_s51-0087,changed,"{""use"": ""warehouse""}",,,,"Readings of the use disagree: w. houses, w. ho., w. ho's."
+asbury_1890_s51-0091,confirmed,,,,,Low confidence in use: 0.66
+asbury_1890_s51-0095,confirmed,,,,,Low confidence in use: 0.75
+asbury_1890_s51-0104,confirmed,,,,,Low confidence in use: 0.77
+asbury_1890_s51-0106,confirmed,,,,,Low confidence in use: 0.72; Low confidence in stories: 0.77
+asbury_1890_s51-0107,confirmed,,,,,"Readings of the stories disagree: 3, nothing, nothing"
+asbury_1890_s51-0113,confirmed,,,,,No story count read
+asbury_1890_s51-0114,confirmed,,,,,No story count read
+asbury_1890_s51-0117,confirmed,,,,,A house or shop with no number; No story count read
+asbury_1890_s51-0119,confirmed,,,,,Low confidence in use: 0.72
+asbury_1890_s51-0121,deleted,,,,edge of the building colored blue beside it,No story count read
+asbury_1890_s51-0123,confirmed,,,,,A house or shop with no number; No story count read
+asbury_1890_s51-0124,changed,"{""lot"": ""19""}",,,,A house or shop with no number
+asbury_1890_s51-0127,confirmed,,,,,Lot number 3 does not fit the numbers nearby
+asbury_1890_s51-0133,changed,"{""lot"": ""D""}",,,,A house or shop with no number
+asbury_1890_s51-0136,changed,"{""lot"": ""C""}",,,,A house or shop with no number
+asbury_1890_s51-0138,confirmed,,,,,Low confidence in stories: 0.72
+asbury_1890_s51-0139,changed,"{""lot"": ""B""}",,,,A house or shop with no number
+asbury_1890_s51-0140,changed,"{""lot"": ""F""}",,,,A house or shop with no number
+asbury_1890_s51-0142,changed,"{""lot"": ""A""}",,,,A house or shop with no number
+asbury_1890_s51-0143,changed,"{""stories"": 2.0}",,,,No story count read
+asbury_1890_s53-0005,changed,"{""lot"": ""13""}",,,,"not marked, found in the same check"
+asbury_1890_s53-0006,confirmed,,,,,Lot number 15 does not fit the numbers nearby
+asbury_1890_s53-0007,changed,"{""lot"": ""28""}",,,,"not marked, found in the same check"
+asbury_1890_s53-0008,confirmed,,,,,Lot number 26 does not fit the numbers nearby
+asbury_1890_s53-0010,changed,"{""lot"": ""9; 16; 17; 29""}",,,,"not marked, found in the same check"
+asbury_1890_s53-0023,changed,"{""lot"": ""124""}",,,,"not marked, found in the same check"
+asbury_1890_s53-0032,changed,"{""use"": ""stable""}",,,,Low confidence in use: 0.60
+asbury_1890_s53-0033,confirmed,,,,,No story count read
+asbury_1890_s53-0036,confirmed,,,,,Number read only once
+asbury_1890_s53-0045,changed,"{""lot"": ""120""}",,,,"not marked, found in the same check"
+asbury_1890_s53-0047,changed,"{""name"": ""The Crittington""}",,,,"Readings of the name disagree: The Crittin, nothing, The Critting"
+asbury_1890_s53-0048,changed,"{""lot"": ""10""}",,,,"not marked, found in the same check"
+asbury_1890_s53-0052,changed,"{""lot"": ""119""}",,,,"not marked, found in the same check"
+asbury_1890_s53-0053,confirmed,,,,,No story count read
+asbury_1890_s53-0054,changed,"{""lot"": ""119""}",,,,"not marked, found in the same check"
+asbury_1890_s53-0055,changed,"{""lot"": ""118""}",,,,"not marked, found in the same check"
+asbury_1890_s53-0057,changed,"{""name"": ""Caroline Cottage""}",,,,"Readings of the name disagree: Carolina Cottage, nothing, Caroline Cottage"
+asbury_1890_s53-0062,changed,"{""lot"": ""9""}",,,,A house or shop with no number
+asbury_1890_s53-0066,changed,"{""lot"": ""116""}",,,,"not marked, found in the same check"
+asbury_1890_s53-0069,changed,"{""lot"": ""8""}",,,,A house or shop with no number
+asbury_1890_s53-0072,changed,"{""lot"": ""7""}",,,,A house or shop with no number
+asbury_1890_s53-0076,confirmed,,,,,Low confidence in use: 0.60
+asbury_1890_s53-0078,changed,"{""lot"": ""6""}",,,,A house or shop with no number
+asbury_1890_s53-0079,confirmed,,,,,Low confidence in name: 0.75
+asbury_1890_s53-0089,confirmed,,,,,Low confidence in use: 0.70
+asbury_1890_s53-0092,confirmed,,,,,Number read only once
+asbury_1890_s53-0093,changed,"{""lot"": ""112""}",,,,"Readings of the address disagree: nothing, 211, 112"
+asbury_1890_s53-0094,confirmed,,,,,No story count read
+asbury_1890_s53-0095,changed,"{""lot"": ""16""}",,,,"Readings of the address disagree: nothing, 16, 115"
+asbury_1890_s53-0100,changed,"{""lot"": ""111""}",,,,"not marked, found in the same check"
+asbury_1890_s53-0102,changed,"{""name"": ""Washington House""}",,,,"Readings of the name disagree: Washington H, Washington, Washington House"
+asbury_1890_s53-0105,changed,"{""lot"": ""6""}",,,,A house or shop with no number
+asbury_1890_s53-0110,changed,"{""lot"": ""2; 7""}",,,,"not marked, found in the same check"
+asbury_1890_s53-0111,changed,"{""lot"": ""110""}",,,,"not marked, found in the same check"
+asbury_1890_s53-0112,changed,"{""lot"": ""110""}",,,,"not marked, found in the same check"
+asbury_1890_s53-0114,changed,"{""lot"": ""1; 16""}",,,,"not marked, found in the same check"
+asbury_1890_s53-0124,confirmed,,,,,A house or shop with no number
+asbury_1890_s53-0128,confirmed,,,,,No story count read
+asbury_1890_s53-0132,confirmed,,,,,A house or shop with no number
+asbury_1890_s53-0135,changed,"{""lot"": ""A""}",,,,A house or shop with no number
+asbury_1890_s53-0138,changed,"{""lot"": ""C""}",,,,A house or shop with no number
+asbury_1890_s53-0139,confirmed,,,,,No story count read
+asbury_1890_s53-0140,changed,"{""lot"": ""B""}",,,,A house or shop with no number; Low confidence in use: 0.77
+asbury_1890_s53-0143,changed,"{""lot"": ""D""}",,,,A house or shop with no number
+asbury_1890_s53-0144,changed,"{""lot"": ""E""}",,,,A house or shop with no number
+asbury_1890_s53-0145,changed,"{""lot"": ""F""}",,,,A house or shop with no number; Low confidence in use: 0.70
+asbury_1890_s53-0146,changed,"{""lot"": ""G""}",,,,"Readings of the address disagree: 6, nothing, nothing"
+asbury_1890_s53-0150,confirmed,,,,,No story count read
+asbury_1890_s53-0152,confirmed,,,,,No story count read
+asbury_1890_s53-0153,confirmed,,,,,No story count read
+asbury_1890_s53-0154,confirmed,,,,,No story count read; Also drawn on sheet 51
+asbury_1890_s54-0002,confirmed,,,,,Number read only once
+asbury_1890_s54-0004,confirmed,,,,,Number read only once
+asbury_1890_s54-0005,confirmed,,,,,Number read only once
+asbury_1890_s54-0009,confirmed,,,,,Number read only once
+asbury_1890_s54-0015,merged,"{""stories"": 1.0}",asbury_1890_s54-0016,yes,No number is level with the store,A house or shop with no number; No story count read
+asbury_1890_s54-0018,changed,"{""lot"": ""36""}",,,,A house or shop with no number
+asbury_1890_s54-0019,confirmed,,,,,Number read only once; Low confidence in use: 0.72
+asbury_1890_s54-0021,confirmed,,,,,Number read only once
+asbury_1890_s54-0023,confirmed,,,,,Number read only once
+asbury_1890_s54-0024,confirmed,,,,,Number read only once
+asbury_1890_s54-0025,changed,"{""lot"": ""39""}",,,,Lot number 16 does not fit the numbers nearby; Number read only once
+asbury_1890_s54-0026,changed,"{""lot"": ""38""}",,,,A house or shop with no number
+asbury_1890_s54-0027,open,,,yes,"Stands inside the block, and no number is level with it",A house or shop with no number
+asbury_1890_s54-0029,confirmed,,,,,Number read only once
+asbury_1890_s54-0032,open,,,yes,"Stands inside the block, and no number is level with it",A house or shop with no number; Low confidence in stories: 0.66
+asbury_1890_s54-0034,changed,"{""lot"": ""A""}",,,,A house or shop with no number
+asbury_1890_s54-0038,changed,"{""lot"": ""B""}",,,,A house or shop with no number
+asbury_1890_s54-0039,confirmed,,,,,Number read only once
+asbury_1890_s54-0040,confirmed,,,,,No story count read
+asbury_1890_s54-0042,changed,"{""lot"": ""C""}",,,,A house or shop with no number
+asbury_1890_s54-0043,changed,"{""lot"": ""21""}",,,,A house or shop with no number
+asbury_1890_s54-0044,open,,,yes,"Stands inside the block, and no number is level with it",A house or shop with no number; Low confidence in use: 0.60
+asbury_1890_s54-0048,open,,,yes,"Stands between lots 19 and 20, and neither number is level with it",A house or shop with no number
+asbury_1890_s54-0049,open,,,yes,The scan shows both a 1 and a 2 for the stories,Low confidence in stories: 0.62
+asbury_1890_s54-0050,open,,,yes,"Stands inside the block, and no number is level with it",A house or shop with no number; Low confidence in use: 0.62
+asbury_1890_s54-0053,open,,,yes,"Stands between lots 22 and 23, and neither number is level with it",A house or shop with no number
+asbury_1890_s54-0054,open,,,yes,"Stands inside the block, and no number is level with it",A house or shop with no number
+asbury_1890_s54-0055,changed,"{""lot"": ""4""}",,,,A house or shop with no number
+asbury_1890_s54-0056,confirmed,,,,,Number read only once
+asbury_1890_s54-0057,changed,"{""lot"": ""29""}",,,,A house or shop with no number
+asbury_1890_s54-0059,confirmed,,,,,Low confidence in use: 0.75
+asbury_1890_s54-0061,changed,"{""lot"": ""1""}",,,,"Readings of the address disagree: nothing, 1, 7"
+asbury_1890_s54-0063,open,,,yes,"Stands at a corner between lots 1 and 18, and neither number is level with it",A house or shop with no number
+asbury_1890_s54-0064,confirmed,,,,,Number read only once
+asbury_1890_s54-0067,confirmed,,,,,Low confidence in use: 0.72
+asbury_1890_s54-0070,confirmed,,,,,Number read only once
+asbury_1890_s54-0071,open,,,yes,"Stands between lots 20 and 21, and neither number is level with it",A house or shop with no number
+asbury_1890_s54-0073,confirmed,,,,,Low confidence in use: 0.75
+asbury_1890_s54-0076,changed,"{""lot"": ""23""}",,,,A house or shop with no number
+asbury_1890_s54-0077,confirmed,,,,,Number read only once
+asbury_1890_s54-0080,confirmed,,,,,Number read only once; Low confidence in use: 0.70
+asbury_1890_s54-0086,confirmed,,,,,Number read only once
+asbury_1890_s54-0088,confirmed,,,,,Low confidence in use: 0.70
+asbury_1890_s54-0089,changed,"{""lot"": ""12""}",,,,"Readings of the address disagree: nothing, 12, 72"
+asbury_1890_s54-0090,open,,,yes,"Stands between lots 14 and 15, and neither number is level with it",A house or shop with no number
+asbury_1890_s54-0093,confirmed,,,,,Number read only once
+asbury_1890_s54-0096,confirmed,,,,,Number read only once
+asbury_1890_s54-0097,confirmed,,,,,Number read only once
+asbury_1890_s54-0099,confirmed,,,,,Number read only once
+asbury_1890_s54-0100,open,,,yes,"Stands between lots 13 and 14, and neither number is level with it",A house or shop with no number; No story count read
+asbury_1890_s54-0103,confirmed,,,,,Number read only once
+asbury_1890_s54-0104,changed,"{""lot"": ""13""}",,,,A house or shop with no number
+asbury_1890_s54-0105,confirmed,,,,,Number read only once
+asbury_1890_s54-0108,confirmed,,,,,Number read only once; Low confidence in use: 0.75
+asbury_1890_s54-0111,confirmed,,,,,Low confidence in use: 0.77
+asbury_1890_s54-0112,confirmed,,,,,Number read only once
+asbury_1890_s54-0119,confirmed,,,,,Number read only once
+asbury_1890_s54-0120,confirmed,,,,,Number read only once
+asbury_1890_s54-0121,confirmed,,,,,Number read only once
+asbury_1890_s54-0125,confirmed,,,,,No story count read
+asbury_1890_s54-0126,confirmed,,,,,Number read only once
+asbury_1890_s54-0127,confirmed,,,,,Number read only once
+asbury_1890_s54-0128,confirmed,,,,,No story count read
+asbury_1890_s54-0131,confirmed,,,,,Number read only once
+asbury_1890_s54-0132,confirmed,,,,,Number read only once
+asbury_1890_s54-0133,changed,"{""lot"": ""34""}",,,,A house or shop with no number; Low confidence in use: 0.77
+asbury_1890_s54-0139,changed,"{""lot"": ""33""}",,,,A house or shop with no number
+asbury_1890_s54-0142,confirmed,,,,,Number read only once
+asbury_1890_s54-0145,confirmed,,,,,Lot number 36 does not fit the numbers nearby
+asbury_1890_s54-0146,confirmed,,,,,Number read only once
+asbury_1890_s54-0147,changed,"{""lot"": ""17""}",,,,A house or shop with no number
+asbury_1890_s54-0149,confirmed,,,,,Number read only once
+asbury_1890_s54-0151,confirmed,,,,,Number read only once
+asbury_1890_s54-0152,changed,"{""lot"": ""30""}",,,,A house or shop with no number
+asbury_1890_s54-0154,confirmed,,,,,Number read only once
+asbury_1890_s54-0155,confirmed,,,,,Lot number 12 does not fit the numbers nearby
+asbury_1890_s54-0158,changed,"{""use"": ""stable; d. 2nd""}",,,,Low confidence in use: 0.60
+asbury_1890_s54-0160,changed,"{""lot"": ""14""}",,,,A house or shop with no number
+asbury_1890_s54-0161,changed,"{""lot"": ""29""}",,,,A house or shop with no number
+asbury_1890_s54-0163,open,,,yes,"Stands between lots 9 and 10, and neither number is level with it",A house or shop with no number
+asbury_1890_s54-0166,confirmed,,,,,Number read only once
+asbury_1890_s54-0167,confirmed,,,,,A house or shop with no number
+asbury_1890_s54-0168,open,,,yes,"Stands between lots 36 and 37 on a slanted street, and neither number is level with it",A house or shop with no number; Low confidence in use: 0.75
+asbury_1890_s54-0172,changed,"{""lot"": ""9""}",,,,A house or shop with no number
+asbury_1890_s54-0174,confirmed,,,,,Number read only once
+asbury_1890_s54-0176,confirmed,,,,,Number read only once
+asbury_1890_s54-0178,confirmed,,,,,Lot number 30 does not fit the numbers nearby; Low confidence in use: 0.75
+asbury_1890_s54-0179,confirmed,,,,,Number read only once
+asbury_1890_s54-0180,confirmed,,,,,Number read only once
+asbury_1890_s54-0185,confirmed,,,,,Number read only once
+asbury_1890_s54-0186,changed,"{""lot"": ""14""}",,,,A house or shop with no number
+asbury_1890_s54-0188,confirmed,,,,,Number read only once
+asbury_1890_s54-0191,open,,,yes,"Stands between lots 6 and 7, and neither number is level with it",A house or shop with no number
+asbury_1890_s54-0192,confirmed,,,,,Number read only once
+asbury_1890_s54-0195,confirmed,,,,,Number read only once
+asbury_1890_s54-0199,changed,"{""lot"": ""6 1/3""}",,,,"Readings of the address disagree: 6 1/3, 61/3"
+asbury_1890_s54-0201,changed,"{""use"": ""d"", ""name"": ""Cohoes Cottages""}",,,,"Readings of the use disagree: d and cottages, d, dwelling"
+asbury_1890_s54-0202,confirmed,,,,,Number read only once
+asbury_1890_s54-0215,open,,,yes,"Joined to the stable at 6 1/2, with no number of its own",A house or shop with no number
+asbury_1890_s54-0217,open,"{""name"": ""Cohoes Cottages""}",,yes,"The story count is printed as ""2.4.""",Number read only once; Low confidence in use: 0.70; Low confidence in stories: 0.66
+asbury_1890_s54-0220,confirmed,,,,,Number read only once
+asbury_1890_s54-0221,changed,"{""stories"": 2.0}",,,,No story count read
+asbury_1890_s54-0222,confirmed,,,,,Number read only once
+asbury_1890_s54-0223,confirmed,,,,,Number read only once
+asbury_1890_s54-0226,changed,"{""lot"": ""6""}",,,,A house or shop with no number
+asbury_1890_s54-0229,confirmed,,,,,Number read only once
+asbury_1890_s54-0230,confirmed,,,,,Number read only once
+asbury_1890_s54-0231,confirmed,,,,,Number read only once
+asbury_1890_s54-0232,confirmed,,,,,Number read only once
+asbury_1890_s54-0234,confirmed,,,,,Number read only once
+asbury_1890_s54-0236,confirmed,,,,,Number read only once
+asbury_1890_s54-0238,confirmed,,,,,Number read only once
+asbury_1890_s54-0240,confirmed,,,,,Number read only once
+asbury_1890_s54-0241,confirmed,,,,,Number read only once
+asbury_1890_s54-0243,confirmed,,,,,Number read only once
+asbury_1890_s54-0250,confirmed,,,,,Number read only once
+asbury_1890_s54-0251,confirmed,,,,,Number read only once
+asbury_1890_s54-0254,confirmed,,,,,No story count read
+asbury_1890_s54-0256,changed,"{""lot"": ""3""}",,,,A house or shop with no number
+asbury_1890_s54-0260,open,,,yes,"Stands between lots 1 and 2, and neither number is level with it",A house or shop with no number
+asbury_1890_s54-0262,confirmed,,,,,Number read only once
+asbury_1890_s54-0264,confirmed,,,,,Number read only once
+asbury_1890_s54-0266,confirmed,,,,,No story count read
+asbury_1890_s54-0268,confirmed,,,,,Number read only once
+asbury_1890_s55-0001,changed,"{""use"": ""d."", ""lot"": ""18""}",,,,"Readings of the use disagree: d., h., dwelling; Number read only once"
+asbury_1890_s55-0002,changed,"{""stories"": 2.0}",,,,Low confidence in stories: 0.50
+asbury_1890_s55-0004,confirmed,,,,,Number read only once; Low confidence in use: 0.60
+asbury_1890_s55-0007,changed,"{""lot"": ""16""}",,,,A house or shop with no number; Low confidence in use: 0.60
+asbury_1890_s55-0008,confirmed,,,,,Low confidence in use: 0.66
+asbury_1890_s55-0012,changed,"{""stories"": 2.0}",,,,Low confidence in stories: 0.77
+asbury_1890_s55-0014,open,,,yes,"Stands between lots 16 and 17, and neither number is level with it",A house or shop with no number; Low confidence in use: 0.55
+asbury_1890_s55-0015,changed,"{""stories"": 2.0}",,,,Low confidence in stories: 0.72
+asbury_1890_s55-0016,confirmed,,,,,No story count read
+asbury_1890_s55-0017,changed,"{""stories"": 2.0}",,,,"Readings of the stories disagree: 0.5, 1.5, 2; Number read only once; Low confidence in use: 0.62; Low confidence in name: 0.70"
+asbury_1890_s55-0019,confirmed,,,,,Number read only once
+asbury_1890_s55-0020,changed,"{""use"": ""d."", ""lot"": ""6; 14""}",,,,"Readings of the address disagree: 11, 6 and 14"
+asbury_1890_s55-0022,confirmed,,,,,Number read only once; Low confidence in use: 0.70
+asbury_1890_s55-0023,confirmed,,,,,Low confidence in use: 0.60; Low confidence in stories: 0.77
+asbury_1890_s55-0026,confirmed,,,,,Number read only once
+asbury_1890_s55-0027,confirmed,,,,,Number read only once
+asbury_1890_s55-0030,confirmed,,,,,Number read only once; Low confidence in use: 0.50
+asbury_1890_s55-0031,changed,"{""stories"": 2.0}",,,,Low confidence in stories: 0.66
+asbury_1890_s55-0032,confirmed,,,,,Number read only once; Low confidence in use: 0.45
+asbury_1890_s55-0033,confirmed,,,,,Low confidence in use: 0.60
+asbury_1890_s55-0034,confirmed,,,,,Number read only once; Low confidence in use: 0.72
+asbury_1890_s55-0037,confirmed,,,,,Number read only once; Low confidence in use: 0.60
+asbury_1890_s55-0038,confirmed,,,,,Number read only once
+asbury_1890_s55-0042,confirmed,,,,,Low confidence in use: 0.70
+asbury_1890_s55-0043,changed,"{""lot"": ""28 1/2""}",,,,"Readings of the address disagree: 73 1/2, 75 1/2; Low confidence in stories: 0.72"
+asbury_1890_s55-0048,changed,"{""stories"": 2.0}",,,,Low confidence in stories: 0.72
+asbury_1890_s55-0053,confirmed,,,,,Low confidence in stories: 0.66
+asbury_1890_s55-0055,changed,"{""lot"": ""9""}",,,,A house or shop with no number
+asbury_1890_s55-0057,changed,"{""name"": ""Yosemite Cottage""}",,,,Number read only once
+asbury_1890_s55-0058,confirmed,,,,,Low confidence in use: 0.72
+asbury_1890_s55-0062,confirmed,,,,,Number read only once; Low confidence in use: 0.60
+asbury_1890_s55-0063,confirmed,,,,,Number read only once
+asbury_1890_s55-0064,confirmed,,,,,No story count read
+asbury_1890_s55-0065,changed,"{""stories"": 2.0}",,,,Low confidence in use: 0.75
+asbury_1890_s55-0066,confirmed,,,,,Lot number 7 does not fit the numbers nearby; Number read only once
+asbury_1890_s55-0067,confirmed,,,,,Lot number 24 does not fit the numbers nearby
+asbury_1890_s55-0072,confirmed,,,,,Number read only once; Low confidence in use: 0.70
+asbury_1890_s55-0074,confirmed,,,,,Low confidence in use: 0.60
+asbury_1890_s55-0076,confirmed,,,,,Number read only once; Low confidence in use: 0.55
+asbury_1890_s55-0079,changed,"{""stories"": 2.0}",,,,Low confidence in stories: 0.72
+asbury_1890_s55-0080,confirmed,,,,,Low confidence in use: 0.60
+asbury_1890_s55-0081,confirmed,,,,,Number read only once
+asbury_1890_s55-0086,changed,"{""lot"": ""5 1/2""}",,,,"Readings of the address disagree: 5 1/2, 25 1/2"
+asbury_1890_s55-0090,confirmed,,,,,Number read only once; Low confidence in use: 0.50
+asbury_1890_s55-0091,confirmed,,,,,Low confidence in use: 0.60
+asbury_1890_s55-0092,changed,"{""stories"": 2.0}",,,,Low confidence in stories: 0.60
+asbury_1890_s55-0095,changed,"{""stories"": 2.0}",,,,Low confidence in stories: 0.77
+asbury_1890_s55-0096,confirmed,,,,,Low confidence in use: 0.72
+asbury_1890_s55-0097,changed,"{""stories"": 2.0}",,,,Low confidence in use: 0.70
+asbury_1890_s55-0098,changed,"{""stories"": 2.0, ""lot"": ""2 1/2""}",,,,"Readings of the address disagree: 2 1/2, nothing"
+asbury_1890_s55-0100,confirmed,,,,,Low confidence in stories: 0.60
+asbury_1890_s55-0102,confirmed,,,,,Number read only once
+asbury_1890_s55-0104,changed,"{""lot"": ""1 1/2""}",,,,A house or shop with no number
+asbury_1890_s55-0105,confirmed,,,,,Number read only once
+asbury_1890_s55-0107,confirmed,,,,,No story count read
+asbury_1890_s56-0001,confirmed,,,,,Number read only once
+asbury_1890_s56-0002,confirmed,,,,,Lot number 21 does not fit the numbers nearby; Number read only once
+asbury_1890_s56-0003,confirmed,,,,,Number read only once; Low confidence in use: 0.75
+asbury_1890_s56-0004,confirmed,,,,,Number read only once
+asbury_1890_s56-0005,changed,"{""lot"": ""18""}",,,,A house or shop with no number; Low confidence in use: 0.60
+asbury_1890_s56-0007,confirmed,,,,,Number read only once
+asbury_1890_s56-0008,confirmed,,,,,Number read only once
+asbury_1890_s56-0009,confirmed,,,,,Number read only once
+asbury_1890_s56-0010,confirmed,,,,,Number read only once
+asbury_1890_s56-0011,confirmed,,,,,Number read only once
+asbury_1890_s56-0013,confirmed,,,,,Number read only once
+asbury_1890_s56-0015,confirmed,,,,,Number read only once
+asbury_1890_s56-0017,confirmed,,,,,Number read only once
+asbury_1890_s56-0019,confirmed,,,,,Low confidence in stories: 0.72
+asbury_1890_s56-0021,changed,"{""lot"": ""11 1/2""}",,,,"Readings of the address disagree: 11 1/2, 111 1/2"
+asbury_1890_s56-0022,confirmed,,,,,Number read only once
+asbury_1890_s56-0023,changed,"{""lot"": ""11 1/2""}",,,,"Readings of the address disagree: 111 1/2, 11 1/2"
+asbury_1890_s56-0025,confirmed,,,,,Number read only once
+asbury_1890_s56-0027,confirmed,,,,,Lot number 29 does not fit the numbers nearby; Number read only once
+asbury_1890_s56-0028,changed,"{""lot"": ""29""}",,,,A house or shop with no number
+asbury_1890_s56-0029,confirmed,,,,,Number read only once
+asbury_1890_s56-0030,changed,"{""lot"": ""5""}",,,,A house or shop with no number
+asbury_1890_s56-0037,confirmed,,,,,Number read only once
