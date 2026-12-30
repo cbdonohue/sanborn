@@ -1,0 +1,37 @@
+{
+ "sheet": "asbury_1890_s43.tif",
+ "crs": "EPSG:4326",
+ "model": "affine",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   4.492376533312494e-07,
+   -1.2491752529406123e-07,
+   -74.0063008802195
+  ],
+  [
+   -9.680162422120381e-08,
+   -3.40683111079769e-07,
+   40.22507816857244
+  ]
+ ],
+ "start": "mapsnap, without a person",
+ "px_per_ft": [
+  7.674,
+  7.757
+ ],
+ "bearing_of_right_deg": 105.7,
+ "streets": {
+  "4th Avenue": 15,
+  "5th Avenue": 12,
+  "Bergh Street": 17,
+  "Grand Avenue": 31,
+  "Heck Street": 31
+ },
+ "rms_ft": 1.79,
+ "check_against_todays_buildings": {
+  "places": 73,
+  "median_ft": 14.5,
+  "p80_ft": 19.7
+ }
+}

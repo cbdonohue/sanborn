@@ -1,0 +1,35 @@
+{
+ "sheet": "asbury_1890_s44.tif",
+ "crs": "EPSG:4326",
+ "model": "similarity",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   4.532773910025666e-07,
+   -1.2862124011409533e-07,
+   -74.00291876774124
+  ],
+  [
+   -9.859376927105995e-08,
+   -3.4745681556679035e-07,
+   40.224226131451836
+  ]
+ ],
+ "start": "mapsnap, without a person",
+ "px_per_ft": [
+  7.6,
+  7.6
+ ],
+ "bearing_of_right_deg": 105.84,
+ "streets": {
+  "3rd Avenue": 84,
+  "Bergh Street": 34,
+  "Kingsley Street": 46
+ },
+ "rms_ft": 1.6,
+ "check_against_todays_buildings": {
+  "places": 97,
+  "median_ft": 7.7,
+  "p80_ft": 13.4
+ }
+}

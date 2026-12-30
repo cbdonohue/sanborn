@@ -1,0 +1,36 @@
+{
+ "sheet": "asbury_1890_s41.tif",
+ "crs": "EPSG:4326",
+ "model": "affine",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   4.336276387423885e-07,
+   -1.1833551685412518e-07,
+   -74.0131389421616
+  ],
+  [
+   -9.699701792338165e-08,
+   -3.307916678714608e-07,
+   40.22644774187175
+  ]
+ ],
+ "start": "mapsnap, without a person",
+ "px_per_ft": [
+  7.891,
+  8.041
+ ],
+ "bearing_of_right_deg": 106.27,
+ "streets": {
+  "3rd Avenue": 24,
+  "4th Avenue": 22,
+  "Langford Street": 17,
+  "Memorial Drive": 34
+ },
+ "rms_ft": 1.22,
+ "check_against_todays_buildings": {
+  "places": 44,
+  "median_ft": 9.2,
+  "p80_ft": 14.8
+ }
+}

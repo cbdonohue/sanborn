@@ -1,0 +1,35 @@
+{
+ "sheet": "asbury_1890_s46.tif",
+ "crs": "EPSG:4326",
+ "model": "similarity",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   4.30051994412263e-07,
+   -1.1867229098083617e-07,
+   -74.00270633231295
+  ],
+  [
+   -9.096746746846544e-08,
+   -3.2965353991323584e-07,
+   40.228905837319815
+  ]
+ ],
+ "start": "mapsnap, without a person",
+ "px_per_ft": [
+  8.027,
+  8.027
+ ],
+ "bearing_of_right_deg": 105.43,
+ "streets": {
+  "6th Avenue": 32,
+  "7th Avenue": 27,
+  "Webb Street": 53
+ },
+ "rms_ft": 1.15,
+ "check_against_todays_buildings": {
+  "places": 120,
+  "median_ft": 16.9,
+  "p80_ft": 22.7
+ }
+}

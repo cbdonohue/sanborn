@@ -1,0 +1,907 @@
+sheet,id,px_left,px_top,px_right,px_bottom,why
+37,asbury_1890_s37-0006,3412,829,3548,1173,Low confidence in address: 0.72
+37,asbury_1890_s37-0007,3019,834,3206,1126,"Readings of the address disagree: nothing, 602, nothing"
+37,asbury_1890_s37-0011,2178,861,2349,1174,"Readings of the address disagree: nothing, 606, nothing"
+37,asbury_1890_s37-0012,1316,863,1442,1186,"Readings of the address disagree: nothing, 612, nothing"
+37,asbury_1890_s37-0013,6441,864,6961,1333,"Readings of the address disagree: nothing, 502 and 909, nothing"
+37,asbury_1890_s37-0014,931,912,1103,1242,"Readings of the address disagree: nothing, 614, nothing"
+37,asbury_1890_s37-0015,3156,1059,3203,1125,No story count read
+37,asbury_1890_s37-0016,1064,1094,1102,1147,No story count read
+37,asbury_1890_s37-0020,2642,1384,2687,1426,No story count read
+37,asbury_1890_s37-0021,4245,1425,4327,1512,Low confidence in stories: 0.62
+37,asbury_1890_s37-0022,6653,1500,7000,1780,"Readings of the address disagree: nothing, 907, nothing"
+37,asbury_1890_s37-0024,2351,1510,2486,1661,Low confidence in address: 0.66
+37,asbury_1890_s37-0025,560,1581,877,1867,Street number 906 does not fit the numbers nearby
+37,asbury_1890_s37-0029,5824,1730,6008,1840,Low confidence in use: 0.75
+37,asbury_1890_s37-0036,1162,1959,1306,2127,A house or shop with no number
+37,asbury_1890_s37-0037,1988,2035,2116,2175,No story count read
+37,asbury_1890_s37-0043,1357,2266,1626,2860,"Readings of the address disagree: nothing, 611, nothing"
+37,asbury_1890_s37-0053,3385,2470,3550,2508,No story count read
+37,asbury_1890_s37-0055,4908,2477,5140,2883,Low confidence in use: 0.75
+37,asbury_1890_s37-0056,5629,2490,5680,2527,No story count read
+37,asbury_1890_s37-0059,3374,2509,3604,2883,Street number 901 does not fit the numbers nearby; Later looks also saw another number: 601 and 901
+37,asbury_1890_s37-0061,5063,2527,5111,2566,No story count read
+37,asbury_1890_s37-0066,6651,2587,7006,2894,"Readings of the address disagree: nothing, 901, nothing"
+37,asbury_1890_s37-0067,2297,2706,2347,2745,No story count read
+37,asbury_1890_s37-0072,1350,3950,1596,4153,No story count read
+37,asbury_1890_s37-0079,6507,3991,6945,4882,A house or shop with no number
+37,asbury_1890_s37-0080,1321,4001,1608,4383,"Readings of the address disagree: nothing, 610, nothing; Low confidence in use: 0.75"
+37,asbury_1890_s37-0083,3049,4453,3177,4770,A house or shop with no number
+37,asbury_1890_s37-0088,4139,4978,4510,5217,"Readings of the address disagree: nothing, 804, 504"
+37,asbury_1890_s37-0091,2093,4993,2261,5102,"Street number found late, and a neighbor has the same"
+37,asbury_1890_s37-0101,590,5247,785,5349,A house or shop with no number
+37,asbury_1890_s37-0102,6806,5271,6879,5336,No story count read; Low confidence in use: 0.60
+37,asbury_1890_s37-0105,5076,5473,5189,5521,No story count read
+37,asbury_1890_s37-0111,1341,5551,1588,5969,"Readings of the address disagree: nothing, 611, nothing"
+37,asbury_1890_s37-0112,1747,5551,1958,5987,"Readings of the address disagree: nothing, 609, nothing"
+37,asbury_1890_s37-0114,1008,5571,1228,5968,"Readings of the address disagree: nothing, 613, nothing"
+37,asbury_1890_s37-0115,2095,5584,2347,5967,"Readings of the address disagree: nothing, 607, nothing"
+37,asbury_1890_s37-0123,2944,5668,2993,5735,No story count read
+37,asbury_1890_s37-0124,3493,5673,3544,5736,No story count read
+37,asbury_1890_s37-0131,1021,7005,1243,7388,Low confidence in use: 0.75
+37,asbury_1890_s37-0137,1913,7031,2021,7121,No story count read
+37,asbury_1890_s37-0138,3298,7033,3542,7330,Street number 600 does not fit the numbers nearby
+37,asbury_1890_s37-0140,5202,7146,5280,7224,No story count read
+37,asbury_1890_s37-0141,3480,7251,3520,7286,No story count read
+37,asbury_1890_s37-0142,1515,7346,1608,7435,No story count read
+37,asbury_1890_s37-0149,3571,7591,3608,7684,No story count read
+37,asbury_1890_s37-0150,5782,7648,5817,7708,No story count read
+37,asbury_1890_s37-0152,1926,7694,2075,7999,A house or shop with no number
+37,asbury_1890_s37-0158,3328,7705,3372,7824,No story count read
+37,asbury_1890_s37-0159,1639,7711,1673,7753,No story count read
+37,asbury_1890_s37-0160,4358,7717,4386,7757,No story count read
+37,asbury_1890_s37-0161,576,7737,880,7961,Street number 702 does not fit the numbers nearby; Low confidence in use: 0.75
+37,asbury_1890_s37-0175,2147,8035,2352,8404,Low confidence in use: 0.70
+37,asbury_1890_s37-0184,1212,8185,1271,8235,No story count read
+37,asbury_1890_s37-0186,6608,8228,7037,8452,A house or shop with no number
+38,asbury_1890_s38-0001,1926,1100,2203,1482,Low confidence in address: 0.72
+38,asbury_1890_s38-0008,5818,1826,5911,1920,A house or shop with no number
+38,asbury_1890_s38-0010,1551,1965,1831,2151,"Street number 412 1/2 is even, its neighbors are not"
+38,asbury_1890_s38-0013,2882,2176,3693,3255,"Readings of the use disagree: womens christian associat'n of phil'a., nothing, nothing; Low confidence in address: 0.77"
+38,asbury_1890_s38-0016,4231,2202,4633,2379,A house or shop with no number
+38,asbury_1890_s38-0018,826,2387,1415,3164,A house or shop with no number
+38,asbury_1890_s38-0022,2274,2776,2544,3223,Low confidence in use: 0.75
+38,asbury_1890_s38-0023,4616,2805,4832,3274,Low confidence in use: 0.75
+38,asbury_1890_s38-0028,5732,4335,6046,4948,Later looks also saw another number: 300 and 813; Low confidence in address: 0.72
+38,asbury_1890_s38-0029,4752,4560,4824,4601,No story count read
+38,asbury_1890_s38-0030,4750,4602,4927,5298,A house or shop with no number
+38,asbury_1890_s38-0034,4169,4976,5269,6462,A house or shop with no number; Low confidence in use: 0.66
+38,asbury_1890_s38-0037,5087,5355,5325,5532,Street number 710 does not fit the numbers nearby
+38,asbury_1890_s38-0041,5523,6055,5824,6407,A house or shop with no number
+38,asbury_1890_s38-0042,5592,6125,5760,6344,A house or shop with no number
+38,asbury_1890_s38-0043,767,7373,1053,7836,No story count read
+38,asbury_1890_s38-0056,806,7440,1109,7843,"Street number found late, and a neighbor has the same"
+38,asbury_1890_s38-0058,7284,7448,7519,7653,No story count read; Low confidence in name: 0.66
+38,asbury_1890_s38-0060,3443,7469,3485,7692,No story count read
+38,asbury_1890_s38-0061,7298,7481,7391,7520,No story count read
+38,asbury_1890_s38-0063,7447,7656,7503,7750,No story count read
+38,asbury_1890_s38-0069,7012,7990,7236,8106,A house or shop with no number
+38,asbury_1890_s38-0070,1960,7995,2216,8108,Street number 503 does not fit the numbers nearby; Street number 503 is outside the ranges the map's own index gives for this sheet
+38,asbury_1890_s38-0072,4282,8119,4429,8283,A house or shop with no number
+38,asbury_1890_s38-0074,1569,8124,1650,8172,No story count read
+38,asbury_1890_s38-0089,1516,8376,1720,8827,Street number 411 does not fit the numbers nearby
+38,asbury_1890_s38-0091,2377,8409,2452,8474,No story count read
+38,asbury_1890_s38-0100,888,8478,1251,8727,"Readings of the address disagree: nothing, 700, 415"
+38,asbury_1890_s38-0106,4458,8537,4534,8653,No story count read
+39,asbury_1890_s39-0002,6247,972,6925,1366,"Readings of the address disagree: 1883, 605 and 606 and 476, 605 and 606"
+39,asbury_1890_s39-0005,3383,1015,4119,1453,Street number 419 does not fit the numbers nearby
+39,asbury_1890_s39-0006,5558,1024,5790,1406,Low confidence in use: 0.60
+39,asbury_1890_s39-0012,5559,1598,5660,1709,A house or shop with no number
+39,asbury_1890_s39-0014,5662,1642,5721,1709,No story count read
+39,asbury_1890_s39-0017,4130,1735,4244,1842,Low confidence in stories: 0.60
+39,asbury_1890_s39-0024,3612,1895,3664,1936,No story count read
+39,asbury_1890_s39-0025,1060,1963,1439,2385,Low confidence in address: 0.66
+39,asbury_1890_s39-0026,6089,1967,6213,2145,Street number 1913 does not fit the numbers nearby; Street number 1913 is outside the ranges the map's own index gives for this sheet
+39,asbury_1890_s39-0031,6624,2179,6673,2245,No story count read
+39,asbury_1890_s39-0033,1993,2210,2052,2272,No story count read
+39,asbury_1890_s39-0034,4109,2256,4380,2390,Low confidence in address: 0.72
+39,asbury_1890_s39-0035,2236,2262,2722,2572,A house or shop with no number
+39,asbury_1890_s39-0036,2054,2280,2114,2340,No story count read
+39,asbury_1890_s39-0038,2067,2368,2109,2412,No story count read
+39,asbury_1890_s39-0040,4636,2487,4687,2530,No story count read
+39,asbury_1890_s39-0042,2138,2519,2376,2834,A house or shop with no number
+39,asbury_1890_s39-0043,1508,2538,1878,2892,Street number 418 does not fit the numbers nearby; Low confidence in address: 0.68
+39,asbury_1890_s39-0046,6226,2630,6257,2683,"Readings of the stories disagree: nothing, 1, nothing"
+39,asbury_1890_s39-0050,5757,2734,5956,2865,Low confidence in stories: 0.77
+39,asbury_1890_s39-0053,2431,2813,2543,2923,No story count read
+39,asbury_1890_s39-0056,6269,2859,6311,2940,No story count read
+39,asbury_1890_s39-0062,6226,3275,6261,3359,No story count read
+39,asbury_1890_s39-0064,6619,3541,6958,3678,Low confidence in name: 0.60
+39,asbury_1890_s39-0065,6423,3597,6642,3941,A house or shop with no number
+39,asbury_1890_s39-0069,3403,4023,4119,4991,A house or shop with no number; No story count read
+39,asbury_1890_s39-0070,3315,4330,3411,4929,No story count read
+39,asbury_1890_s39-0071,6156,4389,6265,4455,Low confidence in use: 0.60; Low confidence in stories: 0.62
+39,asbury_1890_s39-0074,5792,4444,6105,4658,"Readings of the address disagree: nothing, 325, nothing"
+39,asbury_1890_s39-0075,5625,4451,5905,4653,Number changed on a later look: first read as 825; Low confidence in stories: 0.60
+39,asbury_1890_s39-0077,5837,4784,5991,4888,"Street number found late, and a neighbor has the same"
+39,asbury_1890_s39-0080,4868,4853,5116,5135,A house or shop with no number; Low confidence in use: 0.72
+39,asbury_1890_s39-0086,4274,5301,4510,5537,A house or shop with no number
+39,asbury_1890_s39-0088,6844,5484,6941,5523,No story count read
+39,asbury_1890_s39-0090,6426,5649,6960,5798,Number changed on a later look: first read as 37 1/2; Low confidence in address: 0.66
+39,asbury_1890_s39-0091,4133,5765,4890,6866,"Readings of the name disagree: Excursion House, nothing, nothing; A house or shop with no number"
+39,asbury_1890_s39-0100,6434,7490,6810,7944,Street number 804 is outside the ranges the map's own index gives for this sheet
+39,asbury_1890_s39-0108,6726,8061,7095,8364,Street number 800 is outside the ranges the map's own index gives for this sheet; Low confidence in stories: 0.72
+39,asbury_1890_s39-0113,5928,8386,6373,8829,A house or shop with no number
+40,asbury_1890_s40-0003,1421,523,1774,1153,Low confidence in use: 0.60
+40,asbury_1890_s40-0013,6517,688,7548,1066,No story count read
+40,asbury_1890_s40-0018,4105,820,4188,932,No story count read
+40,asbury_1890_s40-0020,5130,880,5327,991,Street number 942 does not fit the numbers nearby; Street number 942 is outside the ranges the map's own index gives for this sheet; Low confidence in use: 0.70; Low confidence in address: 0.66
+40,asbury_1890_s40-0022,3039,1039,3092,1077,No story count read
+40,asbury_1890_s40-0029,2334,1345,2400,1488,A house or shop with no number
+40,asbury_1890_s40-0030,2170,1348,2338,1489,A house or shop with no number
+40,asbury_1890_s40-0037,2588,1459,2675,1547,No story count read
+40,asbury_1890_s40-0038,2714,1459,2792,1495,No story count read
+40,asbury_1890_s40-0040,5958,1481,6022,1510,No story count read
+40,asbury_1890_s40-0048,498,1727,857,2581,Low confidence in use: 0.50
+40,asbury_1890_s40-0050,3868,1806,4341,2103,A house or shop with no number
+40,asbury_1890_s40-0051,7155,1863,7513,2170,Later looks also saw another number: 901 and 101; Low confidence in address: 0.68
+40,asbury_1890_s40-0052,6888,1871,7047,2165,A house or shop with no number
+40,asbury_1890_s40-0060,1284,3613,3202,5686,Low confidence in use: 0.75; Low confidence in stories: 0.70
+40,asbury_1890_s40-0064,3958,3665,4429,4018,No story count read
+40,asbury_1890_s40-0065,1312,3703,1601,4755,"Readings of the address disagree: nothing, 216, nothing"
+40,asbury_1890_s40-0069,5122,3820,5413,4399,A house or shop with no number
+40,asbury_1890_s40-0070,5546,3882,5609,4017,No story count read
+40,asbury_1890_s40-0073,5412,4017,5504,4084,Low confidence in stories: 0.50
+40,asbury_1890_s40-0083,5138,4389,5417,4495,No story count read
+40,asbury_1890_s40-0084,539,4397,745,4536,Street number 806 does not fit the numbers nearby; Number changed on a later look: first read as 800
+40,asbury_1890_s40-0086,3248,4413,4438,5583,A house or shop with no number
+40,asbury_1890_s40-0087,3895,4414,3938,4510,No story count read
+40,asbury_1890_s40-0090,854,4551,1231,5601,"Readings of the address disagree: nothing, 219 and 217, nothing; Low confidence in use: 0.72; Low confidence in name: 0.60"
+40,asbury_1890_s40-0096,3252,4973,4447,5746,"Readings of the name disagree: West End Hotel, nothing, nothing"
+40,asbury_1890_s40-0098,2388,5201,3196,5584,A house or shop with no number
+40,asbury_1890_s40-0100,898,5297,1242,5692,No story count read
+40,asbury_1890_s40-0101,5043,6537,6186,7338,A house or shop with no number
+40,asbury_1890_s40-0102,5336,6566,5406,6611,No story count read
+40,asbury_1890_s40-0105,4064,6948,4845,7710,"Readings of the use disagree: store and drugs and lodgings 2 & 3d, store and drugs and lodgings 2 & 3, store and drugs and lodgings"
+40,asbury_1890_s40-0106,5352,6952,5406,6992,No story count read
+40,asbury_1890_s40-0109,4618,7417,4944,7707,Street number 107 does not fit the numbers nearby
+40,asbury_1890_s40-0112,3354,7590,3766,8108,"Readings of the use disagree: house, nothing, nothing"
+40,asbury_1890_s40-0113,4368,7595,5362,8570,A house or shop with no number
+40,asbury_1890_s40-0117,2944,7828,3108,7956,No story count read
+40,asbury_1890_s40-0128,4542,8400,4687,8567,A house or shop with no number
+40,asbury_1890_s40-0134,3394,8515,4094,9155,Low confidence in use: 0.60
+41,asbury_1890_s41-0004,6293,5669,6441,6036,"Readings of the address disagree: nothing, 805, nothing"
+41,asbury_1890_s41-0005,6744,5840,7123,6040,Low confidence in address: 0.66
+41,asbury_1890_s41-0006,3626,5844,4048,6013,A house or shop with no number
+41,asbury_1890_s41-0007,5830,7180,5929,7443,"Readings of the address disagree: nothing, 806, nothing"
+41,asbury_1890_s41-0008,443,7358,567,7593,A house or shop with no number
+41,asbury_1890_s41-0009,5366,7907,5535,9394,No story count read
+41,asbury_1890_s41-0012,6225,8281,6813,8383,A house or shop with no number
+41,asbury_1890_s41-0013,6772,8301,6820,8457,Low confidence in stories: 0.60
+41,asbury_1890_s41-0014,6216,8319,6261,8464,No story count read
+41,asbury_1890_s41-0015,6221,8378,6816,8485,A house or shop with no number
+41,asbury_1890_s41-0017,7037,8556,7136,9047,"Readings of the address disagree: nothing, 103, nothing"
+41,asbury_1890_s41-0018,6940,8557,7042,9044,A house or shop with no number
+41,asbury_1890_s41-0019,6954,8992,7121,9051,No story count read
+41,asbury_1890_s41-0020,5703,9013,5842,9139,A house or shop with no number
+41,asbury_1890_s41-0023,6965,9063,7261,9286,Street number 1001 does not fit the numbers nearby; Number changed on a later look: first read as 909; Low confidence in address: 0.62
+42,asbury_1890_s42-0001,6561,957,6790,1416,"Street number 514 does not fit the numbers nearby; Readings of the use disagree: house, nothing, nothing"
+42,asbury_1890_s42-0007,5319,969,5592,1283,"Readings of the use disagree: cottage, nothing, nothing"
+42,asbury_1890_s42-0011,5685,975,5968,1405,Street number 1211 does not fit the numbers nearby; Later looks also saw another number: 600 and 1211; Low confidence in address: 0.66
+42,asbury_1890_s42-0018,5695,1755,5959,1966,"Street number found late, and a neighbor has the same"
+42,asbury_1890_s42-0021,5925,1849,5967,1908,No story count read
+42,asbury_1890_s42-0033,7276,2064,7387,2231,Street number 1204 does not fit the numbers nearby
+42,asbury_1890_s42-0034,1822,2069,1984,2221,Street number 1205 does not fit the numbers nearby
+42,asbury_1890_s42-0036,7638,2199,7757,2425,Street number 511 does not fit the numbers nearby; Low confidence in address: 0.66
+42,asbury_1890_s42-0043,8024,2617,8210,3067,A house or shop with no number; Low confidence in use: 0.70
+42,asbury_1890_s42-0048,3436,2658,3594,3039,Low confidence in use: 0.75
+42,asbury_1890_s42-0053,1854,2787,2009,3025,"Readings of the address disagree: nothing, 703, nothing"
+42,asbury_1890_s42-0054,711,2804,855,3046,Low confidence in use: 0.75
+42,asbury_1890_s42-0058,6896,4091,7101,4558,Street number 512 does not fit the numbers nearby
+42,asbury_1890_s42-0059,3056,4098,3337,4544,Number changed on a later look: first read as 1108 and 1110
+42,asbury_1890_s42-0060,6502,4098,6813,4454,Later looks also saw another number: 514 and 1110; Low confidence in address: 0.77
+42,asbury_1890_s42-0062,5660,4102,5984,4536,"Readings of the address disagree: 1111, 600, 600 and 1111"
+42,asbury_1890_s42-0063,1485,4115,1621,4491,Low confidence in use: 0.75
+42,asbury_1890_s42-0066,4169,4124,4431,4461,"Readings of the address disagree: nothing, 608, nothing"
+42,asbury_1890_s42-0067,3735,4163,3939,4479,"Readings of the address disagree: nothing, 610, nothing"
+42,asbury_1890_s42-0070,4903,4271,5118,4664,A house or shop with no number
+42,asbury_1890_s42-0071,1176,4355,1253,4373,No story count read
+42,asbury_1890_s42-0073,372,4377,602,4552,Low confidence in use: 0.75
+42,asbury_1890_s42-0085,7627,5126,7756,5264,Street number 507 is outside the ranges the map's own index gives for this sheet
+42,asbury_1890_s42-0097,5308,5266,5444,5371,A house or shop with no number
+42,asbury_1890_s42-0099,5892,5276,6055,5366,Low confidence in use: 0.70
+42,asbury_1890_s42-0101,5308,5365,5445,5414,No story count read
+42,asbury_1890_s42-0103,7824,5484,7864,5528,No story count read
+42,asbury_1890_s42-0107,411,5558,761,5730,"Readings of the address disagree: 1102, 7702, 7102"
+42,asbury_1890_s42-0108,5709,5658,5912,6175,Street number 601 does not fit the numbers nearby; Low confidence in use: 0.70
+42,asbury_1890_s42-0113,1074,5791,1327,5937,A house or shop with no number
+42,asbury_1890_s42-0114,3063,5793,3317,6198,Number changed on a later look: first read as 1000
+42,asbury_1890_s42-0117,6589,5836,6918,6165,Low confidence in address: 0.72
+42,asbury_1890_s42-0118,2246,5841,2476,6181,"Readings of the address disagree: nothing, 701, 701 and 1101"
+42,asbury_1890_s42-0124,5688,7231,6006,7587,"Readings of the address disagree: 1011, 600, 600 and 1011"
+42,asbury_1890_s42-0127,3041,7257,3295,7600,Number changed on a later look: first read as 1010
+42,asbury_1890_s42-0128,2287,7258,2524,7701,Number changed on a later look: first read as 1011; Low confidence in use: 0.75
+42,asbury_1890_s42-0134,4574,7267,4713,7505,"Readings of the address disagree: nothing, 606, nothing"
+42,asbury_1890_s42-0135,4966,7269,5187,7671,"Street number found late, and a neighbor has the same"
+42,asbury_1890_s42-0146,1029,8086,1142,8295,Street number 1006 does not fit the numbers nearby
+42,asbury_1890_s42-0148,3399,8129,3500,8256,Street number 1106 does not fit the numbers nearby
+42,asbury_1890_s42-0151,3069,8289,3373,8386,Street number 1004 does not fit the numbers nearby
+42,asbury_1890_s42-0157,1026,8388,1156,8536,Street number 707 does not fit the numbers nearby
+42,asbury_1890_s42-0160,4362,8520,4527,8715,A house or shop with no number
+42,asbury_1890_s42-0166,5745,8883,5989,9325,Street number 1001 does not fit the numbers nearby
+42,asbury_1890_s42-0168,3045,8957,3207,9309,"Readings of the address disagree: 1000, 617, 617 and 1000"
+42,asbury_1890_s42-0171,362,9007,670,9352,Low confidence in use: 0.70
+42,asbury_1890_s42-0174,3895,9026,3999,9258,"Readings of the address disagree: nothing, 611 1/2, nothing; Low confidence in use: 0.75"
+43,asbury_1890_s43-0001,1136,937,1504,1399,"Readings of the address disagree: nothing, 500 and 1211, 500"
+43,asbury_1890_s43-0003,6595,943,6848,1358,Street number 306 does not fit the numbers nearby
+43,asbury_1890_s43-0004,3903,944,4149,1365,Low confidence in use: 0.60
+43,asbury_1890_s43-0012,5943,1002,6257,1459,"Readings of the address disagree: nothing, 310, nothing"
+43,asbury_1890_s43-0014,6784,1264,6847,1361,No story count read
+43,asbury_1890_s43-0017,2621,1416,2658,1513,No story count read
+43,asbury_1890_s43-0021,1185,1622,1494,1885,"Readings of the address disagree: nothing, 1205, nothing"
+43,asbury_1890_s43-0022,1233,1626,1271,1661,No story count read
+43,asbury_1890_s43-0024,4275,1718,4379,1890,A house or shop with no number
+43,asbury_1890_s43-0026,7398,1754,7682,1951,Street number 1810 is outside the ranges the map's own index gives for this sheet
+43,asbury_1890_s43-0030,6651,1982,7007,2128,Street number 805 does not fit the numbers nearby; Street number 805 is outside the ranges the map's own index gives for this sheet
+43,asbury_1890_s43-0033,3665,2010,3867,2135,A house or shop with no number
+43,asbury_1890_s43-0036,1069,2061,1499,2325,"Readings of the address disagree: nothing, 1203, nothing"
+43,asbury_1890_s43-0037,7347,2151,7694,3055,Street number 1808 is outside the ranges the map's own index gives for this sheet; Later looks also saw another number: 301 and 1808; Low confidence in address: 0.50
+43,asbury_1890_s43-0042,5949,2446,6058,2656,Low confidence in stories: 0.72
+43,asbury_1890_s43-0044,7021,2514,7226,2687,A house or shop with no number
+43,asbury_1890_s43-0046,6286,2587,6479,3034,"Street number found late, and a neighbor has the same"
+43,asbury_1890_s43-0049,6628,2611,6802,3032,"Readings of the address disagree: nothing, 305, 805"
+43,asbury_1890_s43-0050,2498,2621,2783,3066,"Readings of the address disagree: nothing, 473, 413"
+43,asbury_1890_s43-0051,1144,2626,1564,3053,"Readings of the address disagree: nothing, 501 and 1201, 501; Low confidence in stories: 0.72"
+43,asbury_1890_s43-0059,2408,4084,2688,4572,Street number 1110 does not fit the numbers nearby; Later looks also saw another number: 414 and 1110; Low confidence in address: 0.60
+43,asbury_1890_s43-0067,7393,4097,7627,4644,Street number 800 does not fit the numbers nearby; Street number 800 is outside the ranges the map's own index gives for this sheet
+43,asbury_1890_s43-0068,6783,4144,6894,4392,Low confidence in stories: 0.77
+43,asbury_1890_s43-0069,6160,4146,6322,4432,"Readings of the address disagree: nothing, 308, nothing"
+43,asbury_1890_s43-0072,5875,4641,5916,4797,No story count read
+43,asbury_1890_s43-0073,5917,4642,6130,4796,"Street number found late, and a neighbor has the same"
+43,asbury_1890_s43-0078,3771,4926,3865,5128,Street number 718 does not fit the numbers nearby; Street number 718 is outside the ranges the map's own index gives for this sheet
+43,asbury_1890_s43-0082,2457,5162,2720,5400,Street number 715 does not fit the numbers nearby; Street number 715 is outside the ranges the map's own index gives for this sheet; Low confidence in address: 0.77
+43,asbury_1890_s43-0088,181,5719,380,6168,Also drawn on sheet 42
+43,asbury_1890_s43-0091,2429,5736,2700,6184,"Readings of the address disagree: nothing, 415, 418"
+43,asbury_1890_s43-0092,7393,5741,7648,6165,"Readings of the address disagree: nothing, 801, 301"
+43,asbury_1890_s43-0106,5175,7241,5289,7512,Street number 400 does not fit the numbers nearby
+43,asbury_1890_s43-0108,2541,7289,2921,7688,"Readings of the address disagree: nothing, 1010, nothing"
+43,asbury_1890_s43-0110,4966,7453,5007,7564,No story count read
+43,asbury_1890_s43-0112,701,7647,776,7701,No story count read
+43,asbury_1890_s43-0113,6865,7680,6986,7913,A house or shop with no number
+43,asbury_1890_s43-0114,333,7701,1126,8867,A house or shop with no number; Low confidence in use: 0.60
+43,asbury_1890_s43-0117,5195,7880,5338,7980,A house or shop with no number
+43,asbury_1890_s43-0121,5144,8075,5374,8214,A house or shop with no number
+43,asbury_1890_s43-0122,7464,8083,7667,8244,Street number 300 does not fit the numbers nearby
+43,asbury_1890_s43-0123,5884,8087,6200,8266,A house or shop with no number
+43,asbury_1890_s43-0126,4455,8132,4628,8247,A house or shop with no number
+43,asbury_1890_s43-0128,4825,8266,5051,8427,Street number 1502 does not fit the numbers nearby; Street number 1502 is outside the ranges the map's own index gives for this sheet
+43,asbury_1890_s43-0132,7411,8314,7703,8558,Street number 1005 does not fit the numbers nearby
+43,asbury_1890_s43-0133,7413,8405,7470,8464,No story count read
+43,asbury_1890_s43-0137,2559,8764,2845,9247,"Readings of the address disagree: nothing, 415, nothing"
+43,asbury_1890_s43-0140,6243,8817,6513,9292,"Readings of the address disagree: nothing, 307, nothing"
+43,asbury_1890_s43-0143,7052,8840,7310,9284,"Readings of the address disagree: nothing, 303, nothing"
+43,asbury_1890_s43-0148,6646,8901,6741,8940,No story count read
+43,asbury_1890_s43-0149,7540,8946,7715,9277,"Readings of the address disagree: nothing, 301, nothing"
+44,asbury_1890_s44-0003,966,477,1225,864,Low confidence in use: 0.70
+44,asbury_1890_s44-0007,579,484,868,894,Low confidence in stories: 0.66
+44,asbury_1890_s44-0008,3958,491,4095,913,"Readings of the address disagree: nothing, 203, nothing"
+44,asbury_1890_s44-0009,3652,504,3851,933,"Readings of the address disagree: nothing, 204, nothing"
+44,asbury_1890_s44-0010,2350,628,2441,668,No story count read
+44,asbury_1890_s44-0011,2349,667,2444,960,A house or shop with no number
+44,asbury_1890_s44-0012,4093,712,4181,802,"Readings of the stories disagree: nothing, 1, nothing"
+44,asbury_1890_s44-0015,2982,966,3112,1144,A house or shop with no number; Low confidence in use: 0.50
+44,asbury_1890_s44-0018,2110,1113,2245,1203,No story count read
+44,asbury_1890_s44-0020,1305,1228,1511,1470,"Readings of the use disagree: stable and d. 2 & 3d, stable and dwelling, stable and d. 2 & 3"
+44,asbury_1890_s44-0024,5099,1533,6741,2393,"Readings of the use disagree: hotel, nothing, nothing; Readings of the name disagree: Hotel Brunswick, nothing, nothing; Low confidence in address: 0.66"
+44,asbury_1890_s44-0026,2902,1580,2988,1671,A house or shop with no number; No story count read
+44,asbury_1890_s44-0029,5552,1937,6672,2255,Low confidence in name: 0.72
+44,asbury_1890_s44-0031,4171,1987,4420,2406,Low confidence in use: 0.70
+44,asbury_1890_s44-0033,3143,2041,3201,2098,No story count read
+44,asbury_1890_s44-0036,588,3604,879,3984,Low confidence in use: 0.60
+44,asbury_1890_s44-0037,1685,3626,2019,4026,No story count read
+44,asbury_1890_s44-0039,2054,3651,2330,4370,Low confidence in use: 0.60
+44,asbury_1890_s44-0040,2440,3685,2616,4216,"Readings of the name disagree: Monmouth Cottages, nothing, Monmouth Cottage"
+44,asbury_1890_s44-0042,3682,3693,4507,4615,Street number 25 does not fit the numbers nearby; Street number 25 is outside the ranges the map's own index gives for this sheet; Low confidence in name: 0.60; Low confidence in address: 0.77
+44,asbury_1890_s44-0044,1684,3712,1958,4481,"Readings of the address disagree: nothing, 216, nothing; Low confidence in use: 0.60"
+44,asbury_1890_s44-0046,5111,3810,5803,4598,Number changed on a later look: first read as 112 1/2
+44,asbury_1890_s44-0047,5862,3815,6167,4412,"Readings of the use disagree: house, nothing, nothing"
+44,asbury_1890_s44-0051,6599,4185,6936,4283,Low confidence in stories: 0.77
+44,asbury_1890_s44-0052,6059,4313,6191,4536,A house or shop with no number
+44,asbury_1890_s44-0054,586,4371,949,4552,Street number 1106 does not fit the numbers nearby
+44,asbury_1890_s44-0057,1682,4469,1782,4543,"Readings of the stories disagree: nothing, 1.5, nothing"
+44,asbury_1890_s44-0059,3942,4524,4064,4611,Low confidence in stories: 0.66
+44,asbury_1890_s44-0066,7408,4634,7482,4730,No story count read
+44,asbury_1890_s44-0071,5732,4647,5815,4802,A house or shop with no number
+44,asbury_1890_s44-0072,581,4649,894,4790,"Readings of the stories disagree: 1.5, 0.5, 2"
+44,asbury_1890_s44-0074,5825,4682,5907,4835,A house or shop with no number
+44,asbury_1890_s44-0080,2179,4849,2269,4932,Low confidence in stories: 0.72
+44,asbury_1890_s44-0083,2908,4865,2993,4979,A house or shop with no number
+44,asbury_1890_s44-0089,4218,4954,4417,5424,"Readings of the address disagree: nothing, 201 and 24, nothing"
+44,asbury_1890_s44-0093,5152,5072,5418,5426,Low confidence in use: 0.75
+44,asbury_1890_s44-0100,2684,6902,3079,7300,Low confidence in use: 0.75; Low confidence in name: 0.60
+44,asbury_1890_s44-0103,3530,6943,3891,7192,"Readings of the address disagree: nothing, 202 and 204, nothing; No story count read"
+44,asbury_1890_s44-0105,5943,6962,6264,7516,"Street number found late, and a neighbor has the same; Low confidence in use: 0.70"
+44,asbury_1890_s44-0106,6625,6986,6834,7401,"Street number found late, and a neighbor has the same"
+44,asbury_1890_s44-0107,7026,7078,7636,8269,Low confidence in stories: 0.66
+44,asbury_1890_s44-0108,3229,7177,3380,7295,Low confidence in stories: 0.72
+44,asbury_1890_s44-0110,3232,7187,3391,7486,No story count read
+44,asbury_1890_s44-0112,3020,7271,3083,7365,"Readings of the use disagree: stable, nothing, livery stable; No story count read"
+44,asbury_1890_s44-0113,3106,7310,3229,7489,No story count read
+44,asbury_1890_s44-0114,6788,7331,6989,7785,Low confidence in use: 0.66
+44,asbury_1890_s44-0116,2665,7402,3378,7764,Low confidence in stories: 0.70
+44,asbury_1890_s44-0117,3636,7412,3765,7706,A house or shop with no number
+44,asbury_1890_s44-0119,3187,7486,3393,7724,Low confidence in use: 0.62
+44,asbury_1890_s44-0120,5870,7518,6100,7662,Low confidence in address: 0.72
+44,asbury_1890_s44-0123,1422,7697,1624,7744,A house or shop with no number
+44,asbury_1890_s44-0124,2276,7719,2621,7847,A house or shop with no number
+44,asbury_1890_s44-0126,2053,7733,2248,7851,A house or shop with no number
+44,asbury_1890_s44-0130,4153,7791,4475,8626,Low confidence in use: 0.55
+44,asbury_1890_s44-0131,5703,7816,5746,7890,No story count read
+44,asbury_1890_s44-0135,6316,7935,6390,7991,A house or shop with no number; Low confidence in use: 0.72
+44,asbury_1890_s44-0137,3909,8011,4048,8191,Low confidence in stories: 0.66
+44,asbury_1890_s44-0138,875,8024,979,8094,A house or shop with no number
+44,asbury_1890_s44-0140,861,8095,980,8132,Low confidence in stories: 0.66
+44,asbury_1890_s44-0142,3787,8191,4130,8627,"Readings of the use disagree: house, nothing, nothing"
+44,asbury_1890_s44-0144,610,8299,872,8768,"Readings of the address disagree: nothing, 219, nothing; Low confidence in use: 0.72; Low confidence in stories: 0.50"
+44,asbury_1890_s44-0146,2634,8301,2830,8684,"Readings of the address disagree: nothing, 209, 207"
+44,asbury_1890_s44-0147,1341,8317,1619,8724,Low confidence in stories: 0.72
+44,asbury_1890_s44-0149,1340,8475,1395,8531,No story count read
+45,asbury_1890_s45-0001,4563,946,4780,1460,"Readings of the address disagree: nothing, 410, nothing"
+45,asbury_1890_s45-0011,5855,2496,6043,2953,"Readings of the address disagree: nothing, 405, nothing"
+45,asbury_1890_s45-0012,6574,2507,6863,2968,"Readings of the address disagree: nothing, 401, nothing; Low confidence in use: 0.75"
+45,asbury_1890_s45-0018,2360,2630,2578,3004,"Readings of the address disagree: nothing, 507, nothing"
+45,asbury_1890_s45-0019,1956,2668,2151,3012,"Readings of the address disagree: nothing, 509, nothing"
+45,asbury_1890_s45-0022,6739,4094,6861,4291,No story count read
+45,asbury_1890_s45-0029,3543,4124,3742,4631,"Readings of the address disagree: nothing, 500, 300"
+45,asbury_1890_s45-0032,6366,4135,6813,4413,"Readings of the address disagree: nothing, 400 and 402, nothing"
+45,asbury_1890_s45-0033,1544,4143,1751,4553,"Readings of the address disagree: nothing, 510, nothing"
+45,asbury_1890_s45-0045,2727,5630,2975,6167,"Readings of the address disagree: nothing, 505, nothing"
+45,asbury_1890_s45-0047,3506,5648,3734,6168,"Readings of the address disagree: nothing, 501, nothing"
+45,asbury_1890_s45-0051,3131,5704,3392,6161,"Readings of the address disagree: nothing, 503, nothing"
+45,asbury_1890_s45-0056,6345,5903,6879,6167,"Readings of the address disagree: nothing, 401 and 403, 401"
+46,asbury_1890_s46-0002,6533,468,6836,904,"Readings of the address disagree: nothing, 204, nothing"
+46,asbury_1890_s46-0005,3496,484,3752,963,"Readings of the address disagree: nothing, 308, nothing"
+46,asbury_1890_s46-0006,7473,493,7790,905,"Readings of the address disagree: nothing, 200, nothing"
+46,asbury_1890_s46-0008,6219,1139,6338,1424,A house or shop with no number
+46,asbury_1890_s46-0012,3479,1522,3674,1656,Low confidence in stories: 0.50
+46,asbury_1890_s46-0016,7238,1689,7457,1815,Low confidence in address: 0.77
+46,asbury_1890_s46-0024,6557,2056,6818,2455,"Readings of the address disagree: nothing, 205, nothing"
+46,asbury_1890_s46-0027,3394,2087,3674,2586,Low confidence in use: 0.70
+46,asbury_1890_s46-0035,5754,2180,6069,2501,"Readings of the address disagree: nothing, 209, nothing; Low confidence in use: 0.72"
+46,asbury_1890_s46-0038,1181,2257,1846,2612,No story count read
+46,asbury_1890_s46-0041,6551,2336,6821,2527,No story count read
+46,asbury_1890_s46-0042,5726,2349,6072,2594,No story count read
+46,asbury_1890_s46-0043,6162,2359,6424,2551,No story count read
+46,asbury_1890_s46-0044,2280,3616,2513,3851,No story count read
+46,asbury_1890_s46-0046,4975,3623,5296,4146,"Readings of the name disagree: The Howard, nothing, nothing; No story count read"
+46,asbury_1890_s46-0054,5745,3679,6155,4512,Street number 518 does not fit the numbers nearby; Street number 518 is outside the ranges the map's own index gives for this sheet; Later looks also saw another number: 208 and 518; Low confidence in address: 0.74
+46,asbury_1890_s46-0055,2259,3703,2508,4091,"Readings of the address disagree: nothing, 314, nothing"
+46,asbury_1890_s46-0071,3389,4530,3635,4723,"Street number found late, and a neighbor has the same"
+46,asbury_1890_s46-0088,4566,5455,5211,5815,"Readings of the address disagree: nothing, 301 and 303, 301"
+46,asbury_1890_s46-0090,2805,5614,2841,5671,No story count read
+46,asbury_1890_s46-0097,5683,6838,6055,7297,Street number 515 is outside the ranges the map's own index gives for this sheet; Later looks also saw another number: 208 and 515; Low confidence in address: 0.68
+46,asbury_1890_s46-0100,5065,6870,5300,7181,Street number 506 is outside the ranges the map's own index gives for this sheet
+46,asbury_1890_s46-0101,6852,6898,7210,6997,No story count read
+46,asbury_1890_s46-0103,5770,6914,6054,7296,Street number 515 is outside the ranges the map's own index gives for this sheet
+46,asbury_1890_s46-0113,4864,7662,5299,7889,Street number 504 is outside the ranges the map's own index gives for this sheet
+46,asbury_1890_s46-0119,6199,8372,6325,8605,A house or shop with no number
+46,asbury_1890_s46-0120,7365,8601,7779,8980,"Readings of the use disagree: hotel, nothing, nothing; No story count read"
+46,asbury_1890_s46-0123,7274,8648,7697,8943,"Street number found late, and a neighbor has the same"
+46,asbury_1890_s46-0124,6855,8701,6945,8816,A house or shop with no number
+46,asbury_1890_s46-0125,7266,8832,7360,8904,No story count read
+46,asbury_1890_s46-0131,7254,8980,7707,9646,"Readings of the address disagree: nothing, 1401 and 1403 and 201, 1401 and 1403"
+46,asbury_1890_s46-0132,7261,8988,7809,9812,Low confidence in stories: 0.77; Low confidence in name: 0.60; Low confidence in address: 0.72
+46,asbury_1890_s46-0138,3386,9338,3562,9695,"Street number found late, and a neighbor has the same"
+46,asbury_1890_s46-0140,6491,9450,6725,9745,No story count read
+47,asbury_1890_s47-0006,7420,4170,7631,4462,"Readings of the address disagree: nothing, 603, nothing"
+47,asbury_1890_s47-0009,5087,5188,5269,5286,A house or shop with no number
+47,asbury_1890_s47-0011,7520,5342,7625,5448,A house or shop with no number
+47,asbury_1890_s47-0012,6388,5563,6570,6085,A house or shop with no number
+47,asbury_1890_s47-0013,3900,5718,4224,6218,"Street number 703, 703 does not fit the numbers nearby"
+47,asbury_1890_s47-0021,640,7194,758,7314,A house or shop with no number
+48,asbury_1890_s48-0001,3224,852,3309,1121,Low confidence in use: 0.75
+48,asbury_1890_s48-0003,2136,1018,2252,1332,A house or shop with no number
+48,asbury_1890_s48-0004,2388,1018,2512,1275,A house or shop with no number; Low confidence in use: 0.75
+48,asbury_1890_s48-0006,3530,1597,3799,1813,A house or shop with no number
+48,asbury_1890_s48-0011,1099,2372,1464,2520,"Readings of the address disagree: nothing, 9, nothing"
+48,asbury_1890_s48-0014,1071,2752,1345,2956,"Readings of the address disagree: nothing, 5, 8"
+48,asbury_1890_s48-0022,2936,3521,3068,3745,A house or shop with no number
+48,asbury_1890_s48-0030,3475,3941,3941,4162,"Readings of the address disagree: nothing, 9, nothing"
+48,asbury_1890_s48-0031,1118,3952,1451,4142,"Readings of the address disagree: nothing, 5, nothing"
+48,asbury_1890_s48-0034,2918,4313,3280,4447,Low confidence in name: 0.70
+48,asbury_1890_s48-0035,3508,4337,3965,4500,Low confidence in use: 0.75
+48,asbury_1890_s48-0036,1307,4354,1375,4394,No story count read
+48,asbury_1890_s48-0037,1119,4379,1431,4547,"Readings of the address disagree: nothing, 4, nothing"
+48,asbury_1890_s48-0039,6842,4421,7079,4599,"Readings of the address disagree: nothing, 8, nothing"
+48,asbury_1890_s48-0041,4716,6714,7444,7303,A house or shop with no number; Low confidence in use: 0.72
+48,asbury_1890_s48-0042,6044,7047,6272,7240,A house or shop with no number
+48,asbury_1890_s48-0043,7097,7672,7222,7811,A house or shop with no number
+49,asbury_1890_s49-0001,4236,582,4372,3536,A house or shop with no number; No story count read
+49,asbury_1890_s49-0006,2757,1750,3078,2013,"Readings of the address disagree: nothing, 13, nothing"
+49,asbury_1890_s49-0008,7419,1796,7543,1891,A house or shop with no number; Low confidence in use: 0.75
+49,asbury_1890_s49-0009,7420,1811,7589,1914,A house or shop with no number
+49,asbury_1890_s49-0012,7187,1972,7439,2075,A house or shop with no number
+49,asbury_1890_s49-0015,7249,2187,7628,2352,A house or shop with no number
+49,asbury_1890_s49-0017,1554,2240,1849,2337,A house or shop with no number
+49,asbury_1890_s49-0020,7271,2397,7580,2513,A house or shop with no number
+49,asbury_1890_s49-0021,7111,2398,7235,2488,A house or shop with no number
+49,asbury_1890_s49-0026,6072,2593,6340,2721,A house or shop with no number
+49,asbury_1890_s49-0032,4447,2682,4873,3024,Low confidence in use: 0.55
+49,asbury_1890_s49-0034,4495,2712,4647,2737,No story count read
+49,asbury_1890_s49-0036,4539,2750,4609,2783,No story count read
+49,asbury_1890_s49-0037,4497,2800,4646,2835,No story count read
+49,asbury_1890_s49-0038,4497,2857,4647,2893,No story count read
+49,asbury_1890_s49-0042,4498,2918,4646,2952,No story count read
+49,asbury_1890_s49-0044,4466,2985,4872,3065,No story count read
+49,asbury_1890_s49-0045,6210,2994,6284,3019,No story count read
+49,asbury_1890_s49-0046,2752,3013,3062,3218,"Readings of the address disagree: nothing, 10, nothing"
+49,asbury_1890_s49-0047,1261,3023,1561,3286,A house or shop with no number
+49,asbury_1890_s49-0048,6210,3041,6349,3077,No story count read
+49,asbury_1890_s49-0051,4466,3064,4873,3499,Low confidence in stories: 0.72
+49,asbury_1890_s49-0055,6222,3168,6354,3201,No story count read
+49,asbury_1890_s49-0056,7040,3192,7360,3633,A house or shop with no number
+49,asbury_1890_s49-0058,6205,3231,6450,3636,A house or shop with no number
+49,asbury_1890_s49-0059,6445,3256,6582,3635,A house or shop with no number; Low confidence in name: 0.60
+49,asbury_1890_s49-0060,5858,3263,6024,3662,A house or shop with no number
+49,asbury_1890_s49-0061,3883,3321,4013,3686,A house or shop with no number
+49,asbury_1890_s49-0065,2745,3474,2962,3713,"Readings of the address disagree: nothing, 9, nothing"
+49,asbury_1890_s49-0066,2542,4798,3710,4922,No story count read
+49,asbury_1890_s49-0067,2542,4842,2903,4878,A house or shop with no number; No story count read
+49,asbury_1890_s49-0068,3017,4842,3233,4880,No story count read
+49,asbury_1890_s49-0069,1758,4876,1958,5160,A house or shop with no number
+49,asbury_1890_s49-0070,6861,4893,7018,5151,A house or shop with no number
+49,asbury_1890_s49-0072,5556,4901,5721,5238,"Readings of the address disagree: nothing, 809, nothing"
+49,asbury_1890_s49-0073,5710,4922,6192,5148,A house or shop with no number; Low confidence in stories: 0.70
+49,asbury_1890_s49-0075,7198,4942,7418,5309,A house or shop with no number; No story count read
+49,asbury_1890_s49-0079,2543,5232,2664,5323,Number changed on a later look: first read as 708
+49,asbury_1890_s49-0081,2841,5309,3014,5685,A house or shop with no number
+49,asbury_1890_s49-0087,7348,5559,7554,5711,A house or shop with no number; No story count read
+49,asbury_1890_s49-0089,5620,5624,5855,5746,"Readings of the address disagree: nothing, 807, nothing"
+49,asbury_1890_s49-0091,6924,5628,7152,5798,Low confidence in use: 0.72
+49,asbury_1890_s49-0092,3430,5727,3560,5903,No story count read
+49,asbury_1890_s49-0094,350,5799,887,6709,"Readings of the name disagree: N. E. Bucha, nothing, N. E. Buchan"
+49,asbury_1890_s49-0102,3730,5908,3827,6055,No story count read
+49,asbury_1890_s49-0103,762,5916,1147,6703,"Readings of the name disagree: E. Buchanon &, E. Buchanon, N. E. Buchanon & C"
+49,asbury_1890_s49-0106,4386,5939,4700,6144,"Readings of the address disagree: nothing, 802, nothing"
+49,asbury_1890_s49-0108,6611,6136,6773,6444,A house or shop with no number
+49,asbury_1890_s49-0111,6177,6227,6259,6315,No story count read
+49,asbury_1890_s49-0112,3299,6231,3388,6325,A house or shop with no number; No story count read; Low confidence in use: 0.62
+49,asbury_1890_s49-0114,5584,6315,6428,6636,"Readings of the use disagree: bl. sm. 1st and painting 2nd and storage 1st and wood shop 1st, bl. sm. and painting and storage and wood shop, bl.sm. 1st and painting 2nd and storage 1st and wood shop 1st; Low confidence in address: 0.72"
+49,asbury_1890_s49-0116,4677,6382,4856,6709,Later looks also saw another number: 811 and 800; Low confidence in use: 0.75; Low confidence in address: 0.70
+49,asbury_1890_s49-0117,4471,6391,4577,6649,A house or shop with no number
+49,asbury_1890_s49-0121,1538,7350,1963,7806,Low confidence in use: 0.70
+49,asbury_1890_s49-0123,4394,7410,4757,7763,A house or shop with no number; Low confidence in use: 0.70
+49,asbury_1890_s49-0124,3937,7431,4159,7761,Street number 806 does not fit the numbers nearby
+49,asbury_1890_s49-0126,795,7438,939,7693,Low confidence in name: 0.72
+49,asbury_1890_s49-0140,4495,7809,4696,7844,No story count read
+49,asbury_1890_s49-0145,1481,7952,1795,8140,"Readings of the address disagree: nothing, 708, nothing"
+49,asbury_1890_s49-0151,587,8167,813,8399,"Readings of the address disagree: nothing, 707, nothing"
+49,asbury_1890_s49-0153,4350,8307,4747,8506,Low confidence in use: 0.72
+49,asbury_1890_s49-0154,5618,8452,6017,8713,Low confidence in use: 0.75
+49,asbury_1890_s49-0157,5976,8509,6017,8587,No story count read
+49,asbury_1890_s49-0158,2738,8540,3130,8834,"Readings of the address disagree: nothing, 705, nothing"
+49,asbury_1890_s49-0160,4429,8581,4731,8769,"Readings of the address disagree: nothing, 704, nothing"
+49,asbury_1890_s49-0161,552,8584,822,8768,Number changed on a later look: first read as 765; Low confidence in use: 0.77
+49,asbury_1890_s49-0173,1091,8944,1247,9098,A house or shop with no number
+49,asbury_1890_s49-0174,6664,8972,6782,9203,Low confidence in address: 0.50
+49,asbury_1890_s49-0176,3469,9200,3694,9559,Low confidence in use: 0.75
+49,asbury_1890_s49-0178,4303,9213,4768,9504,"Readings of the address disagree: nothing, 700, 809 and 811"
+49,asbury_1890_s49-0181,5618,9237,6099,9515,Number changed on a later look: first read as 901 and 903; Low confidence in use: 0.75
+50,asbury_1890_s50-0001,5828,884,6856,1388,Low confidence in address: 0.72
+50,asbury_1890_s50-0002,5205,887,5659,1047,A house or shop with no number; Low confidence in use: 0.66
+50,asbury_1890_s50-0004,2115,1087,2347,1681,Low confidence in name: 0.75
+50,asbury_1890_s50-0005,880,1279,1235,1560,A house or shop with no number; Low confidence in use: 0.66
+50,asbury_1890_s50-0011,5198,1657,5810,2135,A house or shop with no number; Low confidence in use: 0.72
+50,asbury_1890_s50-0013,5858,1861,6060,2097,A house or shop with no number
+50,asbury_1890_s50-0015,3841,2087,3975,2336,Low confidence in stories: 0.66
+50,asbury_1890_s50-0019,6142,3069,6852,3402,"Readings of the use disagree: carriage mfy. and b. sm. 1st and wood wkg 1st and paint'g 2nd, carriage mfy. and b. sm. 1st and wood wk. 1st and paint'g 2d, carriage mfy. and b. sm. 1st and wood wk. 1st and paint'g 2nd; Low confidence in name: 0.72"
+50,asbury_1890_s50-0022,6584,3201,6849,3354,"Readings of the use disagree: b. sm. 1st and wood wk. and paint'g 2nd, b. sm. and wood w. and paint'g, b. sm. 1st and wood wk. 1st and paint'g 2nd; Low confidence in stories: 0.72"
+50,asbury_1890_s50-0023,6279,3356,6356,3401,No story count read
+50,asbury_1890_s50-0028,5739,3593,5994,3828,A house or shop with no number
+50,asbury_1890_s50-0032,6130,3798,6188,3819,No story count read
+50,asbury_1890_s50-0034,6095,3863,6339,4292,A house or shop with no number
+50,asbury_1890_s50-0041,1982,4136,2291,4615,Low confidence in use: 0.70
+50,asbury_1890_s50-0045,6372,4394,6844,4667,Street number 801 does not fit the numbers nearby
+50,asbury_1890_s50-0048,5734,4437,5890,4669,Low confidence in use: 0.70
+50,asbury_1890_s50-0051,2493,5639,2780,6059,A house or shop with no number
+50,asbury_1890_s50-0055,2593,6399,2651,6506,No story count read
+50,asbury_1890_s50-0056,4973,7448,5277,8837,A house or shop with no number; Low confidence in use: 0.72; Low confidence in name: 0.60
+50,asbury_1890_s50-0060,5055,7529,5202,7751,A house or shop with no number
+50,asbury_1890_s50-0061,2738,7536,2977,7969,Low confidence in use: 0.75
+50,asbury_1890_s50-0062,3975,8245,4415,8937,A house or shop with no number
+50,asbury_1890_s50-0063,4092,8245,4494,9030,No story count read
+50,asbury_1890_s50-0064,3116,8249,3296,8378,A house or shop with no number
+50,asbury_1890_s50-0065,4011,8310,4381,8685,A house or shop with no number; No story count read
+50,asbury_1890_s50-0066,1533,8551,1741,8970,A house or shop with no number
+50,asbury_1890_s50-0068,944,8759,1086,8918,A house or shop with no number
+50,asbury_1890_s50-0069,883,8761,1135,8971,No story count read
+50,asbury_1890_s50-0070,4934,8861,5290,9882,Low confidence in name: 0.50
+51,asbury_1890_s51-0001,5043,0,5421,2345,A house or shop with no number
+51,asbury_1890_s51-0011,802,1541,1130,1733,"Street number 1018, 1019 is outside the ranges the map's own index gives for this sheet; Low confidence in use: 0.70; Low confidence in address: 0.60"
+51,asbury_1890_s51-0012,745,1546,806,1733,No story count read; Low confidence in address: 0.66
+51,asbury_1890_s51-0014,5122,1936,5335,2284,A house or shop with no number
+51,asbury_1890_s51-0026,5889,3766,6092,4008,Number changed on a later look: first read as 159 1/2
+51,asbury_1890_s51-0028,5576,3884,5907,4169,"Readings of the stories disagree: 2, nothing, 1"
+51,asbury_1890_s51-0033,5748,4185,5897,4291,"Readings of the address disagree: 153 1/2, 153 1/3, 153"
+51,asbury_1890_s51-0038,6773,4425,6821,4462,No story count read
+51,asbury_1890_s51-0046,5659,4921,5894,5035,Low confidence in address: 0.77
+51,asbury_1890_s51-0050,4395,5099,4563,5239,A house or shop with no number
+51,asbury_1890_s51-0051,820,5114,1108,5660,Low confidence in use: 0.75
+51,asbury_1890_s51-0055,4395,5233,4562,5316,A house or shop with no number; Low confidence in use: 0.77
+51,asbury_1890_s51-0058,4394,5303,4559,5370,A house or shop with no number; Low confidence in use: 0.72
+51,asbury_1890_s51-0060,1167,5367,1312,5486,A house or shop with no number; Low confidence in use: 0.60
+51,asbury_1890_s51-0067,2687,5906,2816,6066,A house or shop with no number; Low confidence in stories: 0.77
+51,asbury_1890_s51-0070,6457,5982,6954,6394,A house or shop with no number; Low confidence in use: 0.50
+51,asbury_1890_s51-0085,4078,6897,4302,7218,"Readings of the use disagree: w. house, nothing, w. houses"
+51,asbury_1890_s51-0087,3763,6948,4187,7357,"Readings of the use disagree: w. houses, w. ho., w. ho's."
+51,asbury_1890_s51-0091,6546,6992,6950,7435,Low confidence in use: 0.66
+51,asbury_1890_s51-0095,3387,7180,3635,7456,Low confidence in use: 0.75
+51,asbury_1890_s51-0104,6087,7457,6946,8276,Low confidence in use: 0.77
+51,asbury_1890_s51-0106,5881,7484,5981,7625,Low confidence in use: 0.72; Low confidence in stories: 0.77
+51,asbury_1890_s51-0107,6945,7503,7070,7832,"Readings of the stories disagree: 3, nothing, nothing"
+51,asbury_1890_s51-0113,6943,7751,7027,7886,No story count read
+51,asbury_1890_s51-0114,6680,7762,6944,8028,No story count read
+51,asbury_1890_s51-0117,4400,7879,4586,8824,A house or shop with no number; No story count read
+51,asbury_1890_s51-0119,1490,7940,1790,8322,Low confidence in use: 0.72
+51,asbury_1890_s51-0121,6675,7996,6717,8045,No story count read
+51,asbury_1890_s51-0123,461,8169,782,8567,A house or shop with no number; No story count read
+51,asbury_1890_s51-0124,1188,8256,1414,8484,A house or shop with no number
+51,asbury_1890_s51-0127,2467,8871,2692,9036,Lot number 3 does not fit the numbers nearby
+51,asbury_1890_s51-0133,1639,9090,1771,9280,A house or shop with no number
+51,asbury_1890_s51-0136,1400,9197,1542,9390,A house or shop with no number
+51,asbury_1890_s51-0138,533,9256,837,9943,Low confidence in stories: 0.72
+51,asbury_1890_s51-0139,1268,9263,1413,9457,A house or shop with no number
+51,asbury_1890_s51-0140,1752,9316,1871,9420,A house or shop with no number
+51,asbury_1890_s51-0142,1029,9362,1185,9562,A house or shop with no number
+51,asbury_1890_s51-0143,587,9666,847,10035,No story count read
+52,asbury_1890_s52-0001,3322,0,3454,64,Low confidence in use: 0.60
+52,asbury_1890_s52-0012,5335,1305,5470,1566,Low confidence in use: 0.70
+52,asbury_1890_s52-0017,4441,2413,4610,2891,Low confidence in use: 0.70
+52,asbury_1890_s52-0031,3918,2991,4024,3152,A house or shop with no number
+52,asbury_1890_s52-0035,5162,3162,5413,3381,"Readings of the address disagree: nothing, 29, nothing"
+52,asbury_1890_s52-0045,532,3758,766,3988,"Readings of the address disagree: nothing, 101, nothing; Low confidence in use: 0.60"
+52,asbury_1890_s52-0049,2833,4134,3003,4302,A house or shop with no number
+52,asbury_1890_s52-0050,911,4172,1097,4359,"Readings of the address disagree: nothing, 102, nothing"
+52,asbury_1890_s52-0052,4464,4251,4684,4473,A house or shop with no number
+52,asbury_1890_s52-0055,2584,4374,2756,4547,A house or shop with no number
+52,asbury_1890_s52-0056,4191,4382,4384,4581,A house or shop with no number
+52,asbury_1890_s52-0061,4783,4781,4957,4968,Lot number 24 does not fit the numbers nearby
+52,asbury_1890_s52-0063,384,4867,671,5196,"Readings of the address disagree: nothing, 121, nothing"
+52,asbury_1890_s52-0065,1851,4919,2026,5094,A house or shop with no number
+52,asbury_1890_s52-0067,42,4934,481,5337,A house or shop with no number
+52,asbury_1890_s52-0070,4538,5069,4687,5213,Lot number 111 does not fit the numbers nearby
+52,asbury_1890_s52-0071,225,5120,285,5190,A house or shop with no number; No story count read
+52,asbury_1890_s52-0074,5114,5182,5285,5312,Lot number 112 does not fit the numbers nearby
+52,asbury_1890_s52-0082,168,5393,319,5558,A house or shop with no number
+52,asbury_1890_s52-0083,3706,5511,3905,5905,"Readings of the address disagree: nothing, 108, nothing"
+52,asbury_1890_s52-0084,3116,5594,3288,5894,Lot number 106 does not fit the numbers nearby
+52,asbury_1890_s52-0085,4805,5697,5006,5964,A house or shop with no number
+52,asbury_1890_s52-0086,4406,5728,4564,6013,A house or shop with no number; Low confidence in use: 0.75
+52,asbury_1890_s52-0087,4132,5812,4339,6133,Low confidence in use: 0.66
+52,asbury_1890_s52-0089,2388,6457,2545,6625,"Readings of the address disagree: nothing, 126, nothing"
+52,asbury_1890_s52-0090,2748,6721,2948,7034,A house or shop with no number
+52,asbury_1890_s52-0091,4075,6811,4316,7034,A house or shop with no number
+52,asbury_1890_s52-0092,3342,6866,3546,7033,A house or shop with no number
+52,asbury_1890_s52-0094,1407,6998,1598,7187,Lot number 17 does not fit the numbers nearby; Low confidence in use: 0.66
+52,asbury_1890_s52-0096,4890,7060,5032,7317,A house or shop with no number
+52,asbury_1890_s52-0105,4279,7882,4405,7978,No story count read
+52,asbury_1890_s52-0112,2950,8734,3083,8897,Lot number 9 does not fit the numbers nearby
+52,asbury_1890_s52-0114,7925,8908,8254,9169,A house or shop with no number
+52,asbury_1890_s52-0116,7991,8951,8039,9006,No story count read
+52,asbury_1890_s52-0121,953,9150,1115,9294,Low confidence in use: 0.60
+52,asbury_1890_s52-0125,3977,9367,4088,9611,"Readings of the address disagree: nothing, 30, nothing; Low confidence in use: 0.75"
+52,asbury_1890_s52-0129,2910,9528,3150,9832,Low confidence in use: 0.75
+52,asbury_1890_s52-0134,2754,9824,2899,10053,A house or shop with no number
+53,asbury_1890_s53-0006,6787,0,6899,177,Lot number 15 does not fit the numbers nearby
+53,asbury_1890_s53-0008,4639,744,4751,942,Lot number 26 does not fit the numbers nearby
+53,asbury_1890_s53-0032,7014,2355,7312,2485,Low confidence in use: 0.60
+53,asbury_1890_s53-0033,5878,2373,5916,2473,No story count read
+53,asbury_1890_s53-0036,7072,2507,7343,2607,"Readings of the address disagree: nothing, 121, nothing"
+53,asbury_1890_s53-0047,7120,2895,7218,2967,"Readings of the name disagree: The Crittin, nothing, The Critting"
+53,asbury_1890_s53-0053,7414,3112,7466,3239,No story count read
+53,asbury_1890_s53-0057,7185,3477,7262,3577,"Readings of the name disagree: Carolina Cottage, nothing, Caroline Cottage"
+53,asbury_1890_s53-0062,4138,3524,4295,3619,A house or shop with no number
+53,asbury_1890_s53-0069,4035,3903,4296,4028,A house or shop with no number
+53,asbury_1890_s53-0072,4085,4082,4296,4196,A house or shop with no number
+53,asbury_1890_s53-0076,5656,4289,5925,4422,Low confidence in use: 0.60
+53,asbury_1890_s53-0078,3993,4323,4246,4456,A house or shop with no number
+53,asbury_1890_s53-0079,5655,4360,5739,4422,Low confidence in name: 0.75
+53,asbury_1890_s53-0089,6363,4728,6595,4922,Low confidence in use: 0.70
+53,asbury_1890_s53-0092,4072,4869,4312,4963,"Readings of the address disagree: nothing, 3, nothing"
+53,asbury_1890_s53-0093,7174,4876,7425,4979,"Readings of the address disagree: nothing, 211, 112"
+53,asbury_1890_s53-0094,7421,4876,7459,4975,No story count read
+53,asbury_1890_s53-0095,4924,4917,5206,5047,"Readings of the address disagree: nothing, 16, 115"
+53,asbury_1890_s53-0102,7096,5278,7201,5384,"Readings of the name disagree: Washington H, Washington, Washington House"
+53,asbury_1890_s53-0105,5314,5494,5503,5586,A house or shop with no number
+53,asbury_1890_s53-0124,6195,6233,6311,6393,A house or shop with no number
+53,asbury_1890_s53-0128,7142,6665,7236,6711,No story count read
+53,asbury_1890_s53-0132,3748,6969,3849,7144,A house or shop with no number
+53,asbury_1890_s53-0135,6004,7419,6299,7584,A house or shop with no number
+53,asbury_1890_s53-0138,5616,7703,5779,7912,A house or shop with no number
+53,asbury_1890_s53-0139,7213,7813,7485,8052,No story count read
+53,asbury_1890_s53-0140,5859,7814,6068,7977,A house or shop with no number; Low confidence in use: 0.77
+53,asbury_1890_s53-0143,5085,7859,5319,8095,A house or shop with no number
+53,asbury_1890_s53-0144,4813,7869,4999,8134,A house or shop with no number
+53,asbury_1890_s53-0145,4509,7988,4638,8173,A house or shop with no number; Low confidence in use: 0.70
+53,asbury_1890_s53-0146,4282,8076,4404,8202,"Readings of the address disagree: 6, nothing, nothing"
+53,asbury_1890_s53-0150,5589,8480,6439,9051,No story count read
+53,asbury_1890_s53-0152,7083,8958,7471,9229,No story count read
+53,asbury_1890_s53-0153,6297,9171,6552,9332,No story count read
+53,asbury_1890_s53-0154,6121,9386,6296,9514,No story count read; Also drawn on sheet 51
+54,asbury_1890_s54-0002,2836,20,2982,251,"Readings of the address disagree: nothing, 8, nothing"
+54,asbury_1890_s54-0003,3232,34,3499,278,Lot number 10 does not fit the numbers nearby
+54,asbury_1890_s54-0004,3743,42,3856,256,"Readings of the address disagree: nothing, 11, nothing"
+54,asbury_1890_s54-0005,4018,51,4122,252,"Readings of the address disagree: nothing, 12, nothing"
+54,asbury_1890_s54-0009,4268,118,4372,260,"Readings of the address disagree: nothing, 13, nothing"
+54,asbury_1890_s54-0012,4525,147,4621,302,Lot number 14 does not fit the numbers nearby
+54,asbury_1890_s54-0015,347,256,555,373,A house or shop with no number; No story count read
+54,asbury_1890_s54-0016,296,257,328,376,A house or shop with no number; No story count read; Low confidence in use: 0.62
+54,asbury_1890_s54-0018,3782,902,3894,1149,A house or shop with no number
+54,asbury_1890_s54-0019,1265,904,1445,1199,"Readings of the address disagree: nothing, 28, nothing; Low confidence in use: 0.72"
+54,asbury_1890_s54-0021,3195,935,3300,1083,"Readings of the address disagree: nothing, 34, nothing"
+54,asbury_1890_s54-0023,1786,936,1898,1115,"Readings of the address disagree: nothing, 30, nothing"
+54,asbury_1890_s54-0024,2891,937,2989,1103,"Readings of the address disagree: nothing, 33, nothing"
+54,asbury_1890_s54-0025,4467,1048,4563,1196,"Readings of the address disagree: nothing, 16, nothing"
+54,asbury_1890_s54-0026,5973,1130,6177,1392,A house or shop with no number
+54,asbury_1890_s54-0027,948,1323,1148,1430,A house or shop with no number
+54,asbury_1890_s54-0029,5680,1352,5849,1565,"Readings of the address disagree: nothing, 37, nothing"
+54,asbury_1890_s54-0032,955,1626,1145,1759,A house or shop with no number; Low confidence in stories: 0.66
+54,asbury_1890_s54-0034,5112,1720,5284,1875,A house or shop with no number
+54,asbury_1890_s54-0038,5189,1865,5358,2016,A house or shop with no number
+54,asbury_1890_s54-0039,4787,1896,4979,2108,"Readings of the address disagree: nothing, 34, nothing"
+54,asbury_1890_s54-0040,4767,1899,4818,1954,No story count read
+54,asbury_1890_s54-0042,5274,2017,5442,2168,A house or shop with no number
+54,asbury_1890_s54-0043,562,2018,830,2125,A house or shop with no number
+54,asbury_1890_s54-0044,7246,2255,7484,2333,A house or shop with no number; Low confidence in use: 0.60
+54,asbury_1890_s54-0048,304,2408,514,2503,A house or shop with no number
+54,asbury_1890_s54-0049,513,2416,608,2481,Low confidence in stories: 0.62
+54,asbury_1890_s54-0050,725,2420,861,2505,A house or shop with no number; Low confidence in use: 0.62
+54,asbury_1890_s54-0053,7508,2588,7784,2717,A house or shop with no number
+54,asbury_1890_s54-0054,659,2607,792,2705,A house or shop with no number
+54,asbury_1890_s54-0055,1557,2608,1737,2840,A house or shop with no number
+54,asbury_1890_s54-0056,1452,2673,1609,2884,"Readings of the address disagree: nothing, 4, nothing"
+54,asbury_1890_s54-0057,3548,2719,3784,3042,A house or shop with no number
+54,asbury_1890_s54-0059,7066,2910,7166,3083,Low confidence in use: 0.75
+54,asbury_1890_s54-0061,569,2918,793,3127,"Readings of the address disagree: nothing, 1, 7"
+54,asbury_1890_s54-0063,345,3013,549,3125,A house or shop with no number
+54,asbury_1890_s54-0064,2559,3046,2857,3386,"Readings of the address disagree: nothing, 26, nothing"
+54,asbury_1890_s54-0067,2049,3302,2242,3572,Low confidence in use: 0.72
+54,asbury_1890_s54-0070,749,3591,838,3712,"Readings of the address disagree: nothing, 20, nothing"
+54,asbury_1890_s54-0071,853,3591,937,3710,A house or shop with no number
+54,asbury_1890_s54-0073,1056,3614,1148,3773,Low confidence in use: 0.75
+54,asbury_1890_s54-0076,1766,3624,1947,3852,A house or shop with no number
+54,asbury_1890_s54-0077,1559,3656,1705,3841,"Readings of the address disagree: nothing, 22, nothing"
+54,asbury_1890_s54-0080,409,3782,646,3965,"Readings of the address disagree: nothing, 17, nothing; Low confidence in use: 0.70"
+54,asbury_1890_s54-0086,384,4084,818,4306,"Readings of the address disagree: nothing, 16, nothing"
+54,asbury_1890_s54-0088,3895,4248,4127,4619,Low confidence in use: 0.70
+54,asbury_1890_s54-0089,3626,4426,3844,4774,"Readings of the address disagree: nothing, 12, 72"
+54,asbury_1890_s54-0090,337,4465,640,4608,A house or shop with no number
+54,asbury_1890_s54-0093,5169,4593,5401,4894,"Readings of the address disagree: nothing, 41"
+54,asbury_1890_s54-0096,7516,4618,7723,4737,"Readings of the address disagree: nothing, 18"
+54,asbury_1890_s54-0097,4974,4697,5237,5028,"Readings of the address disagree: nothing, 40"
+54,asbury_1890_s54-0099,3275,4777,3432,4962,"Readings of the address disagree: nothing, 11"
+54,asbury_1890_s54-0100,562,4796,689,4894,A house or shop with no number; No story count read
+54,asbury_1890_s54-0103,2846,4922,3057,5205,"Readings of the address disagree: nothing, 9"
+54,asbury_1890_s54-0104,522,4935,708,5070,A house or shop with no number
+54,asbury_1890_s54-0105,7616,4942,7768,5120,"Readings of the address disagree: nothing, 17"
+54,asbury_1890_s54-0108,2580,5008,2799,5336,"Readings of the address disagree: nothing, 8; Low confidence in use: 0.75"
+54,asbury_1890_s54-0111,6719,5119,6872,5338,Low confidence in use: 0.77
+54,asbury_1890_s54-0112,2323,5172,2527,5505,"Readings of the address disagree: nothing, 7"
+54,asbury_1890_s54-0119,1954,5323,2215,5665,"Readings of the address disagree: nothing, 6"
+54,asbury_1890_s54-0120,342,5335,613,5538,"Readings of the address disagree: nothing, 12"
+54,asbury_1890_s54-0121,3741,5389,3988,5671,"Readings of the address disagree: nothing, 36"
+54,asbury_1890_s54-0125,1881,5422,1992,5513,No story count read
+54,asbury_1890_s54-0126,7498,5445,7747,5750,"Readings of the address disagree: nothing, 15"
+54,asbury_1890_s54-0127,1933,5469,2106,5703,"Readings of the address disagree: nothing, 6"
+54,asbury_1890_s54-0128,1905,5505,2191,5763,No story count read
+54,asbury_1890_s54-0131,1538,5605,1660,5919,"Readings of the address disagree: nothing, 4"
+54,asbury_1890_s54-0132,3489,5633,3614,5785,"Readings of the address disagree: nothing, 35"
+54,asbury_1890_s54-0133,3387,5639,3530,5808,A house or shop with no number; Low confidence in use: 0.77
+54,asbury_1890_s54-0139,3104,5769,3353,6115,A house or shop with no number
+54,asbury_1890_s54-0142,2710,5949,2929,6258,"Readings of the address disagree: nothing, 32"
+54,asbury_1890_s54-0145,4144,6114,4331,6322,Lot number 36 does not fit the numbers nearby
+54,asbury_1890_s54-0146,6169,6166,6394,6458,"Readings of the address disagree: nothing, 18"
+54,asbury_1890_s54-0147,5738,6168,6007,6516,A house or shop with no number
+54,asbury_1890_s54-0149,2349,6188,2608,6521,"Readings of the address disagree: nothing, 31"
+54,asbury_1890_s54-0151,1310,6436,1417,6689,"Readings of the address disagree: nothing, 28"
+54,asbury_1890_s54-0152,2053,6444,2290,6740,A house or shop with no number
+54,asbury_1890_s54-0154,332,6470,632,6587,"Readings of the address disagree: nothing, 10"
+54,asbury_1890_s54-0155,3737,6479,4034,6735,Lot number 12 does not fit the numbers nearby
+54,asbury_1890_s54-0158,3097,6612,3288,6866,Low confidence in use: 0.60
+54,asbury_1890_s54-0160,4744,6633,4983,6976,A house or shop with no number
+54,asbury_1890_s54-0161,1618,6667,1804,6936,A house or shop with no number
+54,asbury_1890_s54-0163,368,6718,702,6874,A house or shop with no number
+54,asbury_1890_s54-0166,7313,6826,7616,6999,"Readings of the address disagree: nothing, 12"
+54,asbury_1890_s54-0167,3158,6850,3355,7036,A house or shop with no number
+54,asbury_1890_s54-0168,6777,6872,6960,7208,A house or shop with no number; Low confidence in use: 0.75
+54,asbury_1890_s54-0172,282,6998,593,7077,A house or shop with no number
+54,asbury_1890_s54-0174,4494,7124,4678,7344,"Readings of the address disagree: nothing, 13"
+54,asbury_1890_s54-0176,360,7193,743,7376,"Readings of the address disagree: nothing, 8"
+54,asbury_1890_s54-0178,2433,7226,2682,7484,Lot number 30 does not fit the numbers nearby; Low confidence in use: 0.75
+54,asbury_1890_s54-0179,7224,7226,7535,7405,"Readings of the address disagree: nothing, 11"
+54,asbury_1890_s54-0180,4109,7233,4386,7554,"Readings of the address disagree: nothing, 12"
+54,asbury_1890_s54-0185,7201,7446,7468,7604,"Readings of the address disagree: nothing, 10"
+54,asbury_1890_s54-0186,6256,7466,6495,7602,A house or shop with no number
+54,asbury_1890_s54-0188,3825,7516,4010,7738,"Readings of the address disagree: nothing, 11"
+54,asbury_1890_s54-0191,245,7613,699,7740,A house or shop with no number
+54,asbury_1890_s54-0192,7177,7616,7479,7797,"Readings of the address disagree: nothing, 9"
+54,asbury_1890_s54-0195,332,7740,592,7867,"Readings of the address disagree: nothing, 6"
+54,asbury_1890_s54-0199,1640,7762,2092,8134,"Readings of the address disagree: 6 1/3, 61/3"
+54,asbury_1890_s54-0201,2604,7770,2879,8092,"Readings of the use disagree: d and cottages, d, dwelling"
+54,asbury_1890_s54-0202,6079,7819,6401,8090,"Readings of the address disagree: nothing, 13"
+54,asbury_1890_s54-0215,1983,8036,2209,8327,A house or shop with no number
+54,asbury_1890_s54-0217,2637,8079,2944,8385,"Readings of the address disagree: nothing, 8; Low confidence in use: 0.70; Low confidence in stories: 0.66"
+54,asbury_1890_s54-0220,4888,8157,5227,8347,"Readings of the address disagree: nothing, 5"
+54,asbury_1890_s54-0221,6710,8159,6819,8293,No story count read
+54,asbury_1890_s54-0222,345,8162,621,8379,"Readings of the address disagree: nothing, 5"
+54,asbury_1890_s54-0223,2327,8169,2628,8535,"Readings of the address disagree: nothing, 7"
+54,asbury_1890_s54-0226,7047,8255,7342,8399,A house or shop with no number
+54,asbury_1890_s54-0229,4063,8355,4249,8562,"Readings of the address disagree: nothing, 30"
+54,asbury_1890_s54-0230,4845,8360,5183,8542,"Readings of the address disagree: nothing, 4"
+54,asbury_1890_s54-0231,7017,8363,7311,8573,"Readings of the address disagree: nothing, 6"
+54,asbury_1890_s54-0232,2149,8394,2331,8657,"Readings of the address disagree: nothing, 6"
+54,asbury_1890_s54-0234,3851,8407,4171,8805,"Readings of the address disagree: nothing, 29"
+54,asbury_1890_s54-0236,307,8539,591,8655,"Readings of the address disagree: nothing, 4"
+54,asbury_1890_s54-0238,5938,8557,6244,8777,"Readings of the address disagree: nothing, 10"
+54,asbury_1890_s54-0240,4763,8566,5137,8771,"Readings of the address disagree: nothing, 3"
+54,asbury_1890_s54-0241,1768,8574,1980,8855,"Readings of the address disagree: nothing, 5"
+54,asbury_1890_s54-0243,3643,8610,3817,8816,"Readings of the address disagree: nothing, 28"
+54,asbury_1890_s54-0250,6937,8768,7204,8998,"Readings of the address disagree: nothing, 4"
+54,asbury_1890_s54-0251,1432,8801,1638,9054,"Readings of the address disagree: nothing, 4"
+54,asbury_1890_s54-0254,778,8881,852,8952,No story count read
+54,asbury_1890_s54-0256,1093,8894,1326,9217,A house or shop with no number
+54,asbury_1890_s54-0260,720,8996,922,9253,A house or shop with no number
+54,asbury_1890_s54-0262,3979,9147,4117,9373,"Readings of the address disagree: nothing, 6"
+54,asbury_1890_s54-0264,6788,9391,7118,9560,"Readings of the address disagree: nothing, 2"
+54,asbury_1890_s54-0266,6598,9483,6639,9517,No story count read
+54,asbury_1890_s54-0268,6672,9517,7088,9736,"Readings of the address disagree: nothing, 1"
+55,asbury_1890_s55-0001,1723,1393,2138,1634,"Readings of the address disagree: nothing, 12; Readings of the use disagree: d., h., dwelling"
+55,asbury_1890_s55-0002,908,1613,1056,1753,Low confidence in stories: 0.50
+55,asbury_1890_s55-0004,6609,1746,6776,1876,"Readings of the address disagree: nothing, 19; Low confidence in use: 0.60"
+55,asbury_1890_s55-0007,1942,2180,2303,2371,A house or shop with no number; Low confidence in use: 0.60
+55,asbury_1890_s55-0008,283,2264,592,2454,Low confidence in use: 0.66
+55,asbury_1890_s55-0012,1907,2718,2086,2832,Low confidence in stories: 0.77
+55,asbury_1890_s55-0014,402,2791,661,2978,A house or shop with no number; Low confidence in use: 0.55
+55,asbury_1890_s55-0015,1433,2797,1703,2988,Low confidence in stories: 0.72
+55,asbury_1890_s55-0016,1307,2845,1457,3009,No story count read
+55,asbury_1890_s55-0017,5499,2923,5821,3075,"Readings of the address disagree: nothing, 33; Readings of the stories disagree: 0.5, 1.5, 2; Low confidence in use: 0.62; Low confidence in name: 0.70"
+55,asbury_1890_s55-0019,4336,2979,4723,3220,"Readings of the address disagree: nothing, 16"
+55,asbury_1890_s55-0020,2220,3102,2485,3497,"Readings of the address disagree: 11, 6 and 14"
+55,asbury_1890_s55-0022,6560,3187,6922,3297,"Readings of the address disagree: nothing, 16; Low confidence in use: 0.70"
+55,asbury_1890_s55-0023,494,3267,813,3510,Low confidence in use: 0.60; Low confidence in stories: 0.77
+55,asbury_1890_s55-0026,5503,3336,5706,3459,"Readings of the address disagree: nothing, 32"
+55,asbury_1890_s55-0027,6574,3357,6923,3471,"Readings of the address disagree: nothing, 15"
+55,asbury_1890_s55-0030,1750,3677,1903,3866,"Readings of the address disagree: nothing, 4; Low confidence in use: 0.50"
+55,asbury_1890_s55-0031,4015,3742,4146,4086,Low confidence in stories: 0.66
+55,asbury_1890_s55-0032,4498,3779,4655,3883,"Readings of the address disagree: nothing, 14; Low confidence in use: 0.45"
+55,asbury_1890_s55-0033,6543,3779,6911,3990,Low confidence in use: 0.60
+55,asbury_1890_s55-0034,647,3820,873,4088,"Readings of the address disagree: nothing, 13; Low confidence in use: 0.72"
+55,asbury_1890_s55-0037,643,4083,932,4233,"Readings of the address disagree: nothing, 13; Low confidence in use: 0.60"
+55,asbury_1890_s55-0038,3353,4109,3499,4217,"Readings of the address disagree: nothing, 33"
+55,asbury_1890_s55-0042,3302,4519,3646,4729,Low confidence in use: 0.70
+55,asbury_1890_s55-0043,6055,5304,6171,5553,"Readings of the address disagree: 73 1/2, 75 1/2; Low confidence in stories: 0.72"
+55,asbury_1890_s55-0048,3875,5462,4008,5619,Low confidence in stories: 0.72
+55,asbury_1890_s55-0053,3861,5675,4010,5931,Low confidence in stories: 0.66
+55,asbury_1890_s55-0055,6615,5964,6841,6078,A house or shop with no number
+55,asbury_1890_s55-0057,3325,5976,3634,6225,"Readings of the address disagree: nothing, 30"
+55,asbury_1890_s55-0058,4328,5994,4730,6200,Low confidence in use: 0.72
+55,asbury_1890_s55-0062,4281,6357,4625,6583,"Readings of the address disagree: nothing, 8; Low confidence in use: 0.60"
+55,asbury_1890_s55-0063,2302,6389,2480,6598,"Readings of the address disagree: nothing, 8"
+55,asbury_1890_s55-0064,3537,6462,3625,6499,No story count read
+55,asbury_1890_s55-0065,4318,6725,4724,6931,Low confidence in use: 0.75
+55,asbury_1890_s55-0066,6609,6761,6898,6955,"Readings of the address disagree: nothing, 7"
+55,asbury_1890_s55-0072,2187,7124,2571,7381,"Readings of the address disagree: nothing, 6; Low confidence in use: 0.70"
+55,asbury_1890_s55-0074,1123,7302,1517,7455,Low confidence in use: 0.60
+55,asbury_1890_s55-0076,4389,7489,4719,7691,"Readings of the address disagree: nothing, 5; Low confidence in use: 0.55"
+55,asbury_1890_s55-0079,1121,7504,1508,7752,Low confidence in stories: 0.72
+55,asbury_1890_s55-0080,3296,7505,3652,7733,Low confidence in use: 0.60
+55,asbury_1890_s55-0081,2181,7511,2570,7717,"Readings of the address disagree: nothing, 5"
+55,asbury_1890_s55-0086,4008,7707,4108,7886,"Readings of the address disagree: 5 1/2, 25 1/2"
+55,asbury_1890_s55-0090,2197,7912,2569,8169,"Readings of the address disagree: nothing, 4; Low confidence in use: 0.50"
+55,asbury_1890_s55-0091,5451,7929,5899,8211,Low confidence in use: 0.60
+55,asbury_1890_s55-0092,1841,7967,1962,8176,Low confidence in stories: 0.60
+55,asbury_1890_s55-0095,1840,8460,2089,8682,Low confidence in stories: 0.77
+55,asbury_1890_s55-0096,3295,8698,3709,8931,Low confidence in use: 0.72
+55,asbury_1890_s55-0097,2220,8701,2575,8913,Low confidence in use: 0.70
+55,asbury_1890_s55-0098,1839,8816,2011,9035,"Readings of the address disagree: 2 1/2, nothing"
+55,asbury_1890_s55-0100,3863,8921,4007,9081,Low confidence in stories: 0.60
+55,asbury_1890_s55-0102,2285,9077,2580,9386,"Readings of the address disagree: nothing, 1"
+55,asbury_1890_s55-0104,1838,9177,1982,9430,A house or shop with no number
+55,asbury_1890_s55-0105,1129,9258,1527,9451,"Readings of the address disagree: nothing, 1"
+55,asbury_1890_s55-0107,1841,9431,1979,9478,No story count read
+56,asbury_1890_s56-0001,3144,1149,3421,1361,"Readings of the address disagree: nothing, 44"
+56,asbury_1890_s56-0002,4174,1209,4428,1396,"Readings of the address disagree: nothing, 21"
+56,asbury_1890_s56-0003,2003,1585,2264,1784,"Readings of the address disagree: nothing, 20; Low confidence in use: 0.75"
+56,asbury_1890_s56-0004,939,2379,1088,2559,"Readings of the address disagree: nothing, 18"
+56,asbury_1890_s56-0005,4162,2548,4391,2722,A house or shop with no number; Low confidence in use: 0.60
+56,asbury_1890_s56-0007,3179,2766,3357,2873,"Readings of the address disagree: nothing, 40"
+56,asbury_1890_s56-0008,1944,2782,2230,2985,"Readings of the address disagree: nothing, 17"
+56,asbury_1890_s56-0009,939,2821,1272,2984,"Readings of the address disagree: nothing, 17"
+56,asbury_1890_s56-0010,922,3157,1316,3361,"Readings of the address disagree: nothing, 16"
+56,asbury_1890_s56-0011,2046,3185,2263,3332,"Readings of the address disagree: nothing, 16"
+56,asbury_1890_s56-0013,3203,3344,3384,3497,"Readings of the address disagree: nothing, 39"
+56,asbury_1890_s56-0015,938,3950,1302,4154,"Readings of the address disagree: nothing, 14"
+56,asbury_1890_s56-0017,2041,4072,2284,4180,"Readings of the address disagree: nothing, 14"
+56,asbury_1890_s56-0019,3817,4178,4000,4327,Low confidence in stories: 0.72
+56,asbury_1890_s56-0021,1495,5530,1611,5633,"Readings of the address disagree: 11 1/2, 111 1/2"
+56,asbury_1890_s56-0022,962,5629,1275,5818,"Readings of the address disagree: nothing, 11"
+56,asbury_1890_s56-0023,1493,5634,1610,5789,"Readings of the address disagree: 111 1/2, 11 1/2"
+56,asbury_1890_s56-0025,5534,7154,5826,7269,"Readings of the address disagree: nothing, 31"
+56,asbury_1890_s56-0027,3159,7390,3491,7555,"Readings of the address disagree: nothing, 29"
+56,asbury_1890_s56-0028,3664,7501,3796,7673,A house or shop with no number
+56,asbury_1890_s56-0029,918,7720,1213,7902,"Readings of the address disagree: nothing, 5"
+56,asbury_1890_s56-0030,1877,7945,2045,8049,A house or shop with no number
+56,asbury_1890_s56-0037,4235,9397,4479,9585,"Readings of the address disagree: nothing, 1"
+57,asbury_1890_s57-0001,7053,670,8368,1686,A house or shop with no number; No story count read; Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0002,1536,705,1659,854,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0003,1773,767,2584,864,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0004,444,771,4385,3539,A house or shop with no number; Very large: may not be one building; Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0005,1776,860,2488,955,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0006,1531,869,1965,1832,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0007,5818,870,5934,975,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0008,1659,874,1736,1567,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0009,1818,984,2184,1186,Low confidence in stories: 0.75; Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0010,2438,988,2483,1372,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0011,1773,993,1808,1369,No story count read; Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0012,2427,999,2449,1117,No story count read; Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0013,6030,1120,6133,1466,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0014,5378,1128,5461,1447,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0015,5501,1130,5582,1447,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0016,5619,1131,5704,1448,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0017,4454,1132,7149,2232,A house or shop with no number; Low confidence in use: 0.70; Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0018,6553,1137,6798,1202,No story count read; Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0019,1999,1157,2114,1187,No story count read; Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0020,1891,1162,1984,1186,No story count read; Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0021,2426,1196,2448,1311,No story count read; Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0022,5730,1308,5807,1448,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0023,5835,1313,5909,1450,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0024,2427,1314,2447,1371,No story count read; Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0025,5937,1316,6009,1449,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0026,1886,1380,1962,1569,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0027,1776,1398,1844,1567,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0028,2400,1402,2479,1891,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0029,2297,1403,2375,1889,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0030,1988,1420,2066,1887,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0031,2096,1420,2171,1887,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0032,2194,1420,2265,1888,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0033,1556,2051,1635,2161,No story count read; Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0034,2924,2135,3056,2214,No story count read; Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0035,5944,5490,6028,5875,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0036,6057,5494,6147,5877,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0037,5821,5495,8368,6541,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0038,6291,5497,6388,5880,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0039,6418,5499,6512,5882,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0040,6781,5505,6874,5888,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0041,6911,5510,6997,5891,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0042,7018,5512,7105,5893,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0043,7106,5514,7215,5896,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0044,7251,5517,7337,5899,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0045,7370,5520,7462,5900,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0046,7485,5522,7569,5902,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0047,7592,5525,7678,5904,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0048,5792,7297,8368,9076,A house or shop with no number; Low confidence in name: 0.70; Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0049,753,7369,830,7693,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0050,865,7370,959,7694,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0051,976,7370,1050,7695,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0052,1082,7372,1163,7695,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0053,1192,7372,1279,7696,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0054,1317,7373,1398,7696,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0055,1435,7374,1517,7697,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0056,1554,7376,1634,7699,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0057,1664,7378,1744,7699,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0058,1779,7379,1855,7700,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0059,1888,7380,1965,7701,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0060,1993,7381,2077,7701,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0061,2112,7382,2208,7703,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0062,3845,7391,3923,7762,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0063,3948,7391,4022,7763,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0064,4043,7391,4119,7764,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0065,4140,7392,4214,7765,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0066,4233,7392,4316,7766,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0067,4340,7392,4424,7767,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0068,4452,7393,4543,7770,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0069,4564,7393,4645,7770,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0070,4672,7394,4752,7771,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0071,3184,7395,5731,8405,A house or shop with no number; Low confidence in stories: 0.72; Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0072,5028,7396,5110,7777,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0073,434,7512,3121,7942,A house or shop with no number; No story count read; Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0074,6666,7902,6735,8275,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0075,6753,7904,6823,8277,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0076,6842,7905,6924,8276,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0077,7243,7911,7329,8281,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0078,7777,7912,7879,8287,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0079,7462,7913,7546,8283,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0080,7550,7914,7649,8285,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0081,7993,7916,8091,8288,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0082,7892,7919,7989,8288,Boardwalk sheet: may not be a building
+57,asbury_1890_s57-0083,6937,7929,7010,8278,Boardwalk sheet: may not be a building

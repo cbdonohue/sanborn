@@ -1,0 +1,37 @@
+{
+ "sheet": "asbury_1890_s39.tif",
+ "crs": "EPSG:4326",
+ "model": "affine",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   1.1860401251078174e-07,
+   4.534855274393846e-07,
+   -74.00878552366835
+  ],
+  [
+   3.372946210559484e-07,
+   -9.117512186118935e-08,
+   40.216248767588446
+  ]
+ ],
+ "start": "mapsnap, without a person",
+ "px_per_ft": [
+  7.635,
+  7.861
+ ],
+ "bearing_of_right_deg": 15.09,
+ "streets": {
+  "Cookman Avenue": 27,
+  "Grand Avenue": 21,
+  "Heck Street": 13,
+  "Monroe Avenue": 16,
+  "Sewall Avenue": 20
+ },
+ "rms_ft": 1.86,
+ "check_against_todays_buildings": {
+  "places": 114,
+  "median_ft": 4.4,
+  "p80_ft": 12.6
+ }
+}

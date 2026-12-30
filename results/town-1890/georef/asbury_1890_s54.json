@@ -1,0 +1,30 @@
+{
+ "sheet": "asbury_1890_s54.tif",
+ "crs": "EPSG:4326",
+ "model": "similarity",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   5.246454799182679e-08,
+   4.6616049267713484e-07,
+   -74.02111631581778
+  ],
+  [
+   3.573322727842082e-07,
+   -4.02163556736673e-08,
+   40.21501363963025
+  ]
+ ],
+ "start": "mapsnap, without a person",
+ "px_per_ft": [
+  7.634,
+  7.634
+ ],
+ "bearing_of_right_deg": 6.42,
+ "streets": {
+  "Prospect Avenue": 8,
+  "Union Avenue": 26
+ },
+ "rms_ft": 1.0,
+ "check_against_todays_buildings": null
+}

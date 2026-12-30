@@ -1,0 +1,35 @@
+{
+ "sheet": "asbury_1890_s53.tif",
+ "crs": "EPSG:4326",
+ "model": "similarity",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   4.595365078802078e-08,
+   4.684672653907441e-07,
+   -74.02145411589865
+  ],
+  [
+   3.5910051430080865e-07,
+   -3.5225470061849205e-08,
+   40.21232848605845
+  ]
+ ],
+ "start": "mapsnap, without a person",
+ "px_per_ft": [
+  7.608,
+  7.608
+ ],
+ "bearing_of_right_deg": 5.6,
+ "streets": {
+  "Adams Street": 35,
+  "Springwood Avenue": 51,
+  "Sylvan Avenue": 10
+ },
+ "rms_ft": 0.97,
+ "check_against_todays_buildings": {
+  "places": 48,
+  "median_ft": 9.4,
+  "p80_ft": 17.5
+ }
+}

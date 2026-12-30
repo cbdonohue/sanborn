@@ -1,0 +1,35 @@
+{
+ "sheet": "asbury_1890_s56.tif",
+ "crs": "EPSG:4326",
+ "model": "similarity",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   1.1902363470916782e-07,
+   4.2805182092227955e-07,
+   -74.0195710721803
+  ],
+  [
+   3.281203200235925e-07,
+   -9.123678770247373e-08,
+   40.22025058481292
+  ]
+ ],
+ "start": "mapsnap, without a person",
+ "px_per_ft": [
+  8.06,
+  8.06
+ ],
+ "bearing_of_right_deg": 15.54,
+ "streets": {
+  "Asbury Avenue": 49,
+  "Comstock Street": 37,
+  "Sewall Avenue": 54
+ },
+ "rms_ft": 0.89,
+ "check_against_todays_buildings": {
+  "places": 55,
+  "median_ft": 10.2,
+  "p80_ft": 16.3
+ }
+}
