@@ -26,16 +26,17 @@ class Index:
 
     def streets(self, sheet, n):
         """Streets on the sheet that can have this number. A starred range is one side only."""
-        return [s for s, lo, hi, one in self.ranges.get(str(sheet), [])
+        return [s for s, lo, hi, one in self.ranges.get(str(sheet).rstrip("b"), [])
                 if lo <= n <= hi and not (one and (n - lo) % 2)]
 
     def arbitrary(self, sheet, numbers):
         """Numbers Sanborn made up: they run 1, 2, 3 and start again on each block. Numbers under
         100 are real only where the index prints such a range for the sheet, and streets without
         real numbers have no range at all."""
-        if str(sheet) not in self.ranges or not numbers:
+        sheet = str(sheet).rstrip("b")        # an inset map shares its sheet's index
+        if sheet not in self.ranges or not numbers:
             return False
-        return not self.ranges[str(sheet)] or max(numbers) < 100 and not any(
+        return not self.ranges[sheet] or max(numbers) < 100 and not any(
             self.streets(sheet, n) for n in numbers)
 
 
@@ -138,7 +139,7 @@ def misfits(feats, sheet, index):
     for f in feats:
         p = f["properties"]
         bad = [n for n in review.numbers(p["address"])
-               if str(sheet) in index.ranges and not index.streets(sheet, n)]
+               if str(sheet).rstrip("b") in index.ranges and not index.streets(sheet, n)]
         if bad:
             out.setdefault(p["id"], []).append(
                 f"Street number {', '.join(map(str, bad))} is outside the ranges the map's own "

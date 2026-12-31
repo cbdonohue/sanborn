@@ -469,7 +469,7 @@ def main():
     p.set_defaults(fn=cmd_export)
     p = sub.add_parser("town", help="every sheet of the volume, without a person: config/town.yaml")
     p.add_argument("--config", default="config/town.yaml", help="the volume, such as config/town-1905.yaml")
-    p.add_argument("--sheets", type=int, nargs="+", help="only these sheets")
+    p.add_argument("--sheets", nargs="+", help="only these sheets, such as 21 20b")
     p.add_argument("--mapsnap", metavar="FOLDER", help="a copy of mapsnap, for the rough placement")
     p.add_argument("--reader", help="a name from config/reader.yaml")
     p.add_argument("--yes", action="store_true", help="run the paid part; without this, only count")

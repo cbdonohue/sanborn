@@ -43,6 +43,10 @@ prompts:                       # what this volume draws differently: [text in re
   - ["an 1890 Sanborn", "a 1905 Sanborn"]
   - ["Dwg. = dwelling,", "D. = dwelling, F. = flat, Restr't = restaurant, Gro. = grocery,"]
   - ["a boxed digit (skylight), and long street numbers.", "a boxed digit (skylight), a height in feet such as 38', a row of 8, 12 or 16 (wall thickness in inches), and long street numbers."]
+insets:                        # a second map in one corner, as sheet pixels: becomes 20b, 33b, 39b
+  20: [[0, 0], [8442, 0], [8442, 3966], [0, 3966]]
+  33: [[0, 0], [4110, 0], [4110, 1500], [2570, 2698], [0, 2698]]
+  39: [[4219, 0], [8348, 0], [8348, 4969], [4219, 4969]]
 finished: []
 unplaced: []
 fetch: {tile_px: 1536, at_once: 3, tries: 3}
@@ -58,7 +62,7 @@ place:                         # on top of the values under fit in georef.yaml
   shift_ft: 700                # how far to look for a better block
 looks:                         # further readings use other crops, so they are not the same picture
   number: {margin_px: 260, scale: 2, max_edge_px: 1568}     # second look at the number
-  number_again: {margin_px: 200, scale: 3, max_edge_px: 1568}
+  number_again: {margin_px: 330, scale: 2, max_edge_px: 1568}
   rest: {margin_px: 70, scale: 3, max_edge_px: 1568}        # use, stories and name, closer up
   rest_again: {margin_px: 200, scale: 2, max_edge_px: 1568}
 batch:

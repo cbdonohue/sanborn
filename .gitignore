@@ -23,3 +23,4 @@ data/town/
 # The scans are large and belong to the library; the README links to them
 *.tif
 *.tiff
+data/town-*/

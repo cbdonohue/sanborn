@@ -21,7 +21,7 @@ import cv2
 import numpy as np
 import shapely
 import yaml
-from PIL import Image
+from PIL import Image, ImageDraw, ImageOps
 
 from . import autoplace, batch, cli, export, georef, numbers, read, review
 
@@ -35,6 +35,9 @@ class Town:
         self.index = numbers.Index(yaml.safe_load(Path(self.cfg["index"]).read_text()))
         done = {str(n) for n in self.cfg["finished"]}
         self.scans = {str(k): v for k, v in self.cfg["scans"].items()}
+        self.insets = {str(k): v for k, v in self.cfg.get("insets", {}).items()}
+        for n in self.insets:                 # a second map in a corner is a sheet of its own: 20b
+            self.scans[n + "b"] = self.scans[n]
         self.finished = sorted(done)
         self.sheets = [n for n in self.scans if n not in done and (not only or n in only)]
         OUT.mkdir(parents=True, exist_ok=True)
@@ -90,11 +93,26 @@ def fetch(town, n):
     with ThreadPoolExecutor(c["at_once"]) as pool:
         for at, im in pool.map(tile, [(x, y) for x in range(0, w, t) for y in range(0, h, t)]):
             full.paste(im, at)
+    full = split_inset(town, n, full)
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_name(path.name + ".part")
     full.save(tmp, "TIFF", compression="tiff_deflate")
     os.replace(tmp, path)
     return True
+
+
+def split_inset(town, n, im):
+    """A sheet with a second map in one corner, with one of the two painted over. Pixels keep
+    their place, so both halves still point into the same scan."""
+    poly = town.insets.get(n.rstrip("b"))
+    if not poly:
+        return im
+    corner = Image.new("L", im.size)
+    ImageDraw.Draw(corner).polygon([tuple(p) for p in poly], fill=255)
+    if n.endswith("b"):
+        corner = ImageOps.invert(corner)
+    im.paste((253, 245, 226), mask=corner)
+    return im
 
 
 # ---------------------------------------------------------------- place
@@ -149,7 +167,7 @@ def finished_shapes(town):
 def place(town, repo, log=print):
     """Placements that pass go to data/georef/. The rest are listed with the reason."""
     fit = yaml.safe_load(Path("config/georef.yaml").read_text())["fit"] | town.cfg["place"]
-    snaps = {n: rough(town, n, repo) for n in town.sheets if int(n) not in town.cfg["unplaced"]}
+    snaps = {n: rough(town, n, repo) for n in town.sheets if n not in map(str, town.cfg["unplaced"])}
     code = b"".join(Path(m.__file__).read_bytes() for m in (autoplace, georef))
     key = hashlib.sha256(code + json.dumps([fit, snaps, [
         json.loads(Path(f"data/segment/{town.stem(n)}.json").read_text())["cache_key"]
@@ -374,7 +392,7 @@ def finish(town, feats, placed, spent, short, log):
             area = review.poly_of(f["geometry"]["coordinates"][0]).area / town.cfg["place"]["px_per_ft"] ** 2
             if area > town.cfg["big_ft2"]:
                 why.setdefault(p["id"], []).append("Very large: may not be one building")
-            if int(n) in town.cfg["unplaced"]:
+            if n in map(str, town.cfg["unplaced"]):
                 why.setdefault(p["id"], []).append("Boardwalk sheet: may not be a building")
         if n in placed and not placed[n]["problems"]:
             m = np.array(json.loads(Path(f"data/georef/{town.stem(n)}.json").read_text())["px_to_lonlat"])
