@@ -1,0 +1,40 @@
+{
+ "sheet": "asbury_1905_s34.tif",
+ "crs": "EPSG:4326",
+ "model": "affine",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   1.416846260296269e-07,
+   5.181554151165027e-07,
+   -74.01795356082428
+  ],
+  [
+   3.961818071002043e-07,
+   -1.0849821961237679e-07,
+   40.218303865111075
+  ]
+ ],
+ "start": "mapsnap",
+ "px_per_ft": [
+  6.666,
+  6.683
+ ],
+ "bearing_of_right_deg": 15.33,
+ "streets": {
+  "Asbury Avenue": 59,
+  "Bangs Avenue": 24,
+  "Comstock Street": 46,
+  "Langford Street": 46,
+  "Main Street": 10,
+  "Monroe Avenue": 56,
+  "Sewall Avenue": 52,
+  "Summerfield Avenue": 58
+ },
+ "rms_ft": 1.55,
+ "check_against_todays_buildings": {
+  "places": 182,
+  "median_ft": 5.3,
+  "p80_ft": 11.2
+ }
+}

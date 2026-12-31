@@ -1,0 +1,38 @@
+{
+ "sheet": "asbury_1905_s27.tif",
+ "crs": "EPSG:4326",
+ "model": "affine",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   1.4601992280607865e-07,
+   5.201355588631843e-07,
+   -74.01069246742613
+  ],
+  [
+   3.9898132974175723e-07,
+   -1.1319690936929791e-07,
+   40.22473254786365
+  ]
+ ],
+ "start": "mapsnap",
+ "px_per_ft": [
+  6.613,
+  6.634
+ ],
+ "bearing_of_right_deg": 15.67,
+ "streets": {
+  "5th Avenue": 41,
+  "Bond Street": 46,
+  "Emory Street": 29,
+  "Grand Avenue": 17,
+  "Main Street": 33,
+  "Sunset Avenue": 29
+ },
+ "rms_ft": 1.21,
+ "check_against_todays_buildings": {
+  "places": 63,
+  "median_ft": 14.1,
+  "p80_ft": 21.8
+ }
+}

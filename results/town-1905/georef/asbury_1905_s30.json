@@ -1,0 +1,35 @@
+{
+ "sheet": "asbury_1905_s30.tif",
+ "crs": "EPSG:4326",
+ "model": "similarity",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   5.198209376548186e-07,
+   -1.409833983524864e-07,
+   -74.00133487144906
+  ],
+  [
+   -1.0806990070912632e-07,
+   -3.984653354604744e-07,
+   40.22666892233791
+  ]
+ ],
+ "start": "block corners shared with sheet 29, picked on the scans by Claude",
+ "px_per_ft": [
+  6.649,
+  6.649
+ ],
+ "bearing_of_right_deg": 105.17,
+ "streets": {
+  "4th Avenue": 66,
+  "6th Avenue": 20,
+  "Kingsley Street": 43
+ },
+ "rms_ft": 1.83,
+ "check_against_todays_buildings": {
+  "places": 85,
+  "median_ft": 10.9,
+  "p80_ft": 16.6
+ }
+}

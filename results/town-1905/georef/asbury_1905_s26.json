@@ -1,0 +1,33 @@
+{
+ "sheet": "asbury_1905_s26.tif",
+ "crs": "EPSG:4326",
+ "model": "similarity",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   1.4126976913220191e-07,
+   5.194656137166279e-07,
+   -74.00456877267385
+  ],
+  [
+   3.9819296422262466e-07,
+   -1.082894163547275e-07,
+   40.21990599392972
+  ]
+ ],
+ "start": "street crossings picked on the scan by Claude, then fitted to Kingsley Street",
+ "px_per_ft": [
+  6.652,
+  6.652
+ ],
+ "bearing_of_right_deg": 15.21,
+ "streets": {
+  "Kingsley Street": 37
+ },
+ "rms_ft": 0.83,
+ "check_against_todays_buildings": {
+  "places": 23,
+  "median_ft": 1.0,
+  "p80_ft": 4.3
+ }
+}

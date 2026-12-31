@@ -1,0 +1,38 @@
+{
+ "sheet": "asbury_1905_s42.tif",
+ "crs": "EPSG:4326",
+ "model": "affine",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   5.323768528010387e-07,
+   -5.2850488393867836e-08,
+   -74.02039265750425
+  ],
+  [
+   -3.71518881250049e-08,
+   -4.1003080894286556e-07,
+   40.21890944637997
+  ]
+ ],
+ "start": "mapsnap",
+ "px_per_ft": [
+  6.649,
+  6.712
+ ],
+ "bearing_of_right_deg": 95.2,
+ "streets": {
+  "Atkins Avenue": 47,
+  "Bangs Avenue": 21,
+  "Monmouth Avenue": 13,
+  "Prospect Avenue": 16,
+  "Springwood Avenue": 47,
+  "Union Avenue": 22
+ },
+ "rms_ft": 2.21,
+ "check_against_todays_buildings": {
+  "places": 57,
+  "median_ft": 14.3,
+  "p80_ft": 23.3
+ }
+}

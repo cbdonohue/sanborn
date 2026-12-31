@@ -1,0 +1,37 @@
+{
+ "sheet": "asbury_1905_s37.tif",
+ "crs": "EPSG:4326",
+ "model": "affine",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   1.421801473811391e-07,
+   5.177682814906568e-07,
+   -74.02168811103992
+  ],
+  [
+   4.000642223187248e-07,
+   -1.1148040984156235e-07,
+   40.22237420723277
+  ]
+ ],
+ "start": "mapsnap",
+ "px_per_ft": [
+  6.607,
+  6.672
+ ],
+ "bearing_of_right_deg": 15.24,
+ "streets": {
+  "1st Avenue": 58,
+  "Central Avenue": 15,
+  "Comstock Street": 29,
+  "Pine Street": 46,
+  "Second Avenue": 25
+ },
+ "rms_ft": 0.8,
+ "check_against_todays_buildings": {
+  "places": 54,
+  "median_ft": 10.5,
+  "p80_ft": 22.5
+ }
+}

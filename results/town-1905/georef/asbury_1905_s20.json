@@ -1,0 +1,37 @@
+{
+ "sheet": "asbury_1905_s20.tif",
+ "crs": "EPSG:4326",
+ "model": "affine",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   1.4292380163653296e-07,
+   5.23154879438941e-07,
+   -74.01373009125345
+  ],
+  [
+   3.9837233180757384e-07,
+   -1.1229213819041837e-07,
+   40.22182874786808
+  ]
+ ],
+ "start": "mapsnap",
+ "px_per_ft": [
+  6.587,
+  6.648
+ ],
+ "bearing_of_right_deg": 15.38,
+ "streets": {
+  "2nd Avenue": 32,
+  "3rd Avenue": 32,
+  "Bond Street": 45,
+  "Emory Street": 47,
+  "Main Street": 40
+ },
+ "rms_ft": 1.82,
+ "check_against_todays_buildings": {
+  "places": 70,
+  "median_ft": 9.2,
+  "p80_ft": 15.1
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "sheet": "asbury_1905_s43.tif",
+ "crs": "EPSG:4326",
+ "model": "affine",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   5.383159937379334e-07,
+   -5.324061443740302e-08,
+   -74.02628543040069
+  ],
+  [
+   -3.823584657182814e-08,
+   -4.109700023285798e-07,
+   40.21577804082951
+  ]
+ ],
+ "start": "mapsnap",
+ "px_per_ft": [
+  6.611,
+  6.66
+ ],
+ "bearing_of_right_deg": 95.29,
+ "streets": {
+  "Borden Avenue": 45,
+  "Dewitt Avenue": 40,
+  "Embury Avenue": 24,
+  "Heck Avenue": 32,
+  "Ivy Place": 14,
+  "Myrtle Avenue": 52,
+  "Ridge Avenue": 42,
+  "Springwood Avenue": 44,
+  "West Lake Avenue": 10
+ },
+ "rms_ft": 1.61,
+ "check_against_todays_buildings": null
+}

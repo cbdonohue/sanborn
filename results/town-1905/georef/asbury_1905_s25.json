@@ -1,0 +1,37 @@
+{
+ "sheet": "asbury_1905_s25.tif",
+ "crs": "EPSG:4326",
+ "model": "affine",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   1.4005022651449598e-07,
+   5.190450528701005e-07,
+   -74.00901769316144
+  ],
+  [
+   3.9776114599616004e-07,
+   -1.0822307358433893e-07,
+   40.220833978964905
+  ]
+ ],
+ "start": "mapsnap",
+ "px_per_ft": [
+  6.653,
+  6.667
+ ],
+ "bearing_of_right_deg": 15.1,
+ "streets": {
+  "2nd Avenue": 53,
+  "3rd Avenue": 49,
+  "Emory Street": 31,
+  "Grand Avenue": 43,
+  "Heck Street": 50
+ },
+ "rms_ft": 1.08,
+ "check_against_todays_buildings": {
+  "places": 109,
+  "median_ft": 13.0,
+  "p80_ft": 20.3
+ }
+}
