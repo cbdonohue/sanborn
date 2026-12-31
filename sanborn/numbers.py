@@ -30,11 +30,13 @@ class Index:
                 if lo <= n <= hi and not (one and (n - lo) % 2)]
 
     def arbitrary(self, sheet, numbers):
-        """Numbers Sanborn made up: they run 1, 2, 3 and start again on each block. Every real
-        range starts at 100 or more, and streets without real numbers have no range at all."""
+        """Numbers Sanborn made up: they run 1, 2, 3 and start again on each block. Numbers under
+        100 are real only where the index prints such a range for the sheet, and streets without
+        real numbers have no range at all."""
         if str(sheet) not in self.ranges or not numbers:
             return False
-        return max(numbers) < 100 or not self.ranges[str(sheet)]
+        return not self.ranges[str(sheet)] or max(numbers) < 100 and not any(
+            self.streets(sheet, n) for n in numbers)
 
 
 def split_lots(p, sheet, index):

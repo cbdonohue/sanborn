@@ -1,0 +1,34 @@
+# The street index printed on the title page of the 1905 volume: which house numbers each sheet
+# shows, per street. Read by claude-opus-5-6 from the Library of Congress scan on 2026-12-31, not
+# checked by a person. A star marks a range printed for one side of the street only. Streets
+# printed without a range are left out: the key says consecutive numbers are "arbitrary".
+# Changed: the page puts Grand 1501-1717 on sheet 27, but those blocks are on sheet 28.
+source: sanborn05568_005, title page
+model: claude-opus-5-6
+ranges:
+  20: {Bond: 900-1117, Emory: 901-1117*, First: 601-715*, Fourth: 600-716*, Main: 900-1120*, Second: 600-715, Third: 600-715}
+  21: {Bangs: 500-735, Bond: 100-417, Cookman: 500-735, Emory: 100-415, Grand: 101-415*, Lake: 500-735, Main: 100-416*, Mattison: 600-737, Summerfield: 500-716*}
+  22: {Asbury: 500-717, Bond: 500-817, Emory: 500-817, First: 500-716*, Grand: 501-817*, Main: 500-816*, Munroe: 500-719, Sewall: 500-717, Summerfield: 501-715*}
+  23: {Asbury: 300-421, Bergh: 801-815*, Cookman: 300-425, First: 300-420*, Grand: 100-816*, Heck: 100-817, Lake: 300-421, Munroe: 400-419, St. James: 101-215*, Sewall: 300-421, Summerfield: 400-425}
+  24: {Asbury: 100-225, Bergh: 800-814*, Cookman: 100-227, First: 100-236*, Kingsley: 100-815, Lake: 100-225, Ocean: 100-815, St. James: 100-216*}
+  25: {Bergh: 901-1117*, Emory: 900-1118*, First: 301-521*, Fourth: 300-536*, Grand: 900-1115, Heck: 900-1115, Second: 300-517, Third: 300-519}
+  26: {Bergh: 900-1118*, First: 101-225*, Fourth: 100-224*, Kingsley: 900-1121, Ocean: 900-1117, Second: 100-225, Third: 100-227}
+  27: {Bond: 1200-1415, Emory: 1200-1415, Fifth: 500-715, Fourth: 501-715*, Grand: 1201-1413*, Main: 1200-1414*, Sixth: 500-716*, Sunset: 500-715}
+  28: {Bond: 1500-1615, Eighth: 500-715, Emory: 1500-1719, Grand: 1501-1717*, Main: 1500-1612*, Seventh: 500-715, Sixth: 501-715*}
+  29: {Bergh: 1200-1215, Fifth: 216-417, Fourth: 217-415*, Grand: 1200-1414*, Heck: 1200-1213, Park: 1400-1415, Sixth: 300-414*, Sunset: 300-417, Webb: 1301-1417*}
+  30: {Fifth: 100-215, Fourth: 101-215*, Kingsley: 1200-1421, Ocean: 1200-1421, Sixth: 100-212*, Sunset: 100-215, Webb: 1300-1416*}
+  31: {Eighth: 300-415, Grand: 1500-1718*, Park: 1500-1719, Seventh: 300-415, Sixth: 301-417*, Webb: 1501-1715*}
+  32: {Eighth: 100-215, Kingsley: 1500-1715, Ocean: 1500-1715, Seventh: 100-215, Sixth: 101-213*, Webb: 1500-1716*}
+  33: {Bangs: 800-1044*, Comstock: 300-316*, Cookman: 800-1027, Lake: 800-935, Main: 135-313*, Mattison: 800-1047, Prospect: 2-216*, Springwood: 801-925*}
+  34: {Asbury: 800-1044*, Bangs: 801-1045*, Comstock: 400-712*, Main: 401-715*, Munroe: 800-1045, Railroad: 400-715, Sewall: 800-1045, Summerfield: 800-1045}
+  35: {Asbury: 801-1043*, Comstock: 800-1016*, First: 800-1037, Main: 801-1015*, Railroad: 800-1015, Second: 800-1037, Third: 800-1036*}
+  36: {Comstock: 1100-1318*, Fifth: 800-1025, Fourth: 800-1025, Main: 1101-1319*, Maple: 1300-1325, Railroad: 1100-1321, Sunset: 800-1024*, Third: 801-1039*}
+  37: {Asbury: 1101-1315*, Central: 800-834, Comstock: 801-1015*, First: 1100-1247, Pine: 800-1009, Second: 1100-1251, Third: 1100-1240*}
+  38: {Comstock: 1101-1315*, Fifth: 1100-1245, Fourth: 1100-1245, Pine: 1100-1313, Sunset: 1100-1224*, Third: 1101-1245*}
+  39: {Main: 1401-1609*, Railroad: 1400-1529, Seventh: 800-811, Sixth: 800-915, Sunset: [801-1025*, 1201-1225*]}
+  40: {Asbury: 1100-1282*, Atkins: 400-408*, Bangs: 1101-1221*, Comstock: 401-709*, Munroe: 1100-1135, Prospect: [400-557, 600-630*], Sewall: 1100-1145, Summerfield: [1100-1215, 1301-1335*], Washington: 1200-1275}
+  41: {Atkins: 101-407*, Bangs: 1300-1545, Mattison: 1200-1445, Second (West): 100-407, Springwood: 1201-1425*, Summerfield: 1300-1530*, Third (West): 100-407}
+  42: {Atkins: 100-314*, Bangs: 1100-1224*, Comstock: 301-307*, Mattison: 1100-1145, Prospect: 101-321*, Springwood: 1001-1163*}
+  43: {Second (West): 1-55*, Springwood: [1300-1424*, 1500-1607]}
+  44: {Atkins: 1-60, Second (West): 2-56*, Springwood: 1100-1224*}
+  45: {Prospect: 1-60, Springwood: 900-1048*}

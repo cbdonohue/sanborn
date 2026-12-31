@@ -44,16 +44,37 @@ def overlay(rgb, feats, path):
     Image.fromarray(out).save(path, compress_level=3)
 
 
+def is_drawn(rgb, polygon, material, drop):
+    """False for paint without an ink outline, such as the stripes of a boardwalk, and for the
+    small red circles that mark fire alarm boxes. Only volumes that set `drop` use this."""
+    x0, y0, x1, y1 = (int(v) for v in polygon.bounds)
+    if material == "brick" and polygon.area < drop["circle_max_px"] and \
+            4 * np.pi * polygon.area / polygon.length ** 2 > 0.93:
+        return False
+    x0, y0 = max(x0 - 8, 0), max(y0 - 8, 0)
+    ink = (rgb[y0:y1 + 8, x0:x1 + 8].mean(2) < 130).astype(np.uint8)
+    edge = np.zeros_like(ink)
+    cv2.polylines(edge, [np.int32(np.array(polygon.exterior.coords) - [x0, y0])], True, 1)
+    return cv2.dilate(ink, np.ones((9, 9), np.uint8))[edge > 0].mean() >= drop["min_outline_ink"]
+
+
 def cmd_segment(a):
     src, dst = Path(a.sheet), Path("data/segment") / f"{Path(a.sheet).stem}.json"
     code = Path(__file__).with_name("segment.py").read_bytes()
-    key = hashlib.sha256(src.read_bytes() + CONFIG.read_bytes() + code).hexdigest()[:16]
+    codes, more = yaml.safe_load(CONFIG.read_text()), getattr(a, "codes", None)
+    drop = more.get("drop") if more else None
+    if more:                          # colors of another volume, laid over codes.yaml
+        codes = {k: v | more.get(k, {}) if isinstance(v, dict) else v for k, v in codes.items()}
+    key = hashlib.sha256(src.read_bytes() + CONFIG.read_bytes() + code
+                         + (json.dumps(more).encode() if more else b"")).hexdigest()[:16]
     if dst.exists() and not a.force and json.loads(dst.read_text())["cache_key"] == key:
         print(f"{dst}: up to date (--force to rerun)")
         return
     rgb = load_rgb(src)
-    feats = []
-    for i, b in enumerate(segment(rgb, yaml.safe_load(CONFIG.read_text())), 1):
+    feats, found = [], segment(rgb, codes)
+    if drop:
+        found = [b for b in found if is_drawn(rgb, b["polygon"], b["material"], drop)]
+    for i, b in enumerate(found, 1):
         x0, y0, x1, y1 = b["polygon"].bounds
         feats.append({"type": "Feature", "geometry": mapping(b["polygon"]), "properties": {
             "id": f"{src.stem}-{i:04d}", "sheet": src.name,
@@ -447,6 +468,7 @@ def main():
     p.add_argument("sheet")
     p.set_defaults(fn=cmd_export)
     p = sub.add_parser("town", help="every sheet of the volume, without a person: config/town.yaml")
+    p.add_argument("--config", default="config/town.yaml", help="the volume, such as config/town-1905.yaml")
     p.add_argument("--sheets", type=int, nargs="+", help="only these sheets")
     p.add_argument("--mapsnap", metavar="FOLDER", help="a copy of mapsnap, for the rough placement")
     p.add_argument("--reader", help="a name from config/reader.yaml")

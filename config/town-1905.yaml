@@ -1,0 +1,72 @@
+# The 1905 volume: `sanborn town --config config/town-1905.yaml`. See town.yaml for the 1890 one.
+volume: asbury_1905
+out: data/town-1905            # the count, placement and cost of this volume are kept apart from 1890
+index: config/street_index-1905.yaml
+area: [-74.032, 40.211, -73.996, 40.234]      # west, south, east, north: the whole town
+scans:                         # Princeton's public image service. Sheet 19 is the key map.
+  20: ["https://iiif-cloud.princeton.edu/iiif/2/90%2F34%2F31%2F903431863b584e009a5dd4f15cdb1bde%2Fintermediate_file", 8442, 9972]
+  21: ["https://iiif-cloud.princeton.edu/iiif/2/45%2Fd2%2Fcc%2F45d2cc2a1c044f29a5dd63705a2ee07d%2Fintermediate_file", 8271, 9858]
+  22: ["https://iiif-cloud.princeton.edu/iiif/2/5d%2F67%2F81%2F5d67814482b74cbca9644a27fb6186aa%2Fintermediate_file", 8367, 9922]
+  23: ["https://iiif-cloud.princeton.edu/iiif/2/38%2Fe0%2Fdf%2F38e0df49b99e4566bb447e67eea18237%2Fintermediate_file", 8260, 9982]
+  24: ["https://iiif-cloud.princeton.edu/iiif/2/e4%2F28%2F6f%2Fe4286f16a2d44243a235ebf35e3bdc5d%2Fintermediate_file", 8412, 9898]
+  25: ["https://iiif-cloud.princeton.edu/iiif/2/d5%2F36%2F17%2Fd5361770330a469793d184cb2470f94f%2Fintermediate_file", 8301, 9935]
+  26: ["https://iiif-cloud.princeton.edu/iiif/2/28%2Fb7%2Fda%2F28b7da646bf14a4085a0454ae51a0cb7%2Fintermediate_file", 8391, 9879]
+  27: ["https://iiif-cloud.princeton.edu/iiif/2/49%2Fe8%2F99%2F49e899175aba4028922205f554210df0%2Fintermediate_file", 8436, 9855]
+  28: ["https://iiif-cloud.princeton.edu/iiif/2/a2%2F00%2F33%2Fa200336ecd8b493a8df133ec51d9f3ea%2Fintermediate_file", 8376, 9957]
+  29: ["https://iiif-cloud.princeton.edu/iiif/2/08%2F94%2F4b%2F08944b9d94ef43faa3ea6f502ff375b4%2Fintermediate_file", 8264, 9972]
+  30: ["https://iiif-cloud.princeton.edu/iiif/2/66%2Fa4%2F8d%2F66a48deb8cc049cdacf56cfcf32626f6%2Fintermediate_file", 8239, 10016]
+  31: ["https://iiif-cloud.princeton.edu/iiif/2/6a%2F9e%2F33%2F6a9e332bede84ae2a3bd5410115973fe%2Fintermediate_file", 8218, 9980]
+  32: ["https://iiif-cloud.princeton.edu/iiif/2/6b%2Fca%2F1b%2F6bca1b5043a64b3fb6663a8507366bd0%2Fintermediate_file", 8148, 9916]
+  33: ["https://iiif-cloud.princeton.edu/iiif/2/90%2F0e%2F6c%2F900e6c96b6d04cabb473daa229c57e9e%2Fintermediate_file", 8403, 9987]
+  34: ["https://iiif-cloud.princeton.edu/iiif/2/49%2Fbc%2F15%2F49bc15ceb8a04e4c8781a4905f05e492%2Fintermediate_file", 8355, 10005]
+  35: ["https://iiif-cloud.princeton.edu/iiif/2/d1%2Fab%2F02%2Fd1ab020c57944d09ba7589b4a4a0b44f%2Fintermediate_file", 8295, 9977]
+  36: ["https://iiif-cloud.princeton.edu/iiif/2/9f%2F45%2Fca%2F9f45cad2a3594eccaa8faa405e0bf31b%2Fintermediate_file", 8425, 10000]
+  37: ["https://iiif-cloud.princeton.edu/iiif/2/77%2Fe2%2Fbb%2F77e2bb756194422f92a9a9e3d06b5293%2Fintermediate_file", 8275, 9971]
+  38: ["https://iiif-cloud.princeton.edu/iiif/2/9a%2Ff2%2F51%2F9af2516bdf0a41cca0911731dcaa4a58%2Fintermediate_file", 8331, 9935]
+  39: ["https://iiif-cloud.princeton.edu/iiif/2/7c%2Fa3%2F47%2F7ca3475b0dcc4e3ab8eed2f0de92d88c%2Fintermediate_file", 8348, 10006]
+  40: ["https://iiif-cloud.princeton.edu/iiif/2/1c%2F99%2F7d%2F1c997dee324249009f17265a072990ca%2Fintermediate_file", 8403, 10026]
+  41: ["https://iiif-cloud.princeton.edu/iiif/2/5f%2Fd9%2Fd2%2F5fd9d2fc6c994673b9574dfc0419cbd5%2Fintermediate_file", 8402, 9974]
+  42: ["https://iiif-cloud.princeton.edu/iiif/2/34%2F2c%2F08%2F342c082229f546ea93559240a94363ff%2Fintermediate_file", 8309, 9953]
+  43: ["https://iiif-cloud.princeton.edu/iiif/2/a7%2F44%2F4e%2Fa7444e160e2f4d80b40385458604f4f6%2Fintermediate_file", 8353, 9901]
+  44: ["https://iiif-cloud.princeton.edu/iiif/2/52%2Fc4%2F0c%2F52c40cf18d7c421abe19cdaff47c18cd%2Fintermediate_file", 8400, 9646]
+  45: ["https://iiif-cloud.princeton.edu/iiif/2/48%2F7f%2Fbd%2F487fbd659c414910a2bda68965b4b4d5%2Fintermediate_file", 8211, 9839]
+codes:                         # laid over codes.yaml: this volume's ink is stronger
+  materials:
+    frame:         {rgb: [254, 232, 104], key: "Yellow: frame"}
+    brick:         {rgb: [250, 178, 194], key: "Red: brick"}
+    frame_special: {rgb: [142, 190, 142], key: "Green: specials"}
+  ignored:
+    paper: [253, 245, 226]
+    blue:  [160, 212, 216]
+  drop: {min_outline_ink: 0.35, circle_max_px: 9000}     # boardwalk stripes, fire alarm circles
+prompts:                       # what this volume draws differently: [text in reader.yaml, text to use]
+  - ["an 1890 Sanborn", "a 1905 Sanborn"]
+  - ["Dwg. = dwelling,", "D. = dwelling, F. = flat, Restr't = restaurant, Gro. = grocery,"]
+  - ["a boxed digit (skylight), and long street numbers.", "a boxed digit (skylight), a height in feet such as 38', a row of 8, 12 or 16 (wall thickness in inches), and long street numbers."]
+finished: []
+unplaced: []
+fetch: {tile_px: 1536, at_once: 3, tries: 3}
+place:                         # on top of the values under fit in georef.yaml
+  px_per_ft: 6.46              # 60 ft to the inch, same scanning as 1890
+  scale_within: 0.04           # sheets shrink differently, by up to this much
+  half_width_ft: [12, 110]     # the avenues widen to 200 ft at the ocean
+  tie_weight: 0.3
+  min_streets: 3               # streets that match, measured or by name
+  max_rms_ft: 3
+  label_ft: 30                 # a printed name lies on its street if this close
+  max_overlap: 0.15            # more than this on top of another sheet means one is wrong
+  shift_ft: 700                # how far to look for a better block
+looks:                         # further readings use other crops, so they are not the same picture
+  number: {margin_px: 260, scale: 2, max_edge_px: 1568}     # second look at the number
+  number_again: {margin_px: 200, scale: 3, max_edge_px: 1568}
+  rest: {margin_px: 70, scale: 3, max_edge_px: 1568}        # use, stories and name, closer up
+  rest_again: {margin_px: 200, scale: 2, max_edge_px: 1568}
+batch:
+  max_tokens: 3000             # the most one answer may use, thinking included
+  tries: 3
+  least: 20                    # close to the cap, stop rather than send fewer than this
+  poll_s: 60
+  retry_waits_s: [30, 120, 600, 1800, 3600]
+self_test:                     # known numbers on the finished sheets; the run stops if it does worse
+  max_missed: 6                # wrong numbers left without a flag. With perfect further looks: 4
+big_ft2: 30000                 # larger outlines are probably not one building

@@ -26,7 +26,7 @@ from PIL import Image
 from . import autoplace, batch, cli, export, georef, numbers, read, review
 
 TOWN = Path("config/town.yaml")
-OUT = Path("data/town")
+OUT = Path("data/town")       # run() points these two at the volume it was given
 
 
 class Town:
@@ -481,12 +481,16 @@ def price(readers, crops, first, spread=(0.2, 0.4)):
 
 
 def run(a, client=None, log=print, sleep=time.sleep):
+    global TOWN, OUT
+    if getattr(a, "config", None):
+        TOWN = Path(a.config)
+        OUT = Path(yaml.safe_load(TOWN.read_text()).get("out", "data/town"))
     town = Town(a.sheets)
     for n in town.sheets + town.finished:
         if fetch(town, n):
             log(f"Fetched sheet {n}")
     for n in town.sheets:
-        a.sheet, a.force = str(town.scan(n)), False
+        a.sheet, a.force, a.codes = str(town.scan(n)), False, town.cfg.get("codes")
         cli.cmd_segment(a)
     placed = place(town, a.mapsnap, log)
     ok = [n for n in town.sheets if not placed[n]["problems"]]
@@ -496,6 +500,11 @@ def run(a, client=None, log=print, sleep=time.sleep):
             log(f"  not sheet {n}: {'; '.join(placed[n]['problems'])}")
 
     cfg = yaml.safe_load(cli.READER_CONFIG.read_text())
+    for old, new in town.cfg.get("prompts", []):
+        if not any(old in cfg[k] for k in ("prompt", "address_prompt")):
+            raise SystemExit(f"{TOWN} changes words that are not in the prompt: {old}")
+        for k in ("prompt", "address_prompt"):
+            cfg[k] = cfg[k].replace(old, new)
     name = a.reader or cfg["default"]
     if cfg["readers"][name]["kind"] != "claude":
         raise SystemExit("The hands-off run needs a Claude reader, because it uses the Batch API.")
