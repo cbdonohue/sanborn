@@ -17,6 +17,8 @@ from . import georef as G
 ORDINALS = dict(zip("first second third fourth fifth sixth seventh eighth ninth tenth".split(),
                     "1st 2nd 3rd 4th 5th 6th 7th 8th 9th 10th".split()))
 
+ONE_WAY = "the streets measured all run the same way"
+
 
 def plain(name):
     """'FIRST AVENUE' and '1st Avenue' are the same street."""
@@ -173,7 +175,7 @@ def grade(m, rows, cfg, osm=None, labels=()):
     if len(streets) + len(named) < cfg["min_streets"]:
         why.append(f"only {len(streets) + len(named)} streets match")
     if not crossing:
-        why.append("the streets measured all run the same way")
+        why.append(ONE_WAY)
     if rms is not None and rms > cfg["max_rms_ft"]:
         why.append(f"streets are {rms:.1f} ft off on average")
     if max(abs(v / cfg["px_per_ft"] - 1) for v in (a, b)) > cfg["scale_within"] + 1e-6:

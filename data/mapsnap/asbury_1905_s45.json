@@ -1,0 +1,90 @@
+{
+ "source": "street corners and lots shared with sheet 44, picked on the scans by Claude",
+ "corners_px": [
+  [
+   0,
+   0
+  ],
+  [
+   8212,
+   0
+  ],
+  [
+   8212,
+   9840
+  ],
+  [
+   0,
+   9840
+  ]
+ ],
+ "corners_lonlat": [
+  [
+   -74.01848604308611,
+   40.21585981343666
+  ],
+  [
+   -74.0142324178457,
+   40.2149367572896
+  ],
+  [
+   -74.01567532205036,
+   40.211029768548755
+  ],
+  [
+   -74.01992894729077,
+   40.21195282469582
+  ]
+ ],
+ "streets": [
+  "Prospect Avenue",
+  "Springwood Avenue",
+  "Sylvan Avenue"
+ ],
+ "labels": [
+  [
+   "SPRINGWOOD",
+   3470.0,
+   1724.0
+  ],
+  [
+   "ATLANTIC",
+   624.0,
+   4829.0
+  ],
+  [
+   "HECK",
+   2680.0,
+   6696.0
+  ],
+  [
+   "EMBURY",
+   2662.0,
+   8614.0
+  ],
+  [
+   "PROSPECT",
+   3968.0,
+   962.0
+  ],
+  [
+   "SPRINGWOOD",
+   3026.0,
+   3114.0
+  ],
+  [
+   "SYLVAN",
+   1158.0,
+   2679.0
+  ],
+  [
+   "PROSPECT",
+   5704.0,
+   4860.0
+  ]
+ ],
+ "matched": [
+  "HECK AVENUE",
+  "EMBURY AVENUE"
+ ]
+}

@@ -49,9 +49,10 @@ insets:                        # a second map in one corner, as sheet pixels: be
   39: [[4219, 0], [8348, 0], [8348, 4969], [4219, 4969]]
 finished: []
 unplaced: []
+by_hand: [26, 45]     # edge of town, too few streets to measure: crossings and shared corners picked on the scans
 fetch: {tile_px: 1536, at_once: 3, tries: 3}
 place:                         # on top of the values under fit in georef.yaml
-  px_per_ft: 6.46              # 60 ft to the inch, same scanning as 1890
+  px_per_ft: 6.65              # 60 ft to the inch, as measured on 23 sheets
   scale_within: 0.04           # sheets shrink differently, by up to this much
   half_width_ft: [12, 110]     # the avenues widen to 200 ft at the ocean
   tie_weight: 0.3

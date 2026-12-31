@@ -191,6 +191,12 @@ def place(town, repo, log=print):
     done = autoplace.settle(sheets, lines, fit, lambda *a: None, finished_shapes(town))
     for n, d in done.items():
         m, rows = d["matrix"], d["rows"]
+        if n in map(str, town.cfg.get("by_hand", [])):   # keep the crossings picked by hand
+            m, s = sheets[n]["start"], sheets[n]
+            rows = autoplace.fit(s["edges"], lines, fit, m, set(s["names"]), s["size"])[1]
+            g = autoplace.grade(m, rows, fit, lines, s["labels"])
+            d = {"matrix": m, "rows": rows, "model": "similarity", "grade": g | {
+                "problems": [p for p in g["problems"] if p != autoplace.ONE_WAY]}}
         out[n] = d["grade"] | {"model": d["model"], "moved": d.get("moved", False)}
         path = Path(f"data/georef/{town.stem(n)}.json")
         if d["grade"]["problems"]:
@@ -200,7 +206,7 @@ def place(town, repo, log=print):
             write(path, json.dumps({
                 "sheet": town.scan(n).name, "crs": "EPSG:4326", "model": d["model"],
                 "streets_from": "OpenStreetMap contributors, ODbL",
-                "px_to_lonlat": to_deg.tolist(), "start": "mapsnap, without a person",
+                "px_to_lonlat": to_deg.tolist(), "start": snaps[n].get("source", "mapsnap"),
                 "px_per_ft": d["grade"]["px_per_ft"],
                 "bearing_of_right_deg": d["grade"]["bearing"], "streets": d["grade"]["streets"],
                 "rms_ft": d["grade"]["rms_ft"],

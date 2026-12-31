@@ -1,0 +1,115 @@
+{
+ "source": "mapsnap",
+ "corners_px": [
+  [
+   0,
+   0
+  ],
+  [
+   8400,
+   0
+  ],
+  [
+   8400,
+   9648
+  ],
+  [
+   0,
+   9648
+  ]
+ ],
+ "corners_lonlat": [
+  [
+   -74.02237944338528,
+   40.215481044425594
+  ],
+  [
+   -74.01790999781161,
+   40.21515604434347
+  ],
+  [
+   -74.01839888525475,
+   40.211236421694665
+  ],
+  [
+   -74.02286833082842,
+   40.21156142177678
+  ]
+ ],
+ "streets": [
+  "Adams Street",
+  "Atkins Avenue",
+  "Embury Avenue",
+  "Heck Avenue",
+  "Springwood Avenue",
+  "Sylvan Avenue",
+  "Union Avenue"
+ ],
+ "labels": [
+  [
+   "SPRINGWOOD",
+   3964.0,
+   760.0
+  ],
+  [
+   "ADAMS",
+   4652.0,
+   2084.0
+  ],
+  [
+   "ATLANTIC",
+   5148.0,
+   3316.0
+  ],
+  [
+   "HECK",
+   3804.0,
+   6104.0
+  ],
+  [
+   "EMBURY",
+   3159.0,
+   8018.0
+  ],
+  [
+   "LIBRARY",
+   7447.0,
+   9410.0
+  ],
+  [
+   "2ND",
+   788.0,
+   4012.0
+  ],
+  [
+   "HETRICK",
+   4100.0,
+   3884.0
+  ],
+  [
+   "UNION",
+   5556.0,
+   448.0
+  ],
+  [
+   "SYLVAN",
+   7764.0,
+   1536.0
+  ],
+  [
+   "ATKINS",
+   3210.0,
+   5686.0
+  ]
+ ],
+ "matched": [
+  "A",
+  "ADAMS STREET",
+  "ATKINS AVENUE",
+  "EMBURY AVENUE",
+  "HECK AVENUE",
+  "SPRINGWOOD AVENUE",
+  "SYLVAN AVENUE",
+  "UNION AVENUE"
+ ]
+}

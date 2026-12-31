@@ -1,0 +1,165 @@
+{
+ "source": "mapsnap",
+ "corners_px": [
+  [
+   0,
+   0
+  ],
+  [
+   8404,
+   0
+  ],
+  [
+   8404,
+   10024
+  ],
+  [
+   0,
+   10024
+  ]
+ ],
+ "corners_lonlat": [
+  [
+   -74.022928890581,
+   40.219298184502456
+  ],
+  [
+   -74.02174585581528,
+   40.22263471829908
+  ],
+  [
+   -74.01653369333259,
+   40.221557298087454
+  ],
+  [
+   -74.01771672809832,
+   40.21822076429083
+  ]
+ ],
+ "streets": [
+  "Asbury Avenue",
+  "Bangs Avenue",
+  "Central Avenue",
+  "Church Street",
+  "Comstock Street",
+  "Pine Street",
+  "Prospect Avenue",
+  "Sewall Avenue",
+  "Summerfield Avenue",
+  "Washington Avenue"
+ ],
+ "labels": [
+  [
+   "PINE ST",
+   8284.0,
+   6188.0
+  ],
+  [
+   "INCH",
+   7320.0,
+   9780.0
+  ],
+  [
+   "COMSTOCK",
+   3556.0,
+   9868.0
+  ],
+  [
+   "PROSPECT",
+   5688.0,
+   954.0
+  ],
+  [
+   "2ND",
+   172.0,
+   2696.0
+  ],
+  [
+   "CENTRAL",
+   8279.0,
+   3122.0
+  ],
+  [
+   "S W PIPE",
+   7896.0,
+   5036.0
+  ],
+  [
+   "1ST",
+   284.0,
+   5052.0
+  ],
+  [
+   "PINE",
+   6419.0,
+   5701.0
+  ],
+  [
+   "EW PIPE",
+   3598.0,
+   6098.0
+  ],
+  [
+   "PROSPECT",
+   3043.0,
+   6530.0
+  ],
+  [
+   "CHURCH",
+   6376.0,
+   3148.0
+  ],
+  [
+   "EW PIPE",
+   470.0,
+   9702.0
+  ],
+  [
+   "SUMMERFIELD",
+   2392.0,
+   8644.0
+  ],
+  [
+   "SEWALL",
+   6072.0,
+   8032.0
+  ],
+  [
+   "ASBURY",
+   8004.0,
+   5724.0
+  ],
+  [
+   "BANGS",
+   400.0,
+   7876.0
+  ],
+  [
+   "SUMMERFIELD",
+   850.0,
+   4129.0
+  ],
+  [
+   "WASHINGTON",
+   2672.0,
+   3276.0
+  ],
+  [
+   "EW PIPE",
+   3778.0,
+   5836.0
+  ]
+ ],
+ "matched": [
+  "ASBURY AVENUE",
+  "BANGS AVENUE",
+  "CENTRAL AVENUE",
+  "CHURCH STREET",
+  "COMSTOCK STREET",
+  "PINE STREET",
+  "PROSPECT AVENUE",
+  "SEWALL AVENUE",
+  "SUMMERFIELD AVENUE",
+  "WASHINGTON AVENUE"
+ ]
+}

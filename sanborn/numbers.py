@@ -206,6 +206,8 @@ def to_check(feats, sheet, index):
                 seen = ", ".join("nothing" if v is None else f"{v:g}" if k == "stories" else v
                                  for v, _ in looks)
                 why.append(f"Readings of the {k} disagree: {seen.replace('; ', ' and ')}")
+        if p.get("lot") and re.search(r" 1/\d", p["lot"]):
+            why.append("Lot number with a fraction: probably a street number read short")
         if (p["address"] or p.get("lot")) and read_once(p.get("looks", {}).get("address", [])):
             why.append("Number read only once")
         first = p.get("looks", {}).get("address", [[None]])[0][0]

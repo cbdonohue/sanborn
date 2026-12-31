@@ -1,0 +1,195 @@
+{
+ "source": "mapsnap",
+ "corners_px": [
+  [
+   0,
+   0
+  ],
+  [
+   8260,
+   0
+  ],
+  [
+   8260,
+   9984
+  ],
+  [
+   0,
+   9984
+  ]
+ ],
+ "corners_lonlat": [
+  [
+   -74.00725819024555,
+   40.22048975023452
+  ],
+  [
+   -74.00297519397802,
+   40.21959808089327
+  ],
+  [
+   -74.0043867423408,
+   40.215645281104756
+  ],
+  [
+   -74.00866973860833,
+   40.216536950446006
+  ]
+ ],
+ "streets": [
+  "Asbury Avenue",
+  "Bergh Street",
+  "Central Avenue",
+  "Cookman Avenue",
+  "Grand Avenue",
+  "Heck Street",
+  "Seaview Avenue",
+  "Sewall Avenue",
+  "Summerfield Avenue"
+ ],
+ "labels": [
+  [
+   "PARK",
+   2144.0,
+   70.0
+  ],
+  [
+   "1ST",
+   3188.0,
+   84.0
+  ],
+  [
+   "HOTEL",
+   4556.0,
+   1980.0
+  ],
+  [
+   "ASBURY",
+   4092.0,
+   2560.0
+  ],
+  [
+   "EW PIPE",
+   7368.0,
+   2576.0
+  ],
+  [
+   "SEWALL",
+   3102.0,
+   4472.0
+  ],
+  [
+   "GRAND",
+   916.0,
+   4984.0
+  ],
+  [
+   "THE",
+   1032.0,
+   7648.0
+  ],
+  [
+   "100",
+   476.0,
+   7836.0
+  ],
+  [
+   "SUMMERFIELD",
+   2520.0,
+   8112.0
+  ],
+  [
+   "EW PIPE",
+   7227.0,
+   4154.0
+  ],
+  [
+   "THE",
+   5273.0,
+   5135.0
+  ],
+  [
+   "SHORE",
+   6788.0,
+   5425.0
+  ],
+  [
+   "HOT",
+   7473.0,
+   5502.0
+  ],
+  [
+   "COOKMAN",
+   2664.0,
+   7121.0
+  ],
+  [
+   "OFFICE",
+   4680.0,
+   6940.0
+  ],
+  [
+   "JAMES",
+   7720.0,
+   4895.0
+  ],
+  [
+   "HECK",
+   4212.0,
+   7055.0
+  ],
+  [
+   "EW PIPE",
+   496.0,
+   8940.0
+  ],
+  [
+   "GRAND",
+   456.0,
+   5144.0
+  ],
+  [
+   "HECK",
+   3624.0,
+   3220.0
+  ],
+  [
+   "HOTEL",
+   3944.0,
+   5664.0
+  ],
+  [
+   "THE",
+   4588.0,
+   5272.0
+  ],
+  [
+   "BERGH",
+   5616.0,
+   1252.0
+  ],
+  [
+   "JAMES PL",
+   7284.0,
+   3292.0
+  ],
+  [
+   "CENTRAL",
+   7484.0,
+   9584.0
+  ]
+ ],
+ "matched": [
+  "ASBURY AVENUE",
+  "BERGH STREET",
+  "CENTRAL AVENUE",
+  "COOKMAN AVENUE",
+  "FIRST AVENUE",
+  "GRAND AVENUE",
+  "HECK STREET",
+  "SAINT JAMES PLACE",
+  "SEAVIEW AVENUE",
+  "SEWALL AVENUE",
+  "SUMMERFIELD AVENUE"
+ ]
+}

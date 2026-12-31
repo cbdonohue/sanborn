@@ -119,3 +119,9 @@ def test_a_number_read_once_is_kept_and_marked():
         N.add_look(f["properties"], "address", v, .9)
     assert f["properties"]["address"] == "615"
     assert N.to_check([f], 37, INDEX)["s-0001"] == ["Number read only once"]
+
+
+def test_a_lot_with_a_fraction_is_flagged():
+    f = building(address="937")
+    f["properties"].update(address=None, lot="62 1/2")
+    assert "read short" in " ".join(N.to_check([f], 37, INDEX)["s-0001"])

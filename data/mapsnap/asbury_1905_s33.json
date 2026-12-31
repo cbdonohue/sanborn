@@ -1,0 +1,158 @@
+{
+ "source": "mapsnap",
+ "corners_px": [
+  [
+   0,
+   0
+  ],
+  [
+   8404,
+   0
+  ],
+  [
+   8404,
+   9988
+  ],
+  [
+   0,
+   9988
+  ]
+ ],
+ "corners_lonlat": [
+  [
+   -74.01900902147695,
+   40.21528795446154
+  ],
+  [
+   -74.01781906645512,
+   40.21862570031307
+  ],
+  [
+   -74.01262373622187,
+   40.21754586970675
+  ],
+  [
+   -74.0138136912437,
+   40.214208123855215
+  ]
+ ],
+ "streets": [
+  "Bangs Avenue",
+  "Comstock Street",
+  "Cookman Avenue",
+  "Lake Avenue",
+  "Langford Street",
+  "Main Street",
+  "Mattison Avenue",
+  "Prospect Avenue",
+  "Springwood Avenue"
+ ],
+ "labels": [
+  [
+   "COMSTOCK",
+   7154.0,
+   196.0
+  ],
+  [
+   "PARK",
+   5438.0,
+   500.0
+  ],
+  [
+   "LANGFORD",
+   5000.0,
+   4032.0
+  ],
+  [
+   "STONE",
+   7468.0,
+   5928.0
+  ],
+  [
+   "POOL",
+   1048.0,
+   6128.0
+  ],
+  [
+   "PROSPECT AV",
+   276.0,
+   6252.0
+  ],
+  [
+   "WAITING",
+   5796.0,
+   7824.0
+  ],
+  [
+   "INCH",
+   1456.0,
+   9192.0
+  ],
+  [
+   "MAIN",
+   5032.0,
+   9680.0
+  ],
+  [
+   "EW PIPE",
+   8056.0,
+   9664.0
+  ],
+  [
+   "PROSPECT",
+   2687.0,
+   2885.0
+  ],
+  [
+   "EW PIPE",
+   2560.0,
+   6004.0
+  ],
+  [
+   "LAKE",
+   2550.0,
+   5446.0
+  ],
+  [
+   "COOKMAN",
+   4384.0,
+   5588.0
+  ],
+  [
+   "EW PIPE",
+   4344.0,
+   1808.0
+  ],
+  [
+   "MATTISON",
+   6200.0,
+   4624.0
+  ],
+  [
+   "EW PIPE",
+   6160.0,
+   384.0
+  ],
+  [
+   "EW PIPE",
+   6240.0,
+   6276.0
+  ],
+  [
+   "BANGS",
+   8048.0,
+   5484.0
+  ]
+ ],
+ "matched": [
+  "BANGS AVENUE",
+  "COMSTOCK STREET",
+  "COOKMAN AVENUE",
+  "LAKE AVENUE",
+  "LANGFORD STREET",
+  "MAIN STREET",
+  "MATTISON AVENUE",
+  "PROSPECT AVENUE",
+  "SPRINGWOOD AVENUE"
+ ]
+}
