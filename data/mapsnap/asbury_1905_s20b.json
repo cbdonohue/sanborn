@@ -1,5 +1,42 @@
 {
- "source": "mapsnap",
+ "source": "street crossings picked on the scan by Claude",
+ "corners_px": [
+  [
+   0,
+   0
+  ],
+  [
+   8442,
+   0
+  ],
+  [
+   8442,
+   9972
+  ],
+  [
+   0,
+   9972
+  ]
+ ],
+ "corners_lonlat": [
+  [
+   -74.02246577814188,
+   40.22091055458402
+  ],
+  [
+   -74.02409724291637,
+   40.224161978876644
+  ],
+  [
+   -74.01908682685796,
+   40.22563922004018
+  ],
+  [
+   -74.01745536208348,
+   40.222387795747565
+  ]
+ ],
+ "streets": [],
  "labels": [
   [
    "STEAM",
@@ -22,5 +59,9 @@
    2052.0
   ]
  ],
- "matched": []
+ "matched": [
+  "ASBURY AVENUE",
+  "PROSPECT AVENUE",
+  "DUNLEWY STREET"
+ ]
 }

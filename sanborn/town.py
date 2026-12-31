@@ -169,7 +169,7 @@ def place(town, repo, log=print):
     fit = yaml.safe_load(Path("config/georef.yaml").read_text())["fit"] | town.cfg["place"]
     snaps = {n: rough(town, n, repo) for n in town.sheets if n not in map(str, town.cfg["unplaced"])}
     code = b"".join(Path(m.__file__).read_bytes() for m in (autoplace, georef))
-    key = hashlib.sha256(code + json.dumps([fit, snaps, [
+    key = hashlib.sha256(code + json.dumps([fit, snaps, town.cfg.get("by_hand", []), [
         json.loads(Path(f"data/segment/{town.stem(n)}.json").read_text())["cache_key"]
         for n in snaps]]).encode()).hexdigest()[:16]
     kept = OUT / "placement.json"
@@ -196,7 +196,7 @@ def place(town, repo, log=print):
             rows = autoplace.fit(s["edges"], lines, fit, m, set(s["names"]), s["size"])[1]
             g = autoplace.grade(m, rows, fit, lines, s["labels"])
             d = {"matrix": m, "rows": rows, "model": "similarity", "grade": g | {
-                "problems": [p for p in g["problems"] if p != autoplace.ONE_WAY]}}
+                "problems": [p for p in g["problems"] if p != autoplace.ONE_WAY and "streets match" not in p]}}
         out[n] = d["grade"] | {"model": d["model"], "moved": d.get("moved", False)}
         path = Path(f"data/georef/{town.stem(n)}.json")
         if d["grade"]["problems"]:

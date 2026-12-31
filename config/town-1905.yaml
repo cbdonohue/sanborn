@@ -49,7 +49,7 @@ insets:                        # a second map in one corner, as sheet pixels: be
   39: [[4219, 0], [8348, 0], [8348, 4969], [4219, 4969]]
 finished: []
 unplaced: []
-by_hand: [26, 45]     # edge of town, too few streets to measure: crossings and shared corners picked on the scans
+by_hand: [26, 45, 20b, 39b]     # edge of town, too few streets to measure: crossings and shared corners picked on the scans
 fetch: {tile_px: 1536, at_once: 3, tries: 3}
 place:                         # on top of the values under fit in georef.yaml
   px_per_ft: 6.65              # 60 ft to the inch, as measured on 23 sheets
