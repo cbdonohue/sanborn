@@ -1,17 +1,7 @@
 {
- "key": "8e6fe1168c413937",
+ "key": "c305a2da6d792648",
  "sheets": {
-  "20b": {
-   "problems": [
-    "mapsnap could not place it"
-   ]
-  },
   "33b": {
-   "problems": [
-    "mapsnap could not place it"
-   ]
-  },
-  "39b": {
    "problems": [
     "mapsnap could not place it"
    ]
@@ -619,6 +609,41 @@
     6.652
    ],
    "bearing": 105.81,
+   "problems": [],
+   "model": "similarity",
+   "moved": false
+  },
+  "20b": {
+   "streets": {
+    "Asbury Avenue": 22,
+    "Dunlewy Street": 36,
+    "Prospect Avenue": 24
+   },
+   "names_in_place": [],
+   "samples": 82,
+   "rms_ft": 1.14,
+   "px_per_ft": [
+    6.652,
+    6.652
+   ],
+   "bearing": 338.96,
+   "problems": [],
+   "model": "similarity",
+   "moved": false
+  },
+  "39b": {
+   "streets": {},
+   "names_in_place": [
+    "Pine Street",
+    "Sunset Avenue"
+   ],
+   "samples": 0,
+   "rms_ft": null,
+   "px_per_ft": [
+    6.652,
+    6.652
+   ],
+   "bearing": 15.27,
    "problems": [],
    "model": "similarity",
    "moved": false

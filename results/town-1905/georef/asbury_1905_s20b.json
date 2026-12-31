@@ -1,0 +1,35 @@
+{
+ "sheet": "asbury_1905_s20b.tif",
+ "crs": "EPSG:4326",
+ "model": "similarity",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   -1.932557183704705e-07,
+   5.024484615327047e-07,
+   -74.02246577814188
+  ],
+  [
+   3.8514857766140706e-07,
+   1.4813890528865062e-07,
+   40.22091055458402
+  ]
+ ],
+ "start": "street crossings picked on the scan by Claude",
+ "px_per_ft": [
+  6.652,
+  6.652
+ ],
+ "bearing_of_right_deg": 338.96,
+ "streets": {
+  "Asbury Avenue": 22,
+  "Dunlewy Street": 36,
+  "Prospect Avenue": 24
+ },
+ "rms_ft": 1.14,
+ "check_against_todays_buildings": {
+  "places": 30,
+  "median_ft": 5.5,
+  "p80_ft": 10.9
+ }
+}

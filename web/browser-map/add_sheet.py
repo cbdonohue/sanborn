@@ -9,7 +9,7 @@ Writes into site/: sheets.json, today.json and one folder per sheet. Needs numpy
 import argparse, json, math, re, sys
 from pathlib import Path
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageDraw, ImageOps
 from streets import add_area
 
 Image.MAX_IMAGE_PIXELS = None
@@ -21,6 +21,8 @@ ap.add_argument("--link", help="page about the scan")
 ap.add_argument("--note", help="what is known about this sheet's errors")
 ap.add_argument("--site", type=Path, default=Path(__file__).resolve().parent / "site")
 ap.add_argument("--full-size", help="WIDTHxHEIGHT of the original, when --tif is a smaller copy")
+ap.add_argument("--list", default="sheets.json", help="which year's list the sheet goes in, such as sheets-1905.json")
+ap.add_argument("--inset", help="JSON polygon in sheet pixels: a second map in one corner. A label ending in b keeps only it, others leave it out")
 ap.add_argument("--no-streets", action="store_true", help="don't fetch OpenStreetMap (tests)")
 a = ap.parse_args()
 site = a.site
@@ -40,7 +42,7 @@ if len(names) != 1:
     sys.exit(f"Expected one sheet in the export, found {sorted(names)}")
 name = names.pop()
 key = re.sub(r"[^A-Za-z0-9_-]", "_", Path(name).stem)
-sheets = load("sheets.json", [])
+sheets = load(a.list, [])
 old = next((s for s in sheets if s.get("key") == key), None)
 if not old and not (a.tif and a.label):
     sys.exit(f"{name} is not on the map yet: give --tif and --label")
@@ -75,7 +77,7 @@ def start(deg):
     c, s = math.cos(math.radians(deg)) * scale, math.sin(math.radians(deg)) * scale
     M = np.array([[c, s], [s, -c]])                  # pixels go down, latitude goes up
     return np.vstack([M, pmid.mean(0) - mid.mean(0) @ M])
-if len(feats) < 4:
+if len(feats) < 2:
     sys.exit("Too few buildings to work out where the sheet lies")
 A, err = min((fit(start(d), 8) for d in range(0, 360, 30)), key=lambda r: r[1])
 A, err = fit(A, 12)
@@ -101,7 +103,12 @@ if a.tif:
     if min(im.size) > 5000:
         im = im.reduce(2)
     kx, ky = w0 / im.width, h0 / im.height
-    north = im.convert("RGBA").transform((w, h), Image.AFFINE,
+    im = im.convert("RGBA")
+    if a.inset:
+        mask = Image.new("L", im.size)
+        ImageDraw.Draw(mask).polygon([(x / kx, y / ky) for x, y in json.loads(a.inset)], fill=255)
+        im.putalpha(mask if a.label.endswith("b") else ImageOps.invert(mask))
+    north = im.transform((w, h), Image.AFFINE,
         [dx[0] / kx, dy[0] / kx, t[0] / kx, dx[1] / ky, dy[1] / ky, t[1] / ky], Image.BICUBIC, fillcolor=(0, 0, 0, 0))
     north.save(out / "scan.webp", quality=72, method=6)
     north.resize((1400, round(1400 * h / w)), Image.LANCZOS).save(out / "scan-small.webp", quality=72, method=6)
@@ -125,7 +132,7 @@ for k in ("label", "link", "note"):
 gone = [s for s in sheets if s.get("missing") and s["label"] != entry["label"]]   # sheets without a place stay listed, last
 sheets = [s for s in sheets if s.get("key") not in (None, key)] + [entry]
 sheets.sort(key=lambda s: [int(x) if x.isdigit() else x for x in re.split(r"(\d+)", s["label"])][1:] or [0])
-save(site / "sheets.json", sheets + gone)
+save(site / a.list, sheets + gone)
 
 # ---- today's streets, buildings and water around the sheet, added to what is there
 if a.tif and not a.no_streets:

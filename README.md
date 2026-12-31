@@ -81,6 +81,10 @@ http://localhost:8000/walk-1890/site/.
   `to_check.csv` lists the 29 buildings the scans don't settle. `data/checks/marked.csv` has the outcome for each
   marked building, plus 115 others found on the way (mostly named hotels and cottages whose number the run
   missed), and `tools/apply_checks.py` lays it over `web/browser-map/site` as of commit bb2284f.
+- `results/town-1905/`: the 1905 map of the same town, 26 sheets and three small corner maps, read on
+  2026-12-31 for $49.51. Start with `report.md`. 4,501 outlines are on the map; the waterworks (33b) is not.
+  Claude compared sheet 21 and about 200 other buildings with the scans; the rest is as the model read it.
+  `asbury_1905_*.geojson` hold the six corrections in `data/checks/asbury_1905.csv`.
 - `results/model-test-s35.md`: how three models compared on sheet 35. `tools/compare_models.py` ran it.
 - `results/asbury_1890_s35_read.json`: the model's first answer for sheet 35, without corrections.
 
@@ -162,6 +166,7 @@ corrections or a new placement.
 
     uv run sanborn town --mapsnap ../mapsnap                         # free: about half an hour the first time
     uv run --env-file .env sanborn town --yes --max-cost 35          # paid: reads everything
+    uv run sanborn town --config config/town-1905.yaml               # another volume: 1905, free part
     uv run python tools/rehearse.py                                  # made-up answers, no cost
 
 The free part fetches the scans from Princeton's public image service, traces them, places

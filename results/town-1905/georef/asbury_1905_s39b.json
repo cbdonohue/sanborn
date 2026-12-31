@@ -1,0 +1,27 @@
+{
+ "sheet": "asbury_1905_s39b.tif",
+ "crs": "EPSG:4326",
+ "model": "similarity",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   1.4179922586278544e-07,
+   5.19321873912947e-07,
+   -74.01945709010296
+  ],
+  [
+   3.9808278141668495e-07,
+   -1.0869526794434144e-07,
+   40.22663739647737
+  ]
+ ],
+ "start": "street crossings picked on the scan by Claude",
+ "px_per_ft": [
+  6.652,
+  6.652
+ ],
+ "bearing_of_right_deg": 15.27,
+ "streets": {},
+ "rms_ft": null,
+ "check_against_todays_buildings": null
+}

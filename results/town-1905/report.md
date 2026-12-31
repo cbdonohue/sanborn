@@ -1,6 +1,6 @@
 # asbury_1905: hands-off run
 
-4511 of 4511 outlines on 29 sheets were read. 4455 are on the map, next to the 0 finished before. 1198 have something to check. The readings cost $49.51.
+4511 of 4511 outlines on 29 sheets were read. 4501 are on the map, next to the 0 finished before. 1198 have something to check. The readings cost $49.51.
 
 All placed sheets together: `data/export/asbury_1905_town.geojson` and `data/export/asbury_1905_town.gpkg`.
 
@@ -32,15 +32,13 @@ All placed sheets together: `data/export/asbury_1905_town.geojson` and `data/exp
 | 43 | 171 | yes | 1.61 ft | 122 | 169 | 5 | 50 | 13 | 59 |
 | 44 | 244 | yes | 1.54 ft | 184 | 237 | 9 | 120 | 0 | 105 |
 | 45 | 104 | yes | 2.7 ft | 79 | 96 | 1 | 54 | 0 | 37 |
-| 20b | 44 | no |  | 30 | 43 | 0 | 20 | 0 | 27 |
+| 20b | 44 | yes | 1.14 ft | 30 | 43 | 0 | 20 | 0 | 27 |
 | 33b | 10 | no |  | 5 | 7 | 0 | 0 | 0 | 6 |
-| 39b | 2 | no |  | 1 | 2 | 1 | 0 | 0 | 1 |
+| 39b | 2 | yes | None ft | 1 | 2 | 1 | 0 | 0 | 1 |
 
 ## Not on the map
 
-- Sheet 20b: mapsnap could not place it. Its data is in sheet pixels.
 - Sheet 33b: mapsnap could not place it. Its data is in sheet pixels.
-- Sheet 39b: mapsnap could not place it. Its data is in sheet pixels.
 
 ## Where neighbors meet
 

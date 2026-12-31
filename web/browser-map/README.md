@@ -33,3 +33,10 @@ The two-sheet version of the page is in this repository's history (commit 972974
 The buildings come from `../../results/checked/`: the readings after every building marked as doubtful was compared
 with its scan by Claude. Refresh a sheet from there with `python3 add_sheet.py ../../results/checked/asbury_1890_sNN.geojson`.
 Don't run `add_town.py` on `results/town-1890/`, because that would undo the check.
+
+## Two years (2026-12-31)
+
+The page has a switch between 1890 and 1905. 1890 is `sheets.json`, 1905 is `sheets-1905.json`; both use the same `today.json` and `<key>/` folders.
+A 1905 sheet: `python3 add_sheet.py asbury_1905_s22.geojson --tif asbury_1905_s22.tif --label 22 --list sheets-1905.json --note "..."`.
+Sheets 20, 33 and 39 hold a second map in a corner (20b, 33b, 39b): give both halves `--inset` with the polygon in `config/town-1905.yaml` of the tool.
+1905 data: `results/town-1905/` in cbdonohue/sanborn.

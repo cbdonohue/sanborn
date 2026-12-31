@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<title>Asbury Park in 1890</title>
-<meta name="claude:search" content="Interactive map of buildings read from sheets of the 1890 Sanborn fire insurance atlas of Asbury Park, New Jersey, laid over today's streets. Search by address, use or name, color by use, material, stories or doubtful readings, click a building to see its values beside the scan, and fade the old sheets in and out. A historical GIS web map with a yellow title band.">
+<title>Asbury Park in 1890 and 1905</title>
+<meta name="claude:search" content="Interactive map of buildings read from sheets of the 1890 and 1905 Sanborn fire insurance atlases of Asbury Park, New Jersey, laid over today's streets. Search by address, use or name, color by use, material, stories or doubtful readings, click a building to see its values beside the scan, and fade the old sheets in and out. A historical GIS web map with a yellow title band.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600&family=Zilla+Slab:wght@700&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
@@ -16,6 +16,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Public Sans",
 header{grid-area:head;background:var(--band);padding:18px 20px}
 h1{font:700 34px/1.05 "Zilla Slab",Rockwell,serif;margin:0 0 6px}
 header p{margin:0;font-size:15px}
+#year{display:flex;margin:0 0 10px}#year button{min-width:84px;font-weight:600;border-color:var(--ink);border-radius:0}#year button+button{border-left:0}#year button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 #map{grid-area:map;background:var(--land);font:inherit;z-index:0}
 main{grid-area:panel;position:relative;overflow-y:auto;padding:16px 20px 24px}
 section{padding-bottom:18px;margin-bottom:16px;border-bottom:1px solid var(--line)}
@@ -53,7 +54,7 @@ summary{cursor:pointer;min-height:36px;padding-top:6px}
 label.btn{display:inline-block;border:1px solid var(--dim);border-radius:4px;padding:10px 12px;cursor:pointer;margin:0}
 @media(max-width:640px){html,body{height:auto}body{display:block}header{padding:14px 16px}h1{font-size:32px}#map{height:58vh;height:58svh}main{padding:16px}}
 </style></head><body>
-<header><h1>Asbury Park in 1890</h1><p id="sum">Loading the buildings…</p></header>
+<header><h1>Asbury Park in <span class="yr">1890</span></h1><div id="year" role="group" aria-label="Year of the map"><button data-y="1890" aria-pressed="true">1890</button><button data-y="1905" aria-pressed="false">1905</button></div><p id="sum" aria-live="polite">Loading the buildings…</p></header>
 <div id="map" aria-label="Map of the buildings"></div>
 <main>
 <section id="card" hidden aria-live="polite"></section>
@@ -61,8 +62,8 @@ label.btn{display:inline-block;border:1px solid var(--dim);border-radius:4px;pad
 <section><label for="by">Color by</label><select id="by"><option value="use">Use</option><option value="material">Material</option><option value="stories">Stories</option><option value="check">Readings to check</option></select>
 <div id="key" class="rows" style="margin-top:8px"></div><p id="mix" class="dim" style="margin:8px 0 0">Click a row to hide or show it. A building with several uses is colored by one of them.</p></section>
 <section id="many" hidden><h2>Sheets</h2><div id="list" class="rows"></div><p id="gone" class="dim" style="margin:8px 0 0"></p></section>
-<section><label for="op">1890 scan</label><input id="op" type="range" min="0" max="100" value="55" aria-label="How strongly the 1890 scan shows">
-<label class="check"><input type="checkbox" id="fill" checked>1890 buildings</label>
+<section><label for="op"><span class="yr">1890</span> scan</label><input id="op" type="range" min="0" max="100" value="55" aria-label="How strongly the scan shows">
+<label class="check"><input type="checkbox" id="fill" checked><span><span class="yr">1890</span> buildings</span></label>
 <label class="check"><input type="checkbox" id="names" checked>Today's street names</label>
 <label class="check"><input type="checkbox" id="now">Today's buildings, outlined</label>
 <label class="check" id="twicel" hidden><input type="checkbox" id="twice"><span id="twicet"></span></label></section>
@@ -72,7 +73,7 @@ label.btn{display:inline-block;border:1px solid var(--dim);border-radius:4px;pad
 <p id="need"></p><details><summary>Notes on each sheet</summary><div id="fit"></div></details></section>
 <section><h2>Newer export</h2><p>Open a GeoJSON file from the export step to see it here. It replaces that sheet's buildings in this tab only and doesn't change the saved map.</p>
 <input type="file" id="file" accept=".geojson,.json"><label class="btn" for="file">Open a GeoJSON file</label> <button id="back" hidden>Back to the saved map</button><p id="msg" class="dim" style="margin-top:8px" role="status"></p></section>
-<section class="dim"><span id="scans"></span> from the 1890 Sanborn map of Asbury Park, Princeton University Library. Today's streets, lake and buildings: © <a href="https://www.openstreetmap.org/copyright" style="color:inherit">OpenStreetMap contributors</a>, ODbL. They were also used to place the sheets.</section>
+<section class="dim"><span id="scans"></span> from the <span class="yr">1890</span> Sanborn map of Asbury Park, Princeton University Library. Today's streets, lake and buildings: © <a href="https://www.openstreetmap.org/copyright" style="color:inherit">OpenStreetMap contributors</a>, ODbL. They were also used to place the sheets.</section>
 </main>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script>
@@ -82,7 +83,7 @@ const css=v=>{const e=document.createElement('i');e.style.color=`var(${v})`;docu
 const GREY='#c9ccce', LOW=.8;
 // Order matters: the first pattern that fits a reading decides its group.
 const USES=[
-['Hotel, public or amusement','#7d5ba6',/church|chapel|school|college|library|opera|hotel|\bstage\b|^hall|fire eng|fire co\b|hook & ladder|police|(pass|r\.r)[^;]*station|bath house|pavilion|board walk|carrousel|merry go|t[ou]boggan|board(ing|g\.)$/i],
+['Hotel, public or amusement','#7d5ba6',/church|chapel|school|college|library|opera|hotel|\bstage\b|^hall|fire eng|fire co\b|hook & ladder|police|(pass|r\.r)[^;]*station|bath house|pavilion|board walk|carrousel|merry.go|crystal maze|casino|t[ou]boggan|board(ing|g\.)$/i],
 ['Bank or office','#3a7ca5',/^(real est|bank|office|insurance office$|trust|p\.o)/i],
 ['Shop or restaurant','#d9536f',/\bstores?\b|drug|bakery|shoes|gro\.|office|furni|hardware|cigars|barber|meat|rest(aurant|\.)|cafe|tailor|milly|clo\.|stoves|laun|fish|candy|butter|piano|flour|b\. & s|confec|ice cream|photo|undertak|bill'ds|studio/i],
 ['Workshop or factory','#4f8f55',/print|shop|paint|fac\.|mfy|m'f'y|b'l'r|\bblr|oven|carp'?[et]|carp'r|cornic|b(l\.)? ?sm\.|sm'?ith|mill\b|mach|dynamo|power house|pump|purif|saw|stone cut|roofer|chopping|glazing/i],
@@ -90,7 +91,7 @@ const USES=[
 ['Stable, shed or outbuilding','#9a6a3c',/stable|shed|livery|carr|wagon|buggy|barn|(ice|lamp|hot|coal|lime|tool|car|ware|w\.|wash) house|platf|\bhay\b|stor'?a?ge|lumber|coal|lime|w\.c\./i],
 ['Other','#6d7378',/./]];
 // "D." is the key's short form of dwelling.
-const useOf=p=>p.use&&p.use.replace(/(^|; )d\.?(?=;|$| abv| 2)/gi,'$1dwelling');
+const useOf=p=>p.use&&p.use.replace(/(^|; )d\.?(?=;|$| abv| 2)/gi,'$1dwelling').replace(/\bchine\.? laundry/gi,'Chinese laundry').replace(/tenem'ts/gi,'tenements');
 // Traced from the scan, but no model or person has read its text yet.
 const unread=p=>!p.read_model&&!p.read_error&&['use','stories','address','name'].every(k=>p[k]==null&&!p[k+'_model']);
 const MODES={
@@ -112,7 +113,8 @@ map.attributionControl.setPrefix(false).addAttribution('© <a href="https://www.
 L.control.scale({imperial:true}).addTo(map);
 ['base','scan','blds','now','names'].forEach((n,i)=>{const e=map.createPane(n);e.style.zIndex=300+i*20;if(n!=='blds')e.style.pointerEvents='none'});
 const R={base:L.canvas({pane:'base',padding:.5}),blds:L.canvas({pane:'blds',padding:.5,tolerance:4}),now:L.canvas({pane:'now',padding:.5})};
-let today,gone=[],sheets=[],feats=[],layer,off=new Set(),picked,streets,water,full={};
+const LISTS={1890:'sheets.json',1905:'sheets-1905.json'},kept={};
+let year=1890,turn=0,today,gone=[],sheets=[],feats=[],layer,off=new Set(),picked,streets,water,full={};
 const plural=(n,w)=>`${n} ${w}${n===1?'':'s'}`, sorted=()=>sheets.sort((a,b)=>String(a.label).localeCompare(b.label,undefined,{numeric:true}));
 const nowL=L.layerGroup(), nameL=L.layerGroup(), flip=g=>g.map(([x,y])=>[y,x]);
 
@@ -153,6 +155,7 @@ function show(){
   const h=feats.filter(f=>seen(f.properties)).length,one=sheets.length===1;
   $('sum').textContent=`${feats.length.toLocaleString()} buildings from ${one?'one fire insurance sheet':sheets.length+' fire insurance sheets'}, over today's streets`;
   $('hand').textContent=h?`Claude then checked ${h.toLocaleString()} buildings against the scan and corrected what was wrong. No person has checked them.`:'None has been checked yet.';
+  if(year===1905)$('hand').textContent='Claude compared the whole of sheet 21 and about 200 buildings on other sheets with the scans, and corrected what was wrong. The other buildings are as the model read them.';
   const nr=sheets.filter(s=>s.data.features.every(f=>unread(f.properties))).map(s=>s.label);if(nr.length)$('hand').textContent+=` Sheet ${nr.join(', ')} shows only outlines and materials, because its writing hasn't been read yet.`;
   const nc=feats.filter(f=>why(f.properties).length).length;$('need').textContent=`${nc===1?'1 building is':nc.toLocaleString()+' buildings are'} still marked to check. Choose "Readings to check" under "Color by" to see them.`;
   $('fit').innerHTML=sheets.map(s=>{const t=s.data.about?.todays_building_fronts,x=[t?.median_ft!=null&&`Today's building fronts sit a median of ${t.median_ft} ft from its block edges.`,s.note].filter(Boolean).join(' ');return x&&`<p><b>Sheet ${esc(s.label)}.</b> ${esc(x)}</p>`}).join('');
@@ -166,7 +169,7 @@ function pick(f,go){const was=picked;picked=f;mark(was,f);card();
 function card(){
   const c=$('card');c.hidden=!picked;if(!picked){c.innerHTML='';return}
   const p=picked.properties,twin=[p._from,...picked._also].filter(Boolean);
-  c.innerHTML=`<div class="top"><h2>${esc(title(p))}</h2><button id="x" aria-label="Close building">Close</button></div>${picked._s.toImage?'<canvas id="crop" role="img" aria-label="This building on the 1890 sheet"></canvas>':''}`+
+  c.innerHTML=`<div class="top"><h2>${esc(title(p))}</h2><button id="x" aria-label="Close building">Close</button></div>${picked._s.toImage?'<canvas id="crop" role="img" aria-label="This building on the ${year} sheet"></canvas>':''}`+
   (why(p).length?`<p class="warn">To check: ${esc(why(p).join('. '))}.</p>`:'')+
   twin.map(t=>`<p>Also drawn on sheet ${esc(t._s.label)}, where it reads: ${esc(FIELDS.filter(([k])=>t.properties[k]!=null).map(([k,n])=>`${n.toLowerCase()} ${words(t.properties[k],k)}`).join(', ')||'nothing')}.</p>`).join('')+
   (unread(p)?'<p>Only the outline and material are known. The writing on this building hasn\'t been read yet.</p>':'')+
@@ -209,17 +212,35 @@ function scans(){const v=map.getBounds(),z=map.getZoom(),d=Math.log2(Math.min(2,
   for(const s of sheets)if(s.img){const seen=v.intersects(s.bounds),u=s.key+(seen&&z>=18.75?'/scan.webp':seen&&z+d>=17.25?'/scan-small.webp':'/scan-tiny.webp');
     if(s.url===u)continue;s.url=u;const im=new Image();im.src=u;im.decode().then(()=>{if(s.url===u)s.img.setUrl(u)},()=>{if(s.url===u)s.url=null})}}
 async function start(){
-  let list;const now=get('today.json');now.catch(()=>{});try{list=await get('sheets.json');list.forEach(s=>{if(!s.missing){s.load=get(s.key+'/buildings.json');s.load.catch(()=>{})}});today=await now}
-  catch(e){$('sum').textContent='The map data didn\'t load. Reload the page to try again.';console.error(e);return}
-  map.setView([40.2159,-74.011],16);base();labels();
-  gone=list.filter(s=>s.missing);list=list.filter(s=>!s.missing);let n=0;const lost=[];
-  await Promise.all(list.map(async s=>{try{s.was=s.data=valid(await s.load);sheets.push(s)}catch(e){lost.push(s.label);console.error(e)}
-    if(list.length>1)$('sum').textContent=`Loading sheets: ${++n} of ${list.length}`}));
+  const now=get('today.json');now.catch(()=>{});
+  map.setView([40.2159,-74.011],16);
+  const first=load(1890,now);
+  try{today=await now;base();labels()}catch(e){$('sum').textContent='The map data didn\'t load. Reload the page to try again.';console.error(e);return}
+  await first}
+// One year at a time. A year stays in memory, so going back to it is quick, and the map keeps its place.
+async function load(y,wait){
+  const me=++turn;
+  sheets.forEach(s=>{s.img&&s.img.remove();s.img=s.url=null});
+  sheets=[];gone=[];picked=null;off.clear();layer&&layer.remove();layer=null;feats=[];$('msg').textContent='';$('key').innerHTML='';card();find();
+  year=y;document.querySelectorAll('.yr').forEach(e=>e.textContent=y);$('year').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.y===y));
+  $('sum').textContent='Loading the buildings…';
+  const first=!Object.keys(kept).length,lost=[];
+  if(!kept[y]){let list;
+    try{list=await get(LISTS[y]);await wait}catch(e){if(me===turn)$('sum').textContent='The buildings didn\'t load. Reload the page to try again.';console.error(e);return}
+    const on=list.filter(s=>!s.missing);let n=0;
+    await Promise.all(on.map(async s=>{try{s.was=s.data=valid(await get(s.key+'/buildings.json'))}catch(e){lost.push(s.label);console.error(e)}
+      if(me===turn)$('sum').textContent=`Loading sheets: ${++n} of ${on.length}`}));
+    const got={sheets:on.filter(s=>s.data),gone:list.filter(s=>s.missing)};
+    if(!lost.length)kept[y]=got;
+    if(me!==turn)return;
+    sheets=got.sheets;gone=got.gone}
+  else{sheets=[...kept[y].sheets];gone=kept[y].gone;sheets.forEach(s=>s.data=s.was)}
   if(!sheets.length){$('sum').textContent='The buildings didn\'t load. Reload the page to try again.';return}
-  map.fitBounds(L.latLngBounds(sheets.flatMap(s=>{const b=around(s.data);return[b.getSouthWest(),b.getNorthEast()]})),{padding:[16,16],animate:false});
-  sorted();for(const s of sheets){s.url=s.key+'/scan-tiny.webp';s.img=L.imageOverlay(s.url,s.bounds,{pane:'scan',alt:`1890 Sanborn sheet ${s.label}`}).addTo(map)}
+  if(first)map.fitBounds(L.latLngBounds(sheets.flatMap(s=>{const b=around(s.data);return[b.getSouthWest(),b.getNorthEast()]})),{padding:[16,16],animate:false});
+  sorted();for(const s of sheets){s.url=s.key+'/scan-tiny.webp';s.img=L.imageOverlay(s.url,s.bounds,{pane:'scan',alt:`${year} Sanborn sheet ${s.label}`}).addTo(map)}
   scans();zoomed();show();
   if(lost.length)$('sum').textContent+=`. Sheet ${lost.join(', ')} didn't load.`}
+$('year').onclick=e=>{const b=e.target.closest('button');if(b&&+b.dataset.y!==year&&today)load(+b.dataset.y)};
 let far;const zoomed=()=>{wide();const f=map.getZoom()<17.5;if(f!==far){far=f;paint()}map.getPane('names').style.display=map.getZoom()<16.25?'none':''};
 // Wheel and touchpad zoom that glides under the pointer. The drawing stretches while it moves and is redrawn at the end, or after a long zoom.
 {let goal,z,drawn,at,spot,raf=0;const calm=matchMedia('(prefers-reduced-motion:reduce)');
