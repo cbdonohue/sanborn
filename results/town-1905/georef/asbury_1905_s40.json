@@ -1,0 +1,38 @@
+{
+ "sheet": "asbury_1905_s40.tif",
+ "crs": "EPSG:4326",
+ "model": "affine",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   1.4246693638713806e-07,
+   5.193457943169266e-07,
+   -74.02293998633724
+  ],
+  [
+   4.003722136717694e-07,
+   -1.0436117486279701e-07,
+   40.21926764037544
+  ]
+ ],
+ "start": "mapsnap",
+ "px_per_ft": [
+  6.599,
+  6.685
+ ],
+ "bearing_of_right_deg": 15.26,
+ "streets": {
+  "Bangs Avenue": 10,
+  "Church Street": 27,
+  "Prospect Avenue": 64,
+  "Sewall Avenue": 26,
+  "Summerfield Avenue": 43,
+  "Washington Avenue": 20
+ },
+ "rms_ft": 1.59,
+ "check_against_todays_buildings": {
+  "places": 25,
+  "median_ft": 8.2,
+  "p80_ft": 14.6
+ }
+}

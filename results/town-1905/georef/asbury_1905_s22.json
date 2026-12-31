@@ -1,0 +1,39 @@
+{
+ "sheet": "asbury_1905_s22.tif",
+ "crs": "EPSG:4326",
+ "model": "affine",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   1.4047189074181037e-07,
+   5.211980416020255e-07,
+   -74.01303177225611
+  ],
+  [
+   3.970119397937485e-07,
+   -1.0908790686954472e-07,
+   40.21822209126387
+  ]
+ ],
+ "start": "mapsnap",
+ "px_per_ft": [
+  6.627,
+  6.674
+ ],
+ "bearing_of_right_deg": 15.17,
+ "streets": {
+  "Asbury Avenue": 56,
+  "Bond Street": 41,
+  "Emory Street": 50,
+  "Grand Avenue": 41,
+  "Main Street": 24,
+  "Monroe Avenue": 66,
+  "Sewall Avenue": 53
+ },
+ "rms_ft": 2.1,
+ "check_against_todays_buildings": {
+  "places": 280,
+  "median_ft": 8.5,
+  "p80_ft": 17.7
+ }
+}

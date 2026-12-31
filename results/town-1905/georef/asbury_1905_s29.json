@@ -1,0 +1,41 @@
+{
+ "sheet": "asbury_1905_s29.tif",
+ "crs": "EPSG:4326",
+ "model": "affine",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   5.159380784591906e-07,
+   -1.4308824793882552e-07,
+   -74.00493499761362
+  ],
+  [
+   -1.0707915336860594e-07,
+   -3.984315576016132e-07,
+   40.22742440195088
+  ]
+ ],
+ "start": "mapsnap",
+ "px_per_ft": [
+  6.639,
+  6.703
+ ],
+ "bearing_of_right_deg": 105.15,
+ "streets": {
+  "4th Avenue": 41,
+  "5th Avenue": 50,
+  "6th Avenue": 47,
+  "Bergh Street": 22,
+  "Grand Avenue": 20,
+  "Heck Street": 14,
+  "Park Avenue": 18,
+  "Sunset Avenue": 15,
+  "Webb Street": 36
+ },
+ "rms_ft": 2.55,
+ "check_against_todays_buildings": {
+  "places": 164,
+  "median_ft": 15.9,
+  "p80_ft": 22.2
+ }
+}

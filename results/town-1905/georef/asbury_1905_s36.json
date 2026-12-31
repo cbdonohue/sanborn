@@ -1,0 +1,37 @@
+{
+ "sheet": "asbury_1905_s36.tif",
+ "crs": "EPSG:4326",
+ "model": "affine",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   1.448338113041542e-07,
+   5.194662206317483e-07,
+   -74.01567867768486
+  ],
+  [
+   3.9714834489562094e-07,
+   -1.1190947571663329e-07,
+   40.2246504409156
+  ]
+ ],
+ "start": "mapsnap",
+ "px_per_ft": [
+  6.635,
+  6.658
+ ],
+ "bearing_of_right_deg": 15.62,
+ "streets": {
+  "4th Avenue": 46,
+  "5th Avenue": 44,
+  "Langford Street": 52,
+  "Main Street": 29,
+  "Memorial Drive": 32
+ },
+ "rms_ft": 2.35,
+ "check_against_todays_buildings": {
+  "places": 96,
+  "median_ft": 9.6,
+  "p80_ft": 15.4
+ }
+}

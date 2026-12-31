@@ -1,0 +1,36 @@
+{
+ "sheet": "asbury_1905_s32.tif",
+ "crs": "EPSG:4326",
+ "model": "affine",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   5.153941800720646e-07,
+   -1.4563935779876533e-07,
+   -73.99989712629676
+  ],
+  [
+   -1.1073373033414004e-07,
+   -3.9719075278174836e-07,
+   40.230148001948784
+  ]
+ ],
+ "start": "mapsnap",
+ "px_per_ft": [
+  6.653,
+  6.69
+ ],
+ "bearing_of_right_deg": 105.66,
+ "streets": {
+  "8th Avenue": 11,
+  "Deal Lake Drive": 19,
+  "Kingsley Street": 46,
+  "Webb Street": 50
+ },
+ "rms_ft": 1.64,
+ "check_against_todays_buildings": {
+  "places": 84,
+  "median_ft": 10.0,
+  "p80_ft": 14.1
+ }
+}

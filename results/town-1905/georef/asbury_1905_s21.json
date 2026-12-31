@@ -1,0 +1,40 @@
+{
+ "sheet": "asbury_1905_s21.tif",
+ "crs": "EPSG:4326",
+ "model": "affine",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   1.4305824057882516e-07,
+   5.22898856181594e-07,
+   -74.01389073313531
+  ],
+  [
+   3.9973115808952224e-07,
+   -1.1265422664686454e-07,
+   40.215066618905404
+  ]
+ ],
+ "start": "mapsnap",
+ "px_per_ft": [
+  6.582,
+  6.633
+ ],
+ "bearing_of_right_deg": 15.34,
+ "streets": {
+  "Bangs Avenue": 47,
+  "Bond Street": 36,
+  "Cookman Avenue": 42,
+  "Emory Street": 23,
+  "Lake Avenue": 13,
+  "Main Street": 23,
+  "Mattison Avenue": 32,
+  "Summerfield Avenue": 60
+ },
+ "rms_ft": 2.56,
+ "check_against_todays_buildings": {
+  "places": 346,
+  "median_ft": 1.9,
+  "p80_ft": 4.2
+ }
+}

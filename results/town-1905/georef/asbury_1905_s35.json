@@ -1,0 +1,37 @@
+{
+ "sheet": "asbury_1905_s35.tif",
+ "crs": "EPSG:4326",
+ "model": "affine",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   1.452326091410568e-07,
+   5.196638964498204e-07,
+   -74.01685712143694
+  ],
+  [
+   3.989388216829838e-07,
+   -1.1217031410949573e-07,
+   40.22135355690434
+  ]
+ ],
+ "start": "mapsnap",
+ "px_per_ft": [
+  6.622,
+  6.639
+ ],
+ "bearing_of_right_deg": 15.59,
+ "streets": {
+  "1st Avenue": 46,
+  "2nd Avenue": 11,
+  "Langford Street": 39,
+  "Main Street": 48,
+  "Second Avenue": 41
+ },
+ "rms_ft": 0.87,
+ "check_against_todays_buildings": {
+  "places": 147,
+  "median_ft": 4.9,
+  "p80_ft": 12.7
+ }
+}

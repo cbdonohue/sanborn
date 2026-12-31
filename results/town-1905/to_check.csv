@@ -1,0 +1,1199 @@
+sheet,id,px_left,px_top,px_right,px_bottom,why
+20,asbury_1905_s20-0021,3961,4808,4152,4929,A house or shop with no number
+20,asbury_1905_s20-0033,6268,5284,6427,5477,Street number 1104 does not fit the numbers nearby
+20,asbury_1905_s20-0041,7094,5412,7183,5530,Street number 1112 does not fit the numbers nearby
+20,asbury_1905_s20-0048,5998,5569,6301,5689,"Street number found late, and a neighbor has the same"
+20,asbury_1905_s20-0052,4657,5621,5078,5711,"Street number found late, and a neighbor has the same"
+20,asbury_1905_s20-0054,4656,5711,5076,5802,"Street number found late, and a neighbor has the same"
+20,asbury_1905_s20-0057,5999,5725,6360,5846,"Street number found late, and a neighbor has the same"
+20,asbury_1905_s20-0064,4717,5940,5081,6042,"Street number found late, and a neighbor has the same"
+20,asbury_1905_s20-0065,3334,5945,4013,6413,A house or shop with no number; Low confidence in stories: 0.72
+20,asbury_1905_s20-0067,4714,6039,5077,6149,"Street number found late, and a neighbor has the same"
+20,asbury_1905_s20-0068,6618,6101,6867,6201,Street number 703 does not fit the numbers nearby
+20,asbury_1905_s20-0071,1576,6209,1762,6489,A house or shop with no number
+20,asbury_1905_s20-0077,4720,6270,5077,6370,"Street number found late, and a neighbor has the same"
+20,asbury_1905_s20-0079,4717,6367,5078,6468,"Street number found late, and a neighbor has the same"
+20,asbury_1905_s20-0087,8288,6948,8315,6994,No story count read
+20,asbury_1905_s20-0110,3391,7650,3627,7728,"Street number found late, and a neighbor has the same"
+20,asbury_1905_s20-0112,3356,7771,3623,7852,"Street number found late, and a neighbor has the same"
+20,asbury_1905_s20-0120,3788,7966,4066,8182,A house or shop with no number
+20,asbury_1905_s20-0129,4689,8241,5106,8344,"Street number found late, and a neighbor has the same"
+20,asbury_1905_s20-0133,4743,8408,5104,8519,"Street number found late, and a neighbor has the same"
+20,asbury_1905_s20-0135,7307,8526,7658,8720,"Street number found late, and a neighbor has the same"
+20,asbury_1905_s20-0140,4715,8540,5104,8802,"Street number found late, and a neighbor has the same"
+20,asbury_1905_s20-0144,4229,8666,4300,8857,"Readings of the address disagree: 604 1/2, 6043, 604 1/3"
+20,asbury_1905_s20-0147,4300,8784,4347,8855,"Readings of the address disagree: 604 1/2, nothing, nothing"
+20,asbury_1905_s20-0161,2149,8968,2439,9112,"Street number found late, and a neighbor has the same"
+20,asbury_1905_s20-0175,6688,9223,6856,9423,"Street number found late, and a neighbor has the same"
+21,asbury_1905_s21-0013,2626,649,3121,1312,Low confidence in use: 0.77
+21,asbury_1905_s21-0015,1550,651,1738,1251,Low confidence in use: 0.75
+21,asbury_1905_s21-0016,1738,652,2125,1238,Low confidence in stories: 0.72
+21,asbury_1905_s21-0018,5072,715,5244,986,"Street number found late, and a neighbor has the same"
+21,asbury_1905_s21-0019,5347,716,5659,1270,A house or shop with no number; Low confidence in stories: 0.70
+21,asbury_1905_s21-0024,3355,1085,3501,1270,No story count read
+21,asbury_1905_s21-0027,4789,1251,5092,1394,"Street number 310 1/2 is even, its neighbors are not"
+21,asbury_1905_s21-0029,3177,1267,3299,1377,Low confidence in address: 0.72
+21,asbury_1905_s21-0036,2625,1397,2987,1486,Low confidence in use: 0.60
+21,asbury_1905_s21-0037,927,1406,1008,1635,A house or shop with no number; Low confidence in use: 0.60
+21,asbury_1905_s21-0047,3283,1535,3958,2052,Low confidence in stories: 0.70
+21,asbury_1905_s21-0049,3000,1559,3203,1720,A house or shop with no number
+21,asbury_1905_s21-0050,3102,1560,3203,1619,A house or shop with no number; No story count read
+21,asbury_1905_s21-0052,4986,1562,5099,1708,A house or shop with no number
+21,asbury_1905_s21-0055,4955,1567,4995,1821,Low confidence in stories: 0.75
+21,asbury_1905_s21-0066,4989,1709,5098,1824,A house or shop with no number; Low confidence in stories: 0.62
+21,asbury_1905_s21-0077,5303,1837,5654,1916,"Street number found late, and a neighbor has the same"
+21,asbury_1905_s21-0090,3920,2057,3954,2190,Low confidence in use: 0.72; Low confidence in stories: 0.77
+21,asbury_1905_s21-0095,6551,2116,6632,2154,No story count read
+21,asbury_1905_s21-0099,4426,2159,4974,2494,"Readings of the use disagree: bank and offices and vault and barber b. and club rm., bank and offices and vault and barber and club rm., bank 1st and offices 2d and vault 1st and barber b. and club rm. 3d"
+21,asbury_1905_s21-0108,3281,2248,3483,2490,Low confidence in use: 0.75; Low confidence in stories: 0.72
+21,asbury_1905_s21-0110,4829,2266,4939,2358,A house or shop with no number; No story count read
+21,asbury_1905_s21-0115,1476,2331,1671,2494,Street number 105 does not fit the numbers nearby
+21,asbury_1905_s21-0117,6539,2339,6610,2399,"Street number found late, and a neighbor has the same"
+21,asbury_1905_s21-0123,4441,2825,4820,3043,Number changed on a later look: first read as 649 and 304 and 306 and 308-10; Low confidence in address: 0.72
+21,asbury_1905_s21-0124,3416,2826,3548,3112,Street number 208 does not fit the numbers nearby
+21,asbury_1905_s21-0125,1625,2828,1975,3130,A house or shop with no number
+21,asbury_1905_s21-0126,4810,2828,4914,3019,No story count read
+21,asbury_1905_s21-0145,4441,3055,5107,3518,Number changed on a later look: first read as 639 and 641 and 643 and 645 and 647; Low confidence in use: 0.72; Low confidence in address: 0.66
+21,asbury_1905_s21-0146,4548,3069,4661,3242,No story count read
+21,asbury_1905_s21-0148,1601,3138,1802,3429,Lot number with a fraction: probably a street number read short
+21,asbury_1905_s21-0157,4453,3267,4869,4478,"Street number 27, 33 is outside the ranges the map's own index gives for this sheet; Low confidence in use: 0.72"
+21,asbury_1905_s21-0184,5345,3830,5677,3929,Number changed on a later look: first read as 617
+21,asbury_1905_s21-0191,2681,4033,3104,4751,Low confidence in use: 0.75
+21,asbury_1905_s21-0196,3443,4150,3948,4389,Number changed on a later look: first read as 617 and 621 and 819
+21,asbury_1905_s21-0199,6927,4201,7033,4296,A house or shop with no number
+21,asbury_1905_s21-0208,1708,4412,2050,4730,Number changed on a later look: first read as 119
+21,asbury_1905_s21-0209,2556,4456,2735,4632,Low confidence in stories: 0.60
+21,asbury_1905_s21-0210,4444,4458,5110,5163,Low confidence in name: 0.60
+21,asbury_1905_s21-0230,4770,4850,5059,4946,A house or shop with no number
+21,asbury_1905_s21-0240,4460,5152,5004,5466,A house or shop with no number
+21,asbury_1905_s21-0242,5352,5185,5685,5397,"Street number 600 is even, its neighbors are not"
+21,asbury_1905_s21-0244,3017,5225,3498,5657,Low confidence in use: 0.68
+21,asbury_1905_s21-0245,6792,5252,6916,5417,Street number 405 does not fit the numbers nearby
+21,asbury_1905_s21-0249,2894,5485,3193,5787,Street number 105 does not fit the numbers nearby
+21,asbury_1905_s21-0252,2425,5887,2792,6265,Street number 601 does not fit the numbers nearby; Low confidence in address: 0.77
+21,asbury_1905_s21-0255,3691,6127,3926,6352,A house or shop with no number
+21,asbury_1905_s21-0257,4875,6252,5238,6444,No story count read
+21,asbury_1905_s21-0259,5415,6254,5751,6503,Street number 514 does not fit the numbers nearby
+21,asbury_1905_s21-0261,6665,6308,6911,6660,A house or shop with no number; Low confidence in name: 0.75
+21,asbury_1905_s21-0266,4319,6536,4442,6680,Low confidence in stories: 0.55
+21,asbury_1905_s21-0283,4956,7431,5118,7573,"Street number found late, and a neighbor has the same; Readings of the stories disagree: nothing, 2, nothing; Low confidence in use: 0.66; Low confidence in address: 0.77"
+21,asbury_1905_s21-0284,4800,7450,4962,7626,No story count read
+21,asbury_1905_s21-0287,4486,7567,4570,7649,A house or shop with no number; No story count read
+21,asbury_1905_s21-0291,6848,7593,7166,7798,Low confidence in use: 0.66
+21,asbury_1905_s21-0292,7156,7595,7597,8461,Low confidence in use: 0.72
+21,asbury_1905_s21-0297,6414,7727,6919,8167,A house or shop with no number
+21,asbury_1905_s21-0314,4845,8496,5425,9056,"Street number found late, and a neighbor has the same; Readings of the use disagree: house, nothing, nothing"
+21,asbury_1905_s21-0315,4787,8693,5451,9132,Number changed on a later look: first read as 579
+22,asbury_1905_s22-0001,1779,539,1843,575,No story count read
+22,asbury_1905_s22-0008,2844,1156,2904,1309,A house or shop with no number
+22,asbury_1905_s22-0011,2993,1157,3062,1353,A house or shop with no number
+22,asbury_1905_s22-0015,6149,1167,6482,1493,Low confidence in use: 0.70; Low confidence in name: 0.55
+22,asbury_1905_s22-0016,6480,1171,6621,1532,Low confidence in use: 0.70
+22,asbury_1905_s22-0018,7489,1186,7877,1495,Later looks also saw another number: 810 and 712; Low confidence in address: 0.60
+22,asbury_1905_s22-0021,4892,1218,5069,1546,A house or shop with no number
+22,asbury_1905_s22-0024,6454,1334,6501,1377,A house or shop with no number; No story count read
+22,asbury_1905_s22-0025,3160,1345,3398,1820,A house or shop with no number
+22,asbury_1905_s22-0026,642,1373,748,1623,A house or shop with no number
+22,asbury_1905_s22-0032,2877,1460,2993,1817,Low confidence in use: 0.66
+22,asbury_1905_s22-0036,696,1507,951,1744,"Street number 506 1/2 is even, its neighbors are not"
+22,asbury_1905_s22-0048,6103,1795,6497,1962,"Street number found late, and a neighbor has the same"
+22,asbury_1905_s22-0057,2642,2007,2829,2249,A house or shop with no number
+22,asbury_1905_s22-0061,677,2109,881,2662,Low confidence in use: 0.50; Low confidence in stories: 0.77
+22,asbury_1905_s22-0077,786,2383,973,2664,No story count read
+22,asbury_1905_s22-0091,1182,2684,1641,2935,Low confidence in use: 0.70
+22,asbury_1905_s22-0093,3090,2691,3410,2910,Later looks also saw another number: 611 and 700; Low confidence in address: 0.55
+22,asbury_1905_s22-0097,2195,2726,2562,2954,Street number 601 does not fit the numbers nearby
+22,asbury_1905_s22-0106,7048,3394,7211,3718,Street number 806 does not fit the numbers nearby
+22,asbury_1905_s22-0107,4425,3407,4631,3676,Street number 704 does not fit the numbers nearby
+22,asbury_1905_s22-0108,2209,3418,2580,3572,Number changed on a later look: first read as 726
+22,asbury_1905_s22-0109,4023,3423,4370,3671,Number changed on a later look: first read as 921
+22,asbury_1905_s22-0115,3031,3477,3430,3659,Number changed on a later look: first read as 918
+22,asbury_1905_s22-0116,610,3510,1259,4463,A house or shop with no number; Low confidence in use: 0.70
+22,asbury_1905_s22-0118,2817,3690,2979,4010,Low confidence in use: 0.60
+22,asbury_1905_s22-0138,6972,4169,7203,4367,"Street number 610 1/2 is even, its neighbors are not"
+22,asbury_1905_s22-0143,1170,4311,1547,4656,A house or shop with no number
+22,asbury_1905_s22-0147,4072,4378,4317,4565,Number changed on a later look: first read as 616
+22,asbury_1905_s22-0152,1093,4484,1131,4525,A house or shop with no number; No story count read
+22,asbury_1905_s22-0153,2952,4530,3024,4675,A house or shop with no number; No story count read
+22,asbury_1905_s22-0154,3025,4531,3381,4676,Number changed on a later look: first read as 617
+22,asbury_1905_s22-0155,2513,4563,2810,4685,A house or shop with no number
+22,asbury_1905_s22-0168,1106,4857,1382,4996,A house or shop with no number
+22,asbury_1905_s22-0169,2242,4878,2531,4990,"Street number found late, and a neighbor has the same"
+22,asbury_1905_s22-0171,480,4885,701,4986,"Street number found late, and a neighbor has the same"
+22,asbury_1905_s22-0181,475,5032,676,5229,"Street number found late, and a neighbor has the same"
+22,asbury_1905_s22-0184,7427,5066,7868,5304,Number changed on a later look: first read as 504
+22,asbury_1905_s22-0188,6822,5141,6869,5214,Low confidence in use: 0.60; Low confidence in stories: 0.55
+22,asbury_1905_s22-0195,4067,5336,4483,5507,"Street number found late, and a neighbor has the same; Readings of the use disagree: water co., nothing, nothing"
+22,asbury_1905_s22-0199,976,5358,1118,5654,"Street number 602 1/2 is even, its neighbors are not"
+22,asbury_1905_s22-0202,7022,5391,7300,5530,A house or shop with no number
+22,asbury_1905_s22-0209,7152,5468,7804,6000,A house or shop with no number
+22,asbury_1905_s22-0212,4066,5523,4367,5641,"Street number found late, and a neighbor has the same"
+22,asbury_1905_s22-0218,6960,5640,7126,5983,Street number 805 does not fit the numbers nearby
+22,asbury_1905_s22-0225,4028,5707,4426,5987,Low confidence in address: 0.77
+22,asbury_1905_s22-0234,4064,5942,4185,5986,Low confidence in address: 0.77
+22,asbury_1905_s22-0235,5938,6257,5977,6291,No story count read
+22,asbury_1905_s22-0242,1262,6386,1572,6555,Number changed on a later look: first read as 925
+22,asbury_1905_s22-0244,6739,6406,6935,6688,Street number 804 does not fit the numbers nearby
+22,asbury_1905_s22-0260,667,6819,955,6975,A house or shop with no number
+22,asbury_1905_s22-0274,702,7183,959,7342,A house or shop with no number
+22,asbury_1905_s22-0279,4362,7262,4614,7363,A house or shop with no number
+22,asbury_1905_s22-0298,1239,7663,1342,7767,A house or shop with no number
+22,asbury_1905_s22-0306,7139,7781,7799,8130,Low confidence in use: 0.66
+22,asbury_1905_s22-0309,3992,7870,4610,8332,A house or shop with no number; Low confidence in use: 0.75
+22,asbury_1905_s22-0327,1091,8340,1233,8547,A house or shop with no number
+22,asbury_1905_s22-0329,2794,8368,3425,8957,Low confidence in address: 0.75
+22,asbury_1905_s22-0330,6069,8386,6938,8853,A house or shop with no number
+22,asbury_1905_s22-0331,7037,8488,7789,8859,A house or shop with no number; Low confidence in stories: 0.77
+22,asbury_1905_s22-0332,1327,8496,1544,8913,A house or shop with no number
+23,asbury_1905_s23-0004,3836,364,4038,776,"Street number found late, and a neighbor has the same"
+23,asbury_1905_s23-0006,3836,906,4748,2161,A house or shop with no number
+23,asbury_1905_s23-0028,933,2973,1250,3386,Street number 708 does not fit the numbers nearby
+23,asbury_1905_s23-0031,3138,3004,3380,3375,"Street number found late, and a neighbor has the same"
+23,asbury_1905_s23-0034,2931,3418,2985,3488,No story count read
+23,asbury_1905_s23-0043,1950,3572,2304,3698,Low confidence in use: 0.70
+23,asbury_1905_s23-0045,2099,3577,2339,4181,Low confidence in use: 0.70; Low confidence in name: 0.75
+23,asbury_1905_s23-0050,6865,3585,6979,3613,A house or shop with no number; Low confidence in use: 0.62
+23,asbury_1905_s23-0062,1134,3810,1447,4131,A house or shop with no number
+23,asbury_1905_s23-0078,4758,4734,4872,5180,"Street number found late, and a neighbor has the same"
+23,asbury_1905_s23-0091,831,4828,1330,5376,A house or shop with no number
+23,asbury_1905_s23-0093,6977,4914,7425,5216,A house or shop with no number
+23,asbury_1905_s23-0095,3015,4990,3394,5253,Street number 607 does not fit the numbers nearby
+23,asbury_1905_s23-0100,3095,5271,3263,5387,A house or shop with no number
+23,asbury_1905_s23-0101,7254,5271,7625,5653,A house or shop with no number
+23,asbury_1905_s23-0105,4134,5297,4215,5468,"Street number 318 1/2 is even, its neighbors are not"
+23,asbury_1905_s23-0109,2012,5397,2325,5524,Low confidence in use: 0.72
+23,asbury_1905_s23-0110,1752,5398,1829,5508,A house or shop with no number
+23,asbury_1905_s23-0111,1882,5398,1992,5494,Low confidence in use: 0.62
+23,asbury_1905_s23-0112,1831,5399,1882,5509,A house or shop with no number
+23,asbury_1905_s23-0114,2371,5427,2985,6032,Low confidence in use: 0.72
+23,asbury_1905_s23-0115,2358,5436,2664,6022,"Readings of the name disagree: M. Sexton's, nothing, M. Sexton's Livery"
+23,asbury_1905_s23-0117,7026,5458,7278,5763,A house or shop with no number
+23,asbury_1905_s23-0120,6784,5512,7008,5817,A house or shop with no number
+23,asbury_1905_s23-0121,2132,5520,2327,5624,A house or shop with no number
+23,asbury_1905_s23-0124,6577,5583,6844,5844,A house or shop with no number
+23,asbury_1905_s23-0130,4264,6394,4406,6512,A house or shop with no number; Low confidence in use: 0.77
+23,asbury_1905_s23-0131,4189,6453,4297,6554,"Readings of the use disagree: mineral water, nothing, store and mineral water"
+23,asbury_1905_s23-0134,4948,6546,5059,6661,A house or shop with no number
+23,asbury_1905_s23-0136,4888,6566,5881,7144,A house or shop with no number
+23,asbury_1905_s23-0138,1489,6603,1622,6901,Street number 408 does not fit the numbers nearby
+23,asbury_1905_s23-0139,4756,6659,4868,6775,A house or shop with no number
+23,asbury_1905_s23-0140,4566,6853,4804,7069,A house or shop with no number
+23,asbury_1905_s23-0143,2347,6944,2371,7016,Low confidence in stories: 0.62
+23,asbury_1905_s23-0163,2943,8475,3214,8715,"Street number found late, and a neighbor has the same"
+23,asbury_1905_s23-0169,2499,8771,2593,8889,"Readings of the name disagree: The Seas, The Sea, The Sea Shell"
+23,asbury_1905_s23-0172,1422,9075,1758,9385,Street number 106 does not fit the numbers nearby
+24,asbury_1905_s24-0002,6905,453,7738,1045,A house or shop with no number
+24,asbury_1905_s24-0013,5987,1117,7671,2867,A house or shop with no number
+24,asbury_1905_s24-0020,4367,2065,5238,2668,A house or shop with no number; Low confidence in stories: 0.72
+24,asbury_1905_s24-0022,7227,2303,7691,2547,Number changed on a later look: first read as 708
+24,asbury_1905_s24-0026,4920,2542,5238,2798,No story count read
+24,asbury_1905_s24-0029,4796,2590,4935,2665,No story count read
+24,asbury_1905_s24-0032,4733,2641,5247,3490,"Readings of the name disagree: Flower Block, nothing, nothing; Low confidence in stories: 0.70"
+24,asbury_1905_s24-0037,6591,2888,6900,2977,"Street number found late, and a neighbor has the same; Low confidence in address: 0.55"
+24,asbury_1905_s24-0039,5989,2896,6885,3853,Low confidence in stories: 0.75; Low confidence in name: 0.70
+24,asbury_1905_s24-0040,6078,2897,6940,3775,A house or shop with no number
+24,asbury_1905_s24-0041,3815,2914,4359,3269,A house or shop with no number
+24,asbury_1905_s24-0046,3760,3173,3996,3310,"Readings of the use disagree: house, nothing, nothing; Readings of the name disagree: Tremont House, Tremont, Tremont Ho."
+24,asbury_1905_s24-0048,7316,3219,7519,3313,A house or shop with no number
+24,asbury_1905_s24-0050,4434,3285,4494,3328,A house or shop with no number; Low confidence in use: 0.60; Low confidence in stories: 0.72
+24,asbury_1905_s24-0051,3360,3300,4621,4734,A house or shop with no number; Low confidence in use: 0.62; Low confidence in stories: 0.55
+24,asbury_1905_s24-0052,3135,3306,3796,3749,A house or shop with no number
+24,asbury_1905_s24-0053,7368,3322,7617,3771,"Street number found late, and a neighbor has the same"
+24,asbury_1905_s24-0054,6451,3396,6505,3459,A house or shop with no number
+24,asbury_1905_s24-0057,7365,3430,7672,3840,No story count read
+24,asbury_1905_s24-0058,3633,3433,3944,3721,A house or shop with no number
+24,asbury_1905_s24-0061,4324,3519,4947,4255,A house or shop with no number
+24,asbury_1905_s24-0062,3250,3545,3728,3944,A house or shop with no number
+24,asbury_1905_s24-0063,3927,3673,4088,3877,No story count read
+24,asbury_1905_s24-0067,4101,3823,4582,4381,A house or shop with no number
+24,asbury_1905_s24-0068,4508,4407,5249,5333,A house or shop with no number; Low confidence in use: 0.72; Low confidence in stories: 0.66
+24,asbury_1905_s24-0069,6521,4445,7565,5680,Low confidence in stories: 0.60
+24,asbury_1905_s24-0073,7254,4784,7549,5709,A house or shop with no number
+24,asbury_1905_s24-0076,4655,4944,4950,5246,A house or shop with no number
+24,asbury_1905_s24-0078,4657,4997,5249,5426,Low confidence in stories: 0.72
+24,asbury_1905_s24-0081,6227,5122,7084,5814,Low confidence in name: 0.60
+24,asbury_1905_s24-0088,311,5511,415,5601,No story count read
+24,asbury_1905_s24-0098,781,5933,888,6135,A house or shop with no number
+24,asbury_1905_s24-0120,1043,6754,1137,6861,No story count read
+24,asbury_1905_s24-0121,551,6755,649,6860,No story count read
+24,asbury_1905_s24-0122,921,6755,1014,6863,No story count read
+24,asbury_1905_s24-0123,677,6757,771,6865,No story count read
+24,asbury_1905_s24-0124,1164,6757,1263,6863,No story count read
+24,asbury_1905_s24-0125,1289,6757,1385,6862,No story count read
+24,asbury_1905_s24-0126,1418,6757,1512,6864,No story count read
+24,asbury_1905_s24-0127,1536,6757,1638,6863,No story count read
+24,asbury_1905_s24-0128,300,6758,399,6866,No story count read
+24,asbury_1905_s24-0129,429,6759,531,6865,No story count read
+24,asbury_1905_s24-0131,941,7179,1221,7637,A house or shop with no number
+24,asbury_1905_s24-0133,1371,7180,1501,7311,A house or shop with no number
+24,asbury_1905_s24-0134,733,7181,801,7589,Low confidence in stories: 0.72
+24,asbury_1905_s24-0136,937,7181,1059,7259,No story count read
+24,asbury_1905_s24-0137,251,7182,694,8251,A house or shop with no number
+24,asbury_1905_s24-0139,782,7182,868,7586,Low confidence in stories: 0.72
+24,asbury_1905_s24-0141,4341,7214,4654,7586,A house or shop with no number
+24,asbury_1905_s24-0142,3758,7216,4482,8363,A house or shop with no number
+24,asbury_1905_s24-0148,4691,7340,5114,7389,A house or shop with no number; Low confidence in use: 0.62
+24,asbury_1905_s24-0151,1650,7431,2354,7801,A house or shop with no number
+24,asbury_1905_s24-0154,4694,7442,5116,7498,"Readings of the use disagree: ho's., nothing, bath houses"
+24,asbury_1905_s24-0155,4370,7452,4523,7586,Low confidence in stories: 0.70
+24,asbury_1905_s24-0159,6913,7531,7131,7741,A house or shop with no number
+24,asbury_1905_s24-0163,4696,7554,5118,7609,A house or shop with no number
+24,asbury_1905_s24-0164,6953,7569,7091,7698,A house or shop with no number
+24,asbury_1905_s24-0171,4476,7669,5121,7725,A house or shop with no number; Low confidence in use: 0.72
+24,asbury_1905_s24-0173,1031,7682,2566,8875,A house or shop with no number; Low confidence in use: 0.75
+24,asbury_1905_s24-0178,1585,7743,2131,8032,A house or shop with no number
+24,asbury_1905_s24-0184,1423,7807,1531,7847,No story count read
+24,asbury_1905_s24-0186,1377,7840,1593,8044,A house or shop with no number
+24,asbury_1905_s24-0188,4208,7857,5399,9534,A house or shop with no number; Low confidence in use: 0.70
+24,asbury_1905_s24-0193,5087,7964,5189,8041,No story count read
+24,asbury_1905_s24-0194,1029,7979,1385,8069,A house or shop with no number
+24,asbury_1905_s24-0196,1240,8227,1287,8269,No story count read
+24,asbury_1905_s24-0197,7550,8484,7990,8919,A house or shop with no number
+24,asbury_1905_s24-0198,5018,8498,5117,8583,No story count read
+24,asbury_1905_s24-0199,4485,8510,4557,8629,No story count read
+24,asbury_1905_s24-0200,4477,9130,4575,9228,No story count read
+25,asbury_1905_s25-0001,1219,902,1493,1180,Street number 904 does not fit the numbers nearby
+25,asbury_1905_s25-0006,6989,944,7168,1220,Street number 1108 does not fit the numbers nearby
+25,asbury_1905_s25-0008,3293,975,3764,1381,A house or shop with no number; Low confidence in use: 0.50
+25,asbury_1905_s25-0009,7203,1004,7290,1207,A house or shop with no number
+25,asbury_1905_s25-0031,6866,1905,7000,2006,Number changed on a later look: first read as 508 1/2
+25,asbury_1905_s25-0037,1960,2224,2410,2448,Low confidence in use: 0.72
+25,asbury_1905_s25-0040,3715,2269,4674,3027,A house or shop with no number; Low confidence in use: 0.70; Low confidence in stories: 0.60
+25,asbury_1905_s25-0048,1958,2589,2240,2682,Low confidence in stories: 0.66
+25,asbury_1905_s25-0049,1805,2593,1892,2997,No story count read
+25,asbury_1905_s25-0060,7319,3099,7769,3444,"Street number found late, and a neighbor has the same"
+25,asbury_1905_s25-0061,6596,3145,6831,3434,Street number 1105 does not fit the numbers nearby
+25,asbury_1905_s25-0062,5968,3226,6392,3446,Street number 1101 does not fit the numbers nearby
+25,asbury_1905_s25-0065,2101,4283,2448,4734,Street number 910 does not fit the numbers nearby
+25,asbury_1905_s25-0067,6627,4307,6848,4560,Street number 1104 does not fit the numbers nearby
+25,asbury_1905_s25-0068,4637,4322,5037,4763,Street number 1010 does not fit the numbers nearby
+25,asbury_1905_s25-0069,7268,4330,7710,4561,Street number 1110 does not fit the numbers nearby
+25,asbury_1905_s25-0071,670,4347,1638,4814,A house or shop with no number
+25,asbury_1905_s25-0072,3325,4372,3739,4639,"Street number found late, and a neighbor has the same"
+25,asbury_1905_s25-0074,1550,4552,1623,4641,A house or shop with no number; Low confidence in use: 0.50
+25,asbury_1905_s25-0111,1338,5876,1570,6027,A house or shop with no number
+25,asbury_1905_s25-0113,4226,5895,5025,6842,A house or shop with no number; Low confidence in use: 0.50
+25,asbury_1905_s25-0115,619,5960,1238,6822,Low confidence in name: 0.50
+25,asbury_1905_s25-0116,693,5961,2175,6822,Low confidence in name: 0.70
+25,asbury_1905_s25-0120,3330,6222,3694,6487,"Street number found late, and a neighbor has the same"
+25,asbury_1905_s25-0126,5939,6519,6313,6806,Street number 401 does not fit the numbers nearby
+25,asbury_1905_s25-0131,4128,7228,4332,7511,A house or shop with no number
+25,asbury_1905_s25-0134,1328,7231,1490,7503,Street number 902 does not fit the numbers nearby
+25,asbury_1905_s25-0143,7407,7557,7737,7753,Street number 306 does not fit the numbers nearby
+25,asbury_1905_s25-0155,4432,7889,4776,8063,A house or shop with no number
+25,asbury_1905_s25-0169,3888,8550,4097,8813,Street number 1005 does not fit the numbers nearby
+25,asbury_1905_s25-0175,6837,8565,6955,8835,Street number 1407 does not fit the numbers nearby; Street number 1407 is outside the ranges the map's own index gives for this sheet
+26,asbury_1905_s26-0003,4188,653,4466,900,Street number 1006 does not fit the numbers nearby
+26,asbury_1905_s26-0014,3241,954,3699,1257,Low confidence in name: 0.72
+26,asbury_1905_s26-0015,3357,956,4161,1210,Low confidence in stories: 0.60
+26,asbury_1905_s26-0016,4482,964,5062,1207,Street number 216 does not fit the numbers nearby
+26,asbury_1905_s26-0018,7262,1004,7544,1192,A house or shop with no number
+26,asbury_1905_s26-0020,1938,1056,2273,1217,A house or shop with no number
+26,asbury_1905_s26-0039,5942,1633,6361,1921,Low confidence in name: 0.60
+26,asbury_1905_s26-0042,834,1741,1163,1922,Low confidence in name: 0.72
+26,asbury_1905_s26-0043,1191,1743,1504,1913,No story count read
+26,asbury_1905_s26-0059,7169,2314,7559,2443,A house or shop with no number
+26,asbury_1905_s26-0060,7303,2318,7613,2607,A house or shop with no number
+26,asbury_1905_s26-0061,799,2351,1524,2757,"Street number found late, and a neighbor has the same; Low confidence in use: 0.60"
+26,asbury_1905_s26-0066,4548,2480,4969,2733,A house or shop with no number
+26,asbury_1905_s26-0076,800,2798,1191,3069,"Street number found late, and a neighbor has the same"
+26,asbury_1905_s26-0077,4480,2839,4944,3078,A house or shop with no number
+26,asbury_1905_s26-0083,7212,3031,7525,3231,A house or shop with no number
+26,asbury_1905_s26-0085,3401,3104,4189,3423,Low confidence in use: 0.60
+26,asbury_1905_s26-0089,4073,3242,4122,3352,Low confidence in stories: 0.72
+26,asbury_1905_s26-0092,4483,3435,4882,3636,A house or shop with no number
+26,asbury_1905_s26-0096,964,3519,1255,3994,A house or shop with no number
+26,asbury_1905_s26-0101,6571,3600,6598,3643,No story count read
+26,asbury_1905_s26-0103,4212,3680,4950,4057,A house or shop with no number
+26,asbury_1905_s26-0104,1975,3760,2253,4022,Low confidence in address: 0.66
+26,asbury_1905_s26-0105,6155,3776,6264,4008,A house or shop with no number
+26,asbury_1905_s26-0107,6383,3802,6503,4010,A house or shop with no number
+26,asbury_1905_s26-0108,6504,3802,6621,4013,A house or shop with no number
+26,asbury_1905_s26-0109,6722,3803,6823,4015,A house or shop with no number
+26,asbury_1905_s26-0110,6619,3804,6724,4015,A house or shop with no number
+26,asbury_1905_s26-0111,6265,3805,6388,4010,A house or shop with no number
+26,asbury_1905_s26-0112,1537,3813,1786,4025,A house or shop with no number
+26,asbury_1905_s26-0115,1787,3894,1975,4022,Low confidence in address: 0.77
+26,asbury_1905_s26-0117,1556,4613,2261,4928,Low confidence in address: 0.66
+26,asbury_1905_s26-0129,1654,4958,2228,5239,Street number 110 does not fit the numbers nearby
+26,asbury_1905_s26-0133,7209,5038,7545,5225,Street number 110 does not fit the numbers nearby
+26,asbury_1905_s26-0138,6840,5275,7530,5579,A house or shop with no number; Low confidence in use: 0.60
+26,asbury_1905_s26-0140,1904,5284,2175,5479,A house or shop with no number
+26,asbury_1905_s26-0145,6320,5511,6365,5567,No story count read
+26,asbury_1905_s26-0148,817,5596,1685,6762,A house or shop with no number
+26,asbury_1905_s26-0151,6840,5635,7473,6795,A house or shop with no number
+26,asbury_1905_s26-0154,1842,5931,2193,6860,Low confidence in name: 0.60
+26,asbury_1905_s26-0156,4180,5940,4866,6266,A house or shop with no number; Low confidence in use: 0.60; Low confidence in name: 0.60
+26,asbury_1905_s26-0157,1485,6156,1813,6841,A house or shop with no number
+26,asbury_1905_s26-0158,4577,6266,4814,6819,A house or shop with no number; Low confidence in use: 0.60
+26,asbury_1905_s26-0159,6179,6279,6510,6390,A house or shop with no number
+26,asbury_1905_s26-0160,3520,6288,3960,6828,A house or shop with no number
+26,asbury_1905_s26-0161,3793,6295,4581,6770,A house or shop with no number; Low confidence in stories: 0.70
+26,asbury_1905_s26-0163,3741,6521,3941,6761,A house or shop with no number
+26,asbury_1905_s26-0165,6269,6555,6356,6763,A house or shop with no number
+26,asbury_1905_s26-0175,4349,7690,4401,7856,"Readings of the use disagree: bath houses, nothing, bath house"
+26,asbury_1905_s26-0179,4426,7692,4484,7857,A house or shop with no number; Low confidence in use: 0.72
+26,asbury_1905_s26-0180,4505,7692,4556,7856,"Readings of the use disagree: bath houses, nothing, bath house"
+26,asbury_1905_s26-0189,7087,7694,7140,7859,"Readings of the use disagree: bath houses, nothing, bath house"
+26,asbury_1905_s26-0190,7169,7694,7220,7860,A house or shop with no number
+26,asbury_1905_s26-0191,7250,7694,7302,7860,"Readings of the use disagree: bath houses, nothing, bath house"
+26,asbury_1905_s26-0205,1693,7741,1739,7775,"Readings of the use disagree: bath ho's, nothing, nothing"
+26,asbury_1905_s26-0214,4181,7889,4240,8087,A house or shop with no number
+26,asbury_1905_s26-0229,6756,7897,6821,8092,A house or shop with no number
+26,asbury_1905_s26-0239,1366,7902,1420,8103,A house or shop with no number
+26,asbury_1905_s26-0251,4640,7964,4768,8129,A house or shop with no number
+27,asbury_1905_s27-0001,1014,1126,1242,1497,Street number 1201 does not fit the numbers nearby
+27,asbury_1905_s27-0004,379,1425,690,1545,"Street number found late, and a neighbor has the same"
+27,asbury_1905_s27-0014,1091,1872,1248,1993,Lot number with a fraction: probably a street number read short
+27,asbury_1905_s27-0026,7248,2676,7452,2925,Street number 1407 does not fit the numbers nearby; Low confidence in stories: 0.77
+27,asbury_1905_s27-0030,7625,3360,8040,3553,Street number 614 does not fit the numbers nearby
+27,asbury_1905_s27-0042,1323,4226,1571,4334,"Street number 610 1/2 is even, its neighbors are not"
+27,asbury_1905_s27-0052,1140,5015,1265,5272,Low confidence in stories: 0.72
+27,asbury_1905_s27-0061,390,5734,814,5971,Street number 601 does not fit the numbers nearby
+27,asbury_1905_s27-0063,1048,6377,1247,6664,Street number 1204 does not fit the numbers nearby
+27,asbury_1905_s27-0085,1615,8014,2223,8276,Low confidence in use: 0.60
+27,asbury_1905_s27-0095,422,8458,793,8866,"Street number found late, and a neighbor has the same"
+27,asbury_1905_s27-0096,1738,8526,2203,8904,Street number 500 does not fit the numbers nearby
+27,asbury_1905_s27-0101,4113,8708,4337,9025,A house or shop with no number
+28,asbury_1905_s28-0002,1550,1159,1698,1383,Street number 1504 does not fit the numbers nearby
+28,asbury_1905_s28-0012,825,2423,1237,2689,"Street number found late, and a neighbor has the same"
+28,asbury_1905_s28-0016,884,2554,1238,2685,"Street number found late, and a neighbor has the same"
+28,asbury_1905_s28-0021,5126,3086,5294,3250,A house or shop with no number
+28,asbury_1905_s28-0022,2214,3396,2603,3651,A house or shop with no number
+28,asbury_1905_s28-0057,7022,6674,7327,6895,A house or shop with no number
+28,asbury_1905_s28-0094,1508,8704,1737,8944,Street number 1505 does not fit the numbers nearby
+29,asbury_1905_s29-0001,3891,1089,4282,1317,Low confidence in name: 0.60
+29,asbury_1905_s29-0011,6997,1145,7226,1498,"Street number found late, and a neighbor has the same"
+29,asbury_1905_s29-0018,6820,1203,6945,1456,"Street number found late, and a neighbor has the same"
+29,asbury_1905_s29-0026,4281,1736,4462,2011,A house or shop with no number
+29,asbury_1905_s29-0035,6141,2986,6442,3587,Low confidence in use: 0.60
+29,asbury_1905_s29-0041,3457,6966,3778,7466,Low confidence in use: 0.66
+29,asbury_1905_s29-0043,5017,6989,5463,7440,"Street number 302 is even, its neighbors are not"
+29,asbury_1905_s29-0044,7496,6991,7767,7291,No story count read
+29,asbury_1905_s29-0045,6853,6998,7444,7412,No story count read
+29,asbury_1905_s29-0055,3467,7071,3727,7650,"Street number 1209 is odd, its neighbors are not"
+29,asbury_1905_s29-0057,7492,7085,7732,7612,No story count read
+29,asbury_1905_s29-0059,5468,7227,5655,7406,"Street number found late, and a neighbor has the same"
+29,asbury_1905_s29-0060,5490,7328,5591,7461,"Street number found late, and a neighbor has the same"
+29,asbury_1905_s29-0062,7689,7429,7792,7567,No story count read
+29,asbury_1905_s29-0063,7686,7566,7791,7664,No story count read
+29,asbury_1905_s29-0065,7495,7598,7603,7688,No story count read
+29,asbury_1905_s29-0072,3319,7725,3443,7905,Street number 402 does not fit the numbers nearby
+29,asbury_1905_s29-0088,7471,8059,7712,8737,No story count read
+29,asbury_1905_s29-0089,3460,8204,3724,8387,Number changed on a later look: first read as 1703
+29,asbury_1905_s29-0093,1284,8352,1633,8708,"Street number found late, and a neighbor has the same"
+29,asbury_1905_s29-0101,7491,8599,7764,8838,No story count read
+29,asbury_1905_s29-0102,543,9431,615,9512,No story count read
+30,asbury_1905_s30-0010,2166,1893,2548,2033,A house or shop with no number
+30,asbury_1905_s30-0012,3873,1920,4627,2871,A house or shop with no number
+30,asbury_1905_s30-0015,2236,2225,2537,2338,A house or shop with no number
+30,asbury_1905_s30-0016,3551,2346,3691,2479,No story count read
+30,asbury_1905_s30-0017,4627,2346,4804,2484,No story count read
+30,asbury_1905_s30-0018,3741,2347,3871,2481,No story count read
+30,asbury_1905_s30-0019,3429,2348,3551,2478,No story count read
+30,asbury_1905_s30-0020,3692,2351,3741,2474,No story count read
+30,asbury_1905_s30-0021,4805,2352,5064,2486,No story count read
+30,asbury_1905_s30-0022,1286,2435,1388,2541,A house or shop with no number
+30,asbury_1905_s30-0023,1287,2527,1389,2692,A house or shop with no number
+30,asbury_1905_s30-0028,2156,2698,2542,3529,"Street number found late, and a neighbor has the same"
+30,asbury_1905_s30-0029,1821,2857,1943,2930,No story count read
+30,asbury_1905_s30-0033,1507,3198,1751,3625,Low confidence in name: 0.70
+30,asbury_1905_s30-0036,6380,3773,6807,4213,"Readings of the use disagree: walk, nothing, nothing"
+30,asbury_1905_s30-0040,6374,6844,7568,8135,A house or shop with no number; Low confidence in use: 0.50
+30,asbury_1905_s30-0041,865,6943,1478,7475,Low confidence in name: 0.50
+30,asbury_1905_s30-0042,0,6968,455,7772,No story count read; Also drawn on sheet 29
+30,asbury_1905_s30-0043,498,6973,768,7267,Also drawn on sheet 29
+30,asbury_1905_s30-0048,869,7048,1433,7649,"Street number found late, and a neighbor has the same"
+30,asbury_1905_s30-0049,493,7060,793,7664,"Street number found late, and a neighbor has the same; Readings of the use disagree: house, nothing, nothing; Also drawn on sheet 29"
+30,asbury_1905_s30-0050,6414,7089,6536,7188,No story count read
+30,asbury_1905_s30-0051,7329,7167,7412,7270,No story count read
+30,asbury_1905_s30-0054,0,7679,403,7884,No story count read
+30,asbury_1905_s30-0057,7330,7743,7409,7825,No story count read
+30,asbury_1905_s30-0059,6411,7811,6500,7907,No story count read
+30,asbury_1905_s30-0064,5074,7927,5355,8097,A house or shop with no number
+30,asbury_1905_s30-0066,802,7929,1731,8767,Low confidence in name: 0.60
+30,asbury_1905_s30-0071,480,8041,709,8699,Also drawn on sheet 29
+30,asbury_1905_s30-0077,3715,8226,3757,8283,A house or shop with no number; No story count read; Low confidence in use: 0.60
+30,asbury_1905_s30-0079,1834,8260,2064,8696,Street number 205 does not fit the numbers nearby
+30,asbury_1905_s30-0085,6401,8483,6660,8535,A house or shop with no number
+30,asbury_1905_s30-0087,495,8586,772,8817,Also drawn on sheet 29
+31,asbury_1905_s31-0002,3896,1498,4328,1830,Street number 1712 does not fit the numbers nearby; Low confidence in address: 0.77
+31,asbury_1905_s31-0028,1103,5475,1475,5642,A house or shop with no number
+31,asbury_1905_s31-0039,3930,5525,4279,5753,Street number 1604 does not fit the numbers nearby
+31,asbury_1905_s31-0044,6523,5795,6697,6296,"Street number found late, and a neighbor has the same; Low confidence in use: 0.55"
+31,asbury_1905_s31-0046,4845,5857,5039,6300,"Street number found late, and a neighbor has the same"
+31,asbury_1905_s31-0061,4237,6302,4473,6415,Low confidence in name: 0.60
+31,asbury_1905_s31-0079,4302,7896,4481,8066,A house or shop with no number
+31,asbury_1905_s31-0092,3999,8136,4342,8409,A house or shop with no number; Low confidence in name: 0.60
+32,asbury_1905_s32-0002,3468,2000,3552,2129,A house or shop with no number
+32,asbury_1905_s32-0003,3297,2002,3380,2128,A house or shop with no number
+32,asbury_1905_s32-0011,900,4553,1332,4929,Low confidence in stories: 0.70; Low confidence in name: 0.65
+32,asbury_1905_s32-0015,927,4649,1275,5485,"Street number found late, and a neighbor has the same"
+32,asbury_1905_s32-0016,583,5505,865,5732,Street number 1604 does not fit the numbers nearby
+32,asbury_1905_s32-0026,459,6535,537,6616,No story count read
+32,asbury_1905_s32-0034,1400,7360,1657,7816,"Street number found late, and a neighbor has the same"
+32,asbury_1905_s32-0038,5646,7752,5889,8001,A house or shop with no number; Low confidence in use: 0.66
+32,asbury_1905_s32-0039,5910,7798,6434,8166,A house or shop with no number
+32,asbury_1905_s32-0047,1573,8166,2319,8911,"Street number found late, and a neighbor has the same"
+32,asbury_1905_s32-0050,1626,8178,2386,9027,Low confidence in name: 0.50
+32,asbury_1905_s32-0051,574,8218,896,8477,Street number 1504 does not fit the numbers nearby
+32,asbury_1905_s32-0053,5907,8225,6532,8809,A house or shop with no number; Low confidence in stories: 0.70
+32,asbury_1905_s32-0060,1609,8550,1632,8636,No story count read
+33,asbury_1905_s33-0005,6694,919,6771,954,No story count read
+33,asbury_1905_s33-0009,5561,1217,5854,1333,A house or shop with no number
+33,asbury_1905_s33-0010,5072,1237,5248,1555,A house or shop with no number
+33,asbury_1905_s33-0011,7418,1270,7693,1444,A house or shop with no number
+33,asbury_1905_s33-0020,5552,1872,5855,2039,A house or shop with no number
+33,asbury_1905_s33-0026,6693,1989,6751,2026,No story count read
+33,asbury_1905_s33-0051,3113,2884,3356,3151,A house or shop with no number
+33,asbury_1905_s33-0070,4719,3212,4913,3316,"Street number found late, and a neighbor has the same"
+33,asbury_1905_s33-0073,6555,3226,6801,3333,Street number 204 does not fit the numbers nearby
+33,asbury_1905_s33-0091,5292,3574,5422,3855,Street number 307 does not fit the numbers nearby
+33,asbury_1905_s33-0092,7119,3591,7286,3843,Street number 301 does not fit the numbers nearby
+33,asbury_1905_s33-0094,1831,3649,2213,3879,A house or shop with no number; Low confidence in use: 0.75
+33,asbury_1905_s33-0095,3203,3658,3401,3867,Street number 119 does not fit the numbers nearby; Street number 119 is outside the ranges the map's own index gives for this sheet
+33,asbury_1905_s33-0100,1776,4221,2234,4528,A house or shop with no number; Low confidence in use: 0.72
+33,asbury_1905_s33-0101,1650,4232,1775,4496,Street number 613 does not fit the numbers nearby; Street number 613 is outside the ranges the map's own index gives for this sheet
+33,asbury_1905_s33-0104,1312,4280,1435,4569,A house or shop with no number
+33,asbury_1905_s33-0105,6526,4350,6823,4491,Street number 931 does not fit the numbers nearby
+33,asbury_1905_s33-0111,1884,4578,2047,4698,A house or shop with no number
+33,asbury_1905_s33-0115,4697,4723,4969,4855,Street number 931 does not fit the numbers nearby
+33,asbury_1905_s33-0119,6568,4865,6906,4997,"Street number found late, and a neighbor has the same"
+33,asbury_1905_s33-0124,280,4926,583,5144,A house or shop with no number
+33,asbury_1905_s33-0125,340,4982,809,5308,A house or shop with no number
+33,asbury_1905_s33-0126,1121,5015,1284,5175,"Readings of the address disagree: 1 1/2, nothing, 11 1/2"
+33,asbury_1905_s33-0127,822,5063,1028,5209,A house or shop with no number
+33,asbury_1905_s33-0131,396,5227,735,5456,A house or shop with no number
+33,asbury_1905_s33-0136,1258,5396,1559,5619,Lot number with a fraction: probably a street number read short
+33,asbury_1905_s33-0139,7382,5536,7699,5742,"Street number found late, and a neighbor has the same"
+33,asbury_1905_s33-0140,5510,5549,5914,5787,A house or shop with no number
+33,asbury_1905_s33-0141,2206,5555,2246,6195,"Street number 1, 3, 5 is outside the ranges the map's own index gives for this sheet"
+33,asbury_1905_s33-0151,669,5857,855,6008,A house or shop with no number
+33,asbury_1905_s33-0153,752,5864,1235,6191,A house or shop with no number
+33,asbury_1905_s33-0156,5316,5948,5409,6180,A house or shop with no number
+33,asbury_1905_s33-0159,850,6084,1232,6220,A house or shop with no number
+33,asbury_1905_s33-0163,4981,6363,5079,6503,A house or shop with no number
+33,asbury_1905_s33-0164,5654,6386,5878,7227,A house or shop with no number
+33,asbury_1905_s33-0166,5244,6578,5482,7305,A house or shop with no number
+33,asbury_1905_s33-0168,4654,6867,4815,7285,A house or shop with no number
+33,asbury_1905_s33-0169,5877,7055,5983,7226,A house or shop with no number
+33,asbury_1905_s33-0170,4669,7719,7817,8188,Low confidence in use: 0.66; Low confidence in stories: 0.60
+33,asbury_1905_s33-0171,7372,7790,7766,7925,A house or shop with no number
+33,asbury_1905_s33-0172,4730,7811,5229,7944,A house or shop with no number
+33,asbury_1905_s33-0173,6019,7987,6621,8123,A house or shop with no number
+33,asbury_1905_s33-0174,3491,8017,4159,8197,Low confidence in use: 0.60; Low confidence in name: 0.70
+33,asbury_1905_s33-0175,3494,8192,4161,8638,Low confidence in use: 0.72; Low confidence in name: 0.60
+33,asbury_1905_s33-0176,3494,8218,3562,8339,A house or shop with no number; Low confidence in use: 0.66
+33,asbury_1905_s33-0177,3883,8218,3943,8271,A house or shop with no number; No story count read
+33,asbury_1905_s33-0181,3951,8224,4005,8286,"Street number found late, and a neighbor has the same; No story count read"
+33,asbury_1905_s33-0184,2895,8228,3181,8641,A house or shop with no number
+33,asbury_1905_s33-0187,3495,8326,3639,8628,A house or shop with no number
+33,asbury_1905_s33-0191,3983,8485,4161,8639,No story count read; Low confidence in use: 0.60
+33,asbury_1905_s33-0192,3890,8499,4070,8637,"Street number found late, and a neighbor has the same; No story count read"
+33,asbury_1905_s33-0193,3917,8501,3953,8562,"Street number found late, and a neighbor has the same; Readings of the use disagree: a. p. steam laundry, laundry, a.p. steam laundry; No story count read"
+33,asbury_1905_s33-0194,3301,8587,3496,8631,Low confidence in stories: 0.66
+33,asbury_1905_s33-0195,3790,8622,3913,8640,No story count read
+33,asbury_1905_s33-0196,3942,8744,4164,9294,A house or shop with no number
+33,asbury_1905_s33-0197,3449,8749,3778,9292,"Readings of the use disagree: bakery and jewelry and drugs 1st and uphalstering 2nd, bakery and jewelry and drugs and uphalstering, bakery and jewelry and drugs and upholstering; Number changed on a later look: first read as 163-65 and 167"
+33,asbury_1905_s33-0204,3449,8831,3589,8892,A house or shop with no number; No story count read
+34,asbury_1905_s34-0002,1396,463,1514,703,A house or shop with no number
+34,asbury_1905_s34-0030,4453,1008,4741,1140,A house or shop with no number
+34,asbury_1905_s34-0031,4880,1052,5052,1253,A house or shop with no number
+34,asbury_1905_s34-0040,6299,1284,6585,1412,A house or shop with no number
+34,asbury_1905_s34-0044,7185,1389,7262,1433,No story count read
+34,asbury_1905_s34-0062,6305,1955,6574,2058,A house or shop with no number
+34,asbury_1905_s34-0063,4486,1963,4782,2156,Number changed on a later look: first read as 1025
+34,asbury_1905_s34-0072,780,2281,1105,2462,Number changed on a later look: first read as 1101
+34,asbury_1905_s34-0090,7227,2794,7531,2926,Street number 1004 does not fit the numbers nearby
+34,asbury_1905_s34-0091,4770,2798,5043,2905,A house or shop with no number
+34,asbury_1905_s34-0097,760,3250,1117,3446,Low confidence in address: 0.72
+34,asbury_1905_s34-0110,7340,4027,7531,4136,A house or shop with no number
+34,asbury_1905_s34-0118,5161,4333,5384,4914,"Readings of the use disagree: carriage factory and bl'ksm. shop and wood wk and painting and stable, blksm. shop and wood wk and painting, carriage fact and bl'ksm. shop and wood wk and painting; Readings of the name disagree: W.H.N. Emmons Carriage Factory, nothing, W.H.N. Emmon's Carriage Fact"
+34,asbury_1905_s34-0123,7294,4524,7481,4639,A house or shop with no number
+34,asbury_1905_s34-0125,6904,4617,7257,4758,A house or shop with no number
+34,asbury_1905_s34-0130,5449,4912,5657,5016,A house or shop with no number
+34,asbury_1905_s34-0131,1391,4922,1723,5117,A house or shop with no number
+34,asbury_1905_s34-0134,4492,4955,4720,5085,A house or shop with no number
+34,asbury_1905_s34-0137,7140,5107,7475,5235,A house or shop with no number
+34,asbury_1905_s34-0138,5317,5242,5720,5575,Low confidence in use: 0.66
+34,asbury_1905_s34-0142,3081,5257,3214,5397,Low confidence in stories: 0.77
+34,asbury_1905_s34-0144,4487,5385,4751,5577,Low confidence in name: 0.70
+34,asbury_1905_s34-0147,7188,5431,7469,5578,"Street number found late, and a neighbor has the same"
+34,asbury_1905_s34-0148,1736,5464,1895,5568,"Street number found late, and a neighbor has the same"
+34,asbury_1905_s34-0149,7187,5505,7438,5585,"Street number found late, and a neighbor has the same"
+34,asbury_1905_s34-0150,6722,5555,6960,5786,"Readings of the address disagree: 5, nothing, nothing"
+34,asbury_1905_s34-0155,1617,5614,1768,5712,No story count read
+34,asbury_1905_s34-0156,1387,5656,1767,5931,"Readings of the use disagree: stable, nothing, nothing"
+34,asbury_1905_s34-0158,5423,5910,5610,6065,A house or shop with no number
+34,asbury_1905_s34-0165,4495,5942,4733,6118,"Street number found late, and a neighbor has the same"
+34,asbury_1905_s34-0172,5417,6302,5659,6450,A house or shop with no number
+34,asbury_1905_s34-0173,6992,6311,7209,6555,A house or shop with no number
+34,asbury_1905_s34-0177,4885,6567,5046,6892,A house or shop with no number
+34,asbury_1905_s34-0183,2654,6921,2924,6995,"Street number found late, and a neighbor has the same"
+34,asbury_1905_s34-0184,3243,6949,3599,7400,A house or shop with no number; Low confidence in stories: 0.70; Low confidence in name: 0.68
+34,asbury_1905_s34-0187,2958,7175,3153,7399,A house or shop with no number
+34,asbury_1905_s34-0194,4421,7913,4525,8096,A house or shop with no number
+34,asbury_1905_s34-0197,3581,8067,3879,8162,A house or shop with no number
+34,asbury_1905_s34-0199,2582,8125,3018,8295,Street number 811 does not fit the numbers nearby; Low confidence in use: 0.70
+34,asbury_1905_s34-0206,6819,8374,6909,8429,A house or shop with no number
+34,asbury_1905_s34-0208,3247,8405,3433,8610,A house or shop with no number
+34,asbury_1905_s34-0209,2572,8424,2851,8546,A house or shop with no number
+34,asbury_1905_s34-0210,5247,8426,5710,9326,A house or shop with no number; Low confidence in use: 0.60; Low confidence in stories: 0.70
+34,asbury_1905_s34-0211,5149,8537,5264,8876,A house or shop with no number
+34,asbury_1905_s34-0213,4483,8552,4875,8716,A house or shop with no number
+34,asbury_1905_s34-0214,3095,8574,3220,8688,A house or shop with no number
+34,asbury_1905_s34-0215,2866,8685,3643,9324,A house or shop with no number
+34,asbury_1905_s34-0216,3637,8742,3867,9326,A house or shop with no number
+34,asbury_1905_s34-0217,4447,8819,4850,9340,A house or shop with no number
+34,asbury_1905_s34-0218,5133,8877,5264,9155,A house or shop with no number
+34,asbury_1905_s34-0219,2591,8957,2854,9305,"Readings of the use disagree: repository 1-2. painting 3d. and lumber storage, repository 1-2 and painting 3d and lumber storage, repository and painting and lumber storage; No story count read"
+34,asbury_1905_s34-0221,4926,8993,5102,9326,A house or shop with no number; No story count read
+34,asbury_1905_s34-0222,3234,9039,3326,9326,A house or shop with no number
+34,asbury_1905_s34-0223,2900,9055,2991,9324,A house or shop with no number
+34,asbury_1905_s34-0224,3102,9055,3201,9326,A house or shop with no number
+34,asbury_1905_s34-0225,5133,9136,5265,9324,A house or shop with no number
+35,asbury_1905_s35-0005,4742,927,5011,1025,"Street number found late, and a neighbor has the same"
+35,asbury_1905_s35-0013,686,1577,960,1692,"Street number found late, and a neighbor has the same"
+35,asbury_1905_s35-0021,7279,2369,7681,2493,A house or shop with no number
+35,asbury_1905_s35-0022,6593,2375,6840,2453,A house or shop with no number
+35,asbury_1905_s35-0024,5982,2466,6206,2583,A house or shop with no number
+35,asbury_1905_s35-0025,6205,2478,6324,2582,A house or shop with no number
+35,asbury_1905_s35-0027,5973,2542,6331,3862,A house or shop with no number
+35,asbury_1905_s35-0034,7660,3132,7858,3857,A house or shop with no number
+35,asbury_1905_s35-0036,6501,3224,6776,3861,A house or shop with no number
+35,asbury_1905_s35-0038,6935,3493,7220,3860,A house or shop with no number
+35,asbury_1905_s35-0039,6461,3819,6506,3861,A house or shop with no number
+35,asbury_1905_s35-0041,5995,4194,6450,5564,A house or shop with no number
+35,asbury_1905_s35-0042,4875,4196,5051,4704,A house or shop with no number
+35,asbury_1905_s35-0043,3206,4210,3471,4311,A house or shop with no number
+35,asbury_1905_s35-0044,3545,4228,4108,4373,A house or shop with no number
+35,asbury_1905_s35-0046,3269,4567,3379,4837,A house or shop with no number
+35,asbury_1905_s35-0055,3208,5690,3321,5777,A house or shop with no number
+35,asbury_1905_s35-0057,4224,5751,4501,5866,Lot number with a fraction: probably a street number read short
+35,asbury_1905_s35-0058,2431,5798,2543,5907,A house or shop with no number
+35,asbury_1905_s35-0061,3723,5871,4207,5969,A house or shop with no number
+35,asbury_1905_s35-0063,2213,5899,2545,6632,A house or shop with no number; Low confidence in stories: 0.62
+35,asbury_1905_s35-0064,662,5926,907,6026,"Street number found late, and a neighbor has the same"
+35,asbury_1905_s35-0065,4919,5930,5060,6101,A house or shop with no number
+35,asbury_1905_s35-0067,3867,6028,4336,6114,A house or shop with no number
+35,asbury_1905_s35-0069,3875,6041,4548,6702,"Street number found late, and a neighbor has the same; Number read only once; Low confidence in use: 0.66; Low confidence in address: 0.55"
+35,asbury_1905_s35-0074,3830,6180,3853,6340,No story count read
+35,asbury_1905_s35-0075,3744,6184,3768,6343,No story count read
+35,asbury_1905_s35-0076,3782,6184,3821,6348,No story count read
+35,asbury_1905_s35-0081,1946,6251,2220,6432,A house or shop with no number
+35,asbury_1905_s35-0084,6000,6348,6175,6850,A house or shop with no number
+35,asbury_1905_s35-0087,1624,6453,1796,6793,Street number 307 is outside the ranges the map's own index gives for this sheet
+35,asbury_1905_s35-0088,4129,6481,4508,6558,No story count read
+35,asbury_1905_s35-0090,675,6558,889,6856,Street number 301 is outside the ranges the map's own index gives for this sheet; Later looks also saw another number: 301 and 901
+35,asbury_1905_s35-0091,1358,6558,1535,6788,Street number 305 is outside the ranges the map's own index gives for this sheet
+35,asbury_1905_s35-0092,1106,6572,1264,6790,Street number 303 is outside the ranges the map's own index gives for this sheet
+35,asbury_1905_s35-0093,3806,6584,3889,6752,"Street number found late, and a neighbor has the same"
+35,asbury_1905_s35-0094,7792,6629,7875,6844,A house or shop with no number
+35,asbury_1905_s35-0095,6800,6637,7301,6935,A house or shop with no number
+35,asbury_1905_s35-0096,4892,7776,5062,7946,A house or shop with no number
+35,asbury_1905_s35-0097,5882,7802,7186,7885,A house or shop with no number; No story count read; Low confidence in name: 0.60
+35,asbury_1905_s35-0098,4699,7822,4891,8078,A house or shop with no number; Low confidence in stories: 0.60
+35,asbury_1905_s35-0099,3221,7841,3826,8203,A house or shop with no number
+35,asbury_1905_s35-0103,7217,7919,7322,8147,A house or shop with no number
+35,asbury_1905_s35-0104,1903,7931,2137,8012,A house or shop with no number
+35,asbury_1905_s35-0107,4927,8089,5021,8175,A house or shop with no number
+35,asbury_1905_s35-0108,7495,8092,7743,8259,Street number 808 does not fit the numbers nearby
+35,asbury_1905_s35-0112,1514,8221,1642,8353,"Readings of the address disagree: 0 1/2, nothing, nothing"
+35,asbury_1905_s35-0114,833,8272,966,8568,A house or shop with no number
+35,asbury_1905_s35-0117,4697,8369,4799,8573,A house or shop with no number; No story count read
+35,asbury_1905_s35-0118,4359,8370,4461,8479,No story count read
+35,asbury_1905_s35-0120,4851,8382,5017,8513,A house or shop with no number; Low confidence in use: 0.66
+35,asbury_1905_s35-0122,3232,8406,3547,8557,"Readings of the name disagree: United Ice, nothing, United Ice Co.; A house or shop with no number"
+35,asbury_1905_s35-0125,4357,8477,4676,8603,A house or shop with no number
+35,asbury_1905_s35-0130,3909,8614,4116,8867,A house or shop with no number
+35,asbury_1905_s35-0133,3243,8633,3436,9103,A house or shop with no number
+35,asbury_1905_s35-0135,561,8670,674,8746,A house or shop with no number
+35,asbury_1905_s35-0140,1552,8696,1822,9159,Low confidence in use: 0.75
+35,asbury_1905_s35-0143,1106,8766,1495,8912,A house or shop with no number
+35,asbury_1905_s35-0144,2172,8790,2441,8958,A house or shop with no number
+35,asbury_1905_s35-0145,631,8792,917,8912,A house or shop with no number
+35,asbury_1905_s35-0146,4869,8853,5137,9341,A house or shop with no number
+35,asbury_1905_s35-0147,4216,8856,4352,9303,A house or shop with no number
+35,asbury_1905_s35-0149,640,8990,1102,9106,A house or shop with no number
+35,asbury_1905_s35-0150,4521,8993,4671,9302,A house or shop with no number
+35,asbury_1905_s35-0151,1184,9003,1440,9374,A house or shop with no number
+35,asbury_1905_s35-0152,3344,9022,4035,9283,A house or shop with no number
+35,asbury_1905_s35-0154,5936,9076,6101,9378,A house or shop with no number
+35,asbury_1905_s35-0156,4424,9109,4499,9241,A house or shop with no number
+35,asbury_1905_s35-0160,7769,9244,7878,9344,A house or shop with no number
+35,asbury_1905_s35-0161,1171,9309,1234,9373,A house or shop with no number
+36,asbury_1905_s36-0027,538,2757,740,2861,A house or shop with no number
+36,asbury_1905_s36-0028,1223,2824,2087,3820,Low confidence in stories: 0.75
+36,asbury_1905_s36-0029,7748,2848,7884,3044,A house or shop with no number
+36,asbury_1905_s36-0030,7393,2853,7518,3100,Number read only once; Low confidence in address: 0.60
+36,asbury_1905_s36-0031,6779,2874,6881,3165,A house or shop with no number
+36,asbury_1905_s36-0032,6591,2878,6687,3168,A house or shop with no number
+36,asbury_1905_s36-0037,3555,3241,3840,3363,A house or shop with no number
+36,asbury_1905_s36-0038,7619,3281,7857,3472,A house or shop with no number
+36,asbury_1905_s36-0051,7676,4265,8045,4437,"Readings of the address disagree: nothing, 912, 917"
+36,asbury_1905_s36-0052,7130,4463,7221,4565,A house or shop with no number; No story count read
+36,asbury_1905_s36-0053,7221,4465,7387,4565,A house or shop with no number
+36,asbury_1905_s36-0056,7742,4608,8034,4770,Street number 910 does not fit the numbers nearby
+36,asbury_1905_s36-0060,7614,4917,8040,5103,Street number 924 does not fit the numbers nearby; Street number 924 stands between 910 and 906
+36,asbury_1905_s36-0064,7658,5239,8041,5452,"Street number 906 stands between 924 and 914; Street number found late, and a neighbor has the same"
+36,asbury_1905_s36-0076,1139,5986,1362,6091,A house or shop with no number
+36,asbury_1905_s36-0078,3218,6079,3414,6543,A house or shop with no number
+36,asbury_1905_s36-0080,415,6391,557,6719,A house or shop with no number
+36,asbury_1905_s36-0082,1239,6633,1422,6879,A house or shop with no number
+36,asbury_1905_s36-0083,1761,6692,1900,6854,"Readings of the address disagree: 0, nothing, nothing"
+36,asbury_1905_s36-0087,6355,7750,7405,7926,A house or shop with no number; Low confidence in use: 0.60
+36,asbury_1905_s36-0088,261,7803,548,8034,A house or shop with no number
+36,asbury_1905_s36-0089,1075,7803,1248,8481,A house or shop with no number; Low confidence in stories: 0.75
+36,asbury_1905_s36-0090,715,7804,984,8167,A house or shop with no number
+36,asbury_1905_s36-0091,1388,7804,1588,8339,A house or shop with no number
+36,asbury_1905_s36-0092,6974,7828,7056,7848,No story count read
+36,asbury_1905_s36-0093,2053,7833,2253,8464,A house or shop with no number
+36,asbury_1905_s36-0097,4534,8183,4909,8373,A house or shop with no number
+36,asbury_1905_s36-0100,4519,8394,4855,8527,A house or shop with no number
+36,asbury_1905_s36-0104,528,8554,687,8591,A house or shop with no number
+36,asbury_1905_s36-0106,4555,8764,4924,9189,"Readings of the use disagree: vac 1st and office 1st and press rm. 1st and composing 2d, vac and office and press rm. and composing, vac 1st and office and press rm. and composing and printing house"
+36,asbury_1905_s36-0109,387,8994,530,9304,Number changed on a later look: first read as 1
+36,asbury_1905_s36-0110,630,8995,741,9307,"Street number found late, and a neighbor has the same"
+36,asbury_1905_s36-0111,4687,8995,4901,9248,A house or shop with no number; No story count read
+36,asbury_1905_s36-0114,4656,9130,4922,9351,A house or shop with no number
+36,asbury_1905_s36-0115,1518,9223,1584,9306,A house or shop with no number
+37,asbury_1905_s37-0003,4524,63,4757,303,A house or shop with no number
+37,asbury_1905_s37-0006,3942,495,4195,777,A house or shop with no number
+37,asbury_1905_s37-0009,3677,714,3930,992,A house or shop with no number
+37,asbury_1905_s37-0014,3260,1114,3500,1226,A house or shop with no number
+37,asbury_1905_s37-0020,3252,1418,3501,1542,A house or shop with no number
+37,asbury_1905_s37-0024,1772,2203,2001,2452,A house or shop with no number
+37,asbury_1905_s37-0028,444,3063,737,3350,Street number 1239 does not fit the numbers nearby
+37,asbury_1905_s37-0033,5991,3788,6290,3916,"Street number found late, and a neighbor has the same"
+37,asbury_1905_s37-0038,2185,3930,2429,4031,"Street number found late, and a neighbor has the same"
+37,asbury_1905_s37-0039,6572,3963,6775,4096,A house or shop with no number; Low confidence in use: 0.72
+37,asbury_1905_s37-0044,437,4123,475,4208,No story count read
+37,asbury_1905_s37-0046,4007,4156,4187,4323,A house or shop with no number
+37,asbury_1905_s37-0048,474,4207,646,4283,A house or shop with no number
+37,asbury_1905_s37-0052,622,4580,1231,4888,A house or shop with no number; Low confidence in stories: 0.75
+37,asbury_1905_s37-0056,4001,5438,4149,5659,A house or shop with no number
+37,asbury_1905_s37-0057,609,6187,986,6349,Street number 1143 does not fit the numbers nearby
+37,asbury_1905_s37-0071,4735,8784,4837,8954,A house or shop with no number
+37,asbury_1905_s37-0072,4290,8854,4417,8981,A house or shop with no number
+38,asbury_1905_s38-0001,6235,387,6750,849,A house or shop with no number
+38,asbury_1905_s38-0002,5611,3135,5827,3428,A house or shop with no number
+38,asbury_1905_s38-0011,5604,5214,5896,5423,A house or shop with no number
+38,asbury_1905_s38-0012,6769,5393,6940,5727,Street number 1309 does not fit the numbers nearby
+38,asbury_1905_s38-0014,1801,5467,2053,5661,A house or shop with no number
+38,asbury_1905_s38-0015,7602,5509,7978,5725,A house or shop with no number
+38,asbury_1905_s38-0016,7094,5536,7219,5788,A house or shop with no number
+38,asbury_1905_s38-0018,1378,6176,1452,6245,A house or shop with no number; Low confidence in use: 0.60
+38,asbury_1905_s38-0020,1380,6337,1505,6432,A house or shop with no number; Low confidence in stories: 0.62
+38,asbury_1905_s38-0030,4371,7805,4706,7994,A house or shop with no number
+38,asbury_1905_s38-0035,307,8427,618,8571,A house or shop with no number
+38,asbury_1905_s38-0038,7166,8463,7328,8641,A house or shop with no number
+38,asbury_1905_s38-0042,6807,8751,6949,8886,A house or shop with no number; Low confidence in stories: 0.60
+39,asbury_1905_s39-0001,3033,2147,3169,2251,A house or shop with no number; No story count read
+39,asbury_1905_s39-0003,2881,2729,3229,4219,A house or shop with no number; Low confidence in stories: 0.66
+39,asbury_1905_s39-0004,2318,3598,2414,3768,A house or shop with no number
+39,asbury_1905_s39-0005,2167,3644,2250,3732,A house or shop with no number; No story count read
+39,asbury_1905_s39-0012,2382,5611,2697,5808,Street number 908 does not fit the numbers nearby
+39,asbury_1905_s39-0014,3646,6120,3747,6260,A house or shop with no number
+39,asbury_1905_s39-0017,4113,6771,4248,6854,A house or shop with no number; Low confidence in use: 0.75
+40,asbury_1905_s40-0003,4075,85,4405,313,Street number 1206 does not fit the numbers nearby
+40,asbury_1905_s40-0005,2407,183,2656,314,"Readings of the address disagree: nothing, 1211, 1271"
+40,asbury_1905_s40-0007,7483,240,7714,334,Street number 1280 does not fit the numbers nearby
+40,asbury_1905_s40-0013,7495,548,7727,652,Street number 1314 does not fit the numbers nearby; Street number 1314 is outside the ranges the map's own index gives for this sheet
+40,asbury_1905_s40-0019,4394,690,4648,1025,A house or shop with no number
+40,asbury_1905_s40-0021,1080,714,1252,1031,A house or shop with no number
+40,asbury_1905_s40-0022,4343,772,4428,872,A house or shop with no number; No story count read
+40,asbury_1905_s40-0023,3886,851,4082,1095,Street number 522 does not fit the numbers nearby
+40,asbury_1905_s40-0024,6166,888,6428,1198,A house or shop with no number
+40,asbury_1905_s40-0026,6944,1060,7016,1117,A house or shop with no number
+40,asbury_1905_s40-0027,7566,1095,7756,1228,A house or shop with no number
+40,asbury_1905_s40-0028,6946,1115,7018,1193,A house or shop with no number
+40,asbury_1905_s40-0030,7456,1259,7759,1374,A house or shop with no number
+40,asbury_1905_s40-0033,3876,1355,3993,1430,Low confidence in use: 0.68
+40,asbury_1905_s40-0034,4333,1360,4686,1591,A house or shop with no number
+40,asbury_1905_s40-0036,6919,1416,7237,1560,Street number 1308 is outside the ranges the map's own index gives for this sheet
+40,asbury_1905_s40-0039,5650,1428,5746,1517,A house or shop with no number
+40,asbury_1905_s40-0043,7429,1529,7761,1644,Street number 1308 does not fit the numbers nearby; Street number 1308 is outside the ranges the map's own index gives for this sheet
+40,asbury_1905_s40-0047,1971,1562,2168,1706,A house or shop with no number
+40,asbury_1905_s40-0051,5585,1698,5841,1942,"Street number found late, and a neighbor has the same"
+40,asbury_1905_s40-0052,4264,1746,4604,1913,A house or shop with no number
+40,asbury_1905_s40-0056,1862,1795,2066,1893,A house or shop with no number; Low confidence in use: 0.70
+40,asbury_1905_s40-0057,7408,1806,7759,1930,Street number 431 does not fit the numbers nearby
+40,asbury_1905_s40-0058,2619,1815,2895,1937,A house or shop with no number
+40,asbury_1905_s40-0059,3076,1841,3157,2027,A house or shop with no number; Low confidence in use: 0.66
+40,asbury_1905_s40-0063,5758,1925,6046,2171,Number changed on a later look: first read as 119
+40,asbury_1905_s40-0068,2687,2002,2863,2106,A house or shop with no number
+40,asbury_1905_s40-0070,4065,2075,4337,2234,A house or shop with no number
+40,asbury_1905_s40-0071,7448,2089,7756,2297,Street number 1304 is outside the ranges the map's own index gives for this sheet
+40,asbury_1905_s40-0078,1461,2223,1727,2340,"Readings of the address disagree: 1/2, nothing, nothing"
+40,asbury_1905_s40-0079,2164,2252,2254,2322,A house or shop with no number; Low confidence in use: 0.50
+40,asbury_1905_s40-0082,6210,2312,6469,2521,A house or shop with no number
+40,asbury_1905_s40-0083,7246,2325,7347,2410,A house or shop with no number
+40,asbury_1905_s40-0088,4990,2416,5243,2574,A house or shop with no number
+40,asbury_1905_s40-0089,793,2439,1184,2674,A house or shop with no number
+40,asbury_1905_s40-0092,1750,2504,1854,2619,A house or shop with no number
+40,asbury_1905_s40-0093,7512,2512,7764,2641,Street number 1302 is outside the ranges the map's own index gives for this sheet
+40,asbury_1905_s40-0094,3961,2518,4218,2730,A house or shop with no number
+40,asbury_1905_s40-0101,3437,2591,3621,2750,Low confidence in stories: 0.77
+40,asbury_1905_s40-0107,1587,2851,1760,2955,A house or shop with no number
+40,asbury_1905_s40-0118,2892,3150,3129,3281,Street number 1221 does not fit the numbers nearby
+40,asbury_1905_s40-0119,1410,3172,1521,3326,Low confidence in stories: 0.77
+40,asbury_1905_s40-0128,6018,3526,6262,3780,A house or shop with no number
+40,asbury_1905_s40-0130,6205,3597,6509,3857,A house or shop with no number
+40,asbury_1905_s40-0135,6411,3863,6730,4196,Street number 640 is outside the ranges the map's own index gives for this sheet
+40,asbury_1905_s40-0136,2254,3909,2550,4079,A house or shop with no number
+40,asbury_1905_s40-0137,4887,3914,5141,4095,A house or shop with no number
+40,asbury_1905_s40-0141,2033,3965,2140,4011,A house or shop with no number
+40,asbury_1905_s40-0143,2041,4003,2150,4055,A house or shop with no number
+40,asbury_1905_s40-0146,6794,4152,7044,4387,Street number 636 is outside the ranges the map's own index gives for this sheet; Number changed on a later look: first read as 535
+40,asbury_1905_s40-0148,2260,4167,2596,4311,A house or shop with no number
+40,asbury_1905_s40-0149,6305,4176,6412,4308,A house or shop with no number
+40,asbury_1905_s40-0150,6361,4207,6440,4286,A house or shop with no number
+40,asbury_1905_s40-0152,3692,4240,4010,4390,A house or shop with no number
+40,asbury_1905_s40-0153,6943,4255,7142,4448,A house or shop with no number
+40,asbury_1905_s40-0154,5963,4280,6136,4453,Street number 640 is outside the ranges the map's own index gives for this sheet
+40,asbury_1905_s40-0158,6484,4377,6617,4510,Street number 636 is outside the ranges the map's own index gives for this sheet
+40,asbury_1905_s40-0161,6127,4503,6337,4698,Street number 636 is outside the ranges the map's own index gives for this sheet; Low confidence in use: 0.77
+40,asbury_1905_s40-0162,5894,4548,5983,4648,Street number 640 is outside the ranges the map's own index gives for this sheet
+40,asbury_1905_s40-0164,5589,4627,5717,4789,Street number 640 is outside the ranges the map's own index gives for this sheet
+40,asbury_1905_s40-0167,6753,4663,6892,4796,Lot number with a fraction: probably a street number read short
+40,asbury_1905_s40-0168,5889,4684,6083,4874,A house or shop with no number
+40,asbury_1905_s40-0169,1163,4708,1464,4860,Street number 1209 does not fit the numbers nearby
+40,asbury_1905_s40-0172,5560,4853,5782,5016,A house or shop with no number
+40,asbury_1905_s40-0173,4407,4891,4696,5077,A house or shop with no number
+40,asbury_1905_s40-0174,5067,4891,5384,5179,Lot number with a fraction: probably a street number read short
+40,asbury_1905_s40-0175,7055,4899,7192,5060,A house or shop with no number
+40,asbury_1905_s40-0179,3147,5079,3739,5469,A house or shop with no number
+40,asbury_1905_s40-0180,6438,5096,6707,5345,A house or shop with no number
+40,asbury_1905_s40-0183,6042,5197,6261,5517,A house or shop with no number
+40,asbury_1905_s40-0184,2418,5217,2706,5344,A house or shop with no number
+40,asbury_1905_s40-0187,1758,5304,1861,5411,A house or shop with no number; Low confidence in stories: 0.77
+40,asbury_1905_s40-0191,2373,5381,2730,5534,Street number 1202 does not fit the numbers nearby
+40,asbury_1905_s40-0198,4260,5587,4521,5803,A house or shop with no number
+40,asbury_1905_s40-0203,4761,5733,4887,5937,Lot number with a fraction: probably a street number read short
+40,asbury_1905_s40-0205,6366,5812,6606,6026,A house or shop with no number
+40,asbury_1905_s40-0207,4165,5851,4461,6062,A house or shop with no number
+40,asbury_1905_s40-0209,2671,5985,2932,6382,A house or shop with no number
+40,asbury_1905_s40-0210,1406,6048,1710,6198,A house or shop with no number
+40,asbury_1905_s40-0211,6391,6073,6676,6240,A house or shop with no number
+40,asbury_1905_s40-0212,2366,6152,2614,6465,A house or shop with no number
+40,asbury_1905_s40-0216,3534,6280,3816,6453,A house or shop with no number
+40,asbury_1905_s40-0218,3791,6355,3913,6462,A house or shop with no number
+40,asbury_1905_s40-0219,3514,6356,3750,6523,Street number 424 does not fit the numbers nearby
+40,asbury_1905_s40-0221,3734,6407,3888,6529,A house or shop with no number
+40,asbury_1905_s40-0222,2102,6413,2357,6809,A house or shop with no number
+40,asbury_1905_s40-0225,3578,6535,3894,6679,Street number 1132 does not fit the numbers nearby
+40,asbury_1905_s40-0227,1977,6677,2119,6960,A house or shop with no number
+40,asbury_1905_s40-0230,6411,6735,6660,6822,A house or shop with no number
+40,asbury_1905_s40-0231,458,6764,745,6961,A house or shop with no number
+40,asbury_1905_s40-0232,1806,6789,1967,7074,A house or shop with no number
+40,asbury_1905_s40-0234,1602,6878,1817,7196,Street number 405 does not fit the numbers nearby
+40,asbury_1905_s40-0235,2919,6907,3183,7013,Street number 430 does not fit the numbers nearby
+40,asbury_1905_s40-0240,4997,7043,5106,7139,Low confidence in stories: 0.66
+40,asbury_1905_s40-0256,857,7557,1106,7920,A house or shop with no number
+40,asbury_1905_s40-0257,652,7562,895,7971,A house or shop with no number
+40,asbury_1905_s40-0261,2717,7703,3006,7843,A house or shop with no number
+40,asbury_1905_s40-0262,7005,7706,7113,7860,A house or shop with no number
+40,asbury_1905_s40-0263,7005,7707,7066,7778,A house or shop with no number
+40,asbury_1905_s40-0272,2761,8048,3033,8178,A house or shop with no number
+40,asbury_1905_s40-0275,3075,8071,3197,8181,A house or shop with no number; No story count read
+40,asbury_1905_s40-0278,1280,8127,1439,8461,Street number 400 does not fit the numbers nearby
+40,asbury_1905_s40-0284,2714,8364,2986,8511,A house or shop with no number
+40,asbury_1905_s40-0289,1050,8398,1203,8569,A house or shop with no number
+40,asbury_1905_s40-0292,851,8695,1222,8889,A house or shop with no number
+40,asbury_1905_s40-0294,1342,8704,1447,9021,Low confidence in address: 0.77
+40,asbury_1905_s40-0298,6403,8711,6694,8831,Number changed on a later look: first read as 111
+40,asbury_1905_s40-0301,3584,8729,3858,8900,A house or shop with no number
+40,asbury_1905_s40-0309,3299,8933,3384,9030,A house or shop with no number
+40,asbury_1905_s40-0315,4534,9044,4828,9224,Street number 110 does not fit the numbers nearby; Street number 110 is outside the ranges the map's own index gives for this sheet
+40,asbury_1905_s40-0319,2708,9235,3017,9352,A house or shop with no number
+40,asbury_1905_s40-0320,3601,9248,3890,9352,A house or shop with no number
+40,asbury_1905_s40-0324,5140,9377,5342,9541,Low confidence in stories: 0.72
+40,asbury_1905_s40-0330,2708,9404,3013,9569,A house or shop with no number
+41,asbury_1905_s41-0001,7489,202,7584,397,A house or shop with no number
+41,asbury_1905_s41-0003,4603,477,4736,808,Street number 1405 does not fit the numbers nearby
+41,asbury_1905_s41-0004,7287,541,7457,776,A house or shop with no number
+41,asbury_1905_s41-0005,2294,1262,2413,1544,A house or shop with no number
+41,asbury_1905_s41-0006,6617,1281,6816,1563,A house or shop with no number
+41,asbury_1905_s41-0007,7681,1317,7877,1740,A house or shop with no number
+41,asbury_1905_s41-0008,2072,1809,2146,1880,No story count read
+41,asbury_1905_s41-0014,7373,2728,7479,2923,Street number 1203 does not fit the numbers nearby
+41,asbury_1905_s41-0015,7595,3400,7897,3532,A house or shop with no number
+41,asbury_1905_s41-0016,7656,3935,7881,4058,A house or shop with no number
+41,asbury_1905_s41-0019,6692,4116,6832,4253,A house or shop with no number
+41,asbury_1905_s41-0021,6979,4210,7183,4433,A house or shop with no number
+41,asbury_1905_s41-0035,5262,5116,5381,5208,A house or shop with no number
+41,asbury_1905_s41-0036,6037,5129,6213,5210,A house or shop with no number
+41,asbury_1905_s41-0037,7546,5131,7878,5279,A house or shop with no number
+41,asbury_1905_s41-0039,5194,5261,5378,5374,A house or shop with no number
+41,asbury_1905_s41-0044,6000,5510,6257,5591,A house or shop with no number
+41,asbury_1905_s41-0045,6974,5515,7057,5679,Street number 1594 does not fit the numbers nearby; Street number 1594 is outside the ranges the map's own index gives for this sheet
+41,asbury_1905_s41-0050,5429,5802,5561,5903,Street number 105 does not fit the numbers nearby
+41,asbury_1905_s41-0094,7051,8628,7184,8743,Street number 1154 does not fit the numbers nearby; Street number 1154 is outside the ranges the map's own index gives for this sheet
+41,asbury_1905_s41-0095,6006,8669,6147,8740,A house or shop with no number
+41,asbury_1905_s41-0097,6007,8759,6146,8848,A house or shop with no number
+41,asbury_1905_s41-0100,5335,8773,5568,8889,A house or shop with no number
+41,asbury_1905_s41-0101,6004,8906,6147,9033,A house or shop with no number
+41,asbury_1905_s41-0105,6001,9066,6118,9131,A house or shop with no number
+41,asbury_1905_s41-0108,6003,9153,6132,9223,A house or shop with no number
+41,asbury_1905_s41-0109,6206,9185,6284,9276,A house or shop with no number; No story count read
+41,asbury_1905_s41-0111,5175,9218,5244,9280,A house or shop with no number; No story count read
+41,asbury_1905_s41-0112,5378,9250,5553,9634,A house or shop with no number; No story count read
+41,asbury_1905_s41-0113,6003,9254,6134,9323,A house or shop with no number
+41,asbury_1905_s41-0116,6797,9269,6967,9671,A house or shop with no number
+41,asbury_1905_s41-0118,4195,9280,4318,9639,A house or shop with no number
+41,asbury_1905_s41-0127,4006,9399,4129,9643,"Street number found late, and a neighbor has the same"
+41,asbury_1905_s41-0128,5169,9408,5279,9683,A house or shop with no number; Low confidence in use: 0.60
+41,asbury_1905_s41-0133,2069,9438,2206,9731,A house or shop with no number
+42,asbury_1905_s42-0001,1828,701,1991,1108,A house or shop with no number
+42,asbury_1905_s42-0004,4466,892,4686,1207,Street number 1100 does not fit the numbers nearby
+42,asbury_1905_s42-0011,2856,1329,3008,1540,Street number 313 does not fit the numbers nearby
+42,asbury_1905_s42-0014,1848,1374,1955,1470,A house or shop with no number
+42,asbury_1905_s42-0015,1846,1375,1928,1419,A house or shop with no number
+42,asbury_1905_s42-0017,1981,1377,2024,1468,A house or shop with no number
+42,asbury_1905_s42-0028,3796,1776,4172,1885,No story count read
+42,asbury_1905_s42-0038,2218,2083,2325,2340,Number changed on a later look: first read as 1131 and 328
+42,asbury_1905_s42-0044,430,2727,704,2979,A house or shop with no number
+42,asbury_1905_s42-0052,3940,2801,4092,3029,Street number 1106 stands between 1112 and 1108; Later looks also saw another number: 1106 and 1108; Low confidence in address: 0.62
+42,asbury_1905_s42-0053,4170,2804,4276,3063,"Street number 1103 is odd, its neighbors are not; Low confidence in address: 0.72"
+42,asbury_1905_s42-0057,4020,2844,4090,3029,Street number 1108 stands between 1106 and 1100
+42,asbury_1905_s42-0060,2273,3102,2421,3233,A house or shop with no number
+42,asbury_1905_s42-0071,4680,3354,4928,3490,Street number 213 does not fit the numbers nearby
+42,asbury_1905_s42-0076,2861,3485,2994,3582,A house or shop with no number
+42,asbury_1905_s42-0080,1590,3559,1655,3630,A house or shop with no number; Low confidence in use: 0.50
+42,asbury_1905_s42-0082,1586,3574,1657,3678,A house or shop with no number
+42,asbury_1905_s42-0087,417,3831,682,3934,Street number 112 does not fit the numbers nearby
+42,asbury_1905_s42-0089,1241,3958,1631,4129,A house or shop with no number
+42,asbury_1905_s42-0095,993,4281,1182,4452,A house or shop with no number
+42,asbury_1905_s42-0096,5024,4291,5311,4528,Street number 201 does not fit the numbers nearby; Street number 201 stands between 133 and 131
+42,asbury_1905_s42-0100,2628,4420,2856,4604,Street number 241 does not fit the numbers nearby
+42,asbury_1905_s42-0101,760,4433,925,4566,A house or shop with no number
+42,asbury_1905_s42-0109,848,4671,1080,4848,A house or shop with no number
+42,asbury_1905_s42-0132,5244,5084,5560,5364,A house or shop with no number
+42,asbury_1905_s42-0134,1346,5127,1510,5294,A house or shop with no number
+42,asbury_1905_s42-0135,3860,5152,4193,5390,Number changed on a later look: first read as 197
+42,asbury_1905_s42-0137,497,5216,638,5295,A house or shop with no number
+42,asbury_1905_s42-0138,3002,5223,3290,5381,Number changed on a later look: first read as 145; Low confidence in address: 0.72
+42,asbury_1905_s42-0139,3027,5292,3257,5435,"Street number found late, and a neighbor has the same; Low confidence in address: 0.66"
+42,asbury_1905_s42-0141,5652,5363,5951,5560,Street number 207 does not fit the numbers nearby
+42,asbury_1905_s42-0144,668,5374,751,5434,A house or shop with no number
+42,asbury_1905_s42-0150,1887,5538,2072,5673,"Readings of the address disagree: 0 1/2, nothing, nothing"
+42,asbury_1905_s42-0155,4663,5634,4761,5782,A house or shop with no number
+42,asbury_1905_s42-0156,2323,5639,2433,5735,"Street number 236 1/2 is even, its neighbors are not"
+42,asbury_1905_s42-0158,1494,5667,1774,5875,A house or shop with no number
+42,asbury_1905_s42-0162,652,5750,801,5807,A house or shop with no number
+42,asbury_1905_s42-0177,4298,5989,4574,6196,"Street number found late, and a neighbor has the same"
+42,asbury_1905_s42-0179,1905,5993,1990,6096,No story count read
+42,asbury_1905_s42-0183,2537,6037,2639,6149,Street number 230 stands between 234 and 232
+42,asbury_1905_s42-0184,497,6050,665,6122,A house or shop with no number
+42,asbury_1905_s42-0185,1006,6067,1091,6139,A house or shop with no number
+42,asbury_1905_s42-0195,3090,6168,3356,6318,A house or shop with no number
+42,asbury_1905_s42-0197,1021,6218,1213,6295,Street number 235 does not fit the numbers nearby; Low confidence in address: 0.72
+42,asbury_1905_s42-0199,2574,6236,2662,6315,Low confidence in use: 0.75
+42,asbury_1905_s42-0205,1755,6320,1988,6466,Street number 230 stands between 234 and 232
+42,asbury_1905_s42-0208,5658,6386,5901,6551,Low confidence in address: 0.60
+42,asbury_1905_s42-0217,2125,6495,2410,6675,A house or shop with no number
+42,asbury_1905_s42-0227,3267,6709,3527,6917,A house or shop with no number
+42,asbury_1905_s42-0228,5416,6737,5565,6888,Low confidence in address: 0.77
+42,asbury_1905_s42-0235,6521,6816,6763,7098,A house or shop with no number
+42,asbury_1905_s42-0238,508,6839,828,6984,A house or shop with no number
+42,asbury_1905_s42-0240,6396,6879,6546,7065,"Readings of the address disagree: 2, nothing, nothing"
+42,asbury_1905_s42-0245,6190,6935,6387,7119,A house or shop with no number
+42,asbury_1905_s42-0246,5890,7049,6049,7223,"Readings of the address disagree: 14, nothing, nothing"
+42,asbury_1905_s42-0248,6571,7086,6895,7348,"Readings of the address disagree: nothing, 133B, 1338"
+42,asbury_1905_s42-0254,2229,7177,2511,7352,A house or shop with no number
+42,asbury_1905_s42-0255,5592,7177,5807,7429,A house or shop with no number
+42,asbury_1905_s42-0257,481,7178,805,7422,A house or shop with no number
+42,asbury_1905_s42-0259,1480,7225,1700,7391,A house or shop with no number
+42,asbury_1905_s42-0260,2921,7235,3115,7369,Lot number with a fraction: probably a street number read short
+42,asbury_1905_s42-0264,1661,7340,1784,7446,A house or shop with no number
+42,asbury_1905_s42-0265,5024,7353,5604,7734,A house or shop with no number
+42,asbury_1905_s42-0266,6764,7356,7015,7531,A house or shop with no number
+42,asbury_1905_s42-0268,2863,7418,3058,7563,Lot number with a fraction: probably a street number read short
+42,asbury_1905_s42-0269,1491,7428,1598,7542,A house or shop with no number
+42,asbury_1905_s42-0270,4161,7476,4568,7760,A house or shop with no number
+42,asbury_1905_s42-0273,6397,7517,6792,7831,Low confidence in name: 0.70
+42,asbury_1905_s42-0275,2637,7585,2855,7745,A house or shop with no number
+42,asbury_1905_s42-0278,6851,7657,7170,7893,A house or shop with no number; Low confidence in stories: 0.75
+42,asbury_1905_s42-0284,6897,7819,7226,8053,A house or shop with no number
+42,asbury_1905_s42-0285,3370,7832,3519,7946,Lot number with a fraction: probably a street number read short
+42,asbury_1905_s42-0287,5311,7856,5538,8022,A house or shop with no number
+42,asbury_1905_s42-0289,5833,7862,5993,8060,Street number 206 does not fit the numbers nearby
+42,asbury_1905_s42-0291,1382,7944,1491,8039,Lot number with a fraction: probably a street number read short
+42,asbury_1905_s42-0292,7084,7944,7313,8124,"Street number found late, and a neighbor has the same"
+42,asbury_1905_s42-0293,3217,7948,3314,8114,Lot number with a fraction: probably a street number read short
+42,asbury_1905_s42-0295,1700,7964,1907,8127,A house or shop with no number
+42,asbury_1905_s42-0297,6362,7972,6549,8230,A house or shop with no number
+42,asbury_1905_s42-0298,3706,7980,3876,8138,Street number 109 does not fit the numbers nearby
+42,asbury_1905_s42-0302,1223,8134,1377,8224,A house or shop with no number
+42,asbury_1905_s42-0303,1378,8135,1460,8348,Street number 114 does not fit the numbers nearby; Number changed on a later look: first read as 1141 1/3
+42,asbury_1905_s42-0304,1854,8137,2048,8252,Low confidence in address: 0.66
+42,asbury_1905_s42-0305,6603,8149,6896,8363,Low confidence in address: 0.66
+42,asbury_1905_s42-0307,4316,8152,4636,8284,"Street number found late, and a neighbor has the same"
+42,asbury_1905_s42-0314,6038,8165,6261,8332,Street number 1027 does not fit the numbers nearby
+42,asbury_1905_s42-0318,5120,8176,5400,8313,Street number 204 does not fit the numbers nearby
+42,asbury_1905_s42-0320,5438,8177,5606,8259,Street number 1035 does not fit the numbers nearby
+42,asbury_1905_s42-0322,1845,8237,2048,8297,Street number 11373 does not fit the numbers nearby; Street number 11373 stands between 1141 and 1137; Street number 11373 is outside the ranges the map's own index gives for this sheet; Low confidence in address: 0.66
+42,asbury_1905_s42-0323,2657,8271,2935,8380,A house or shop with no number
+42,asbury_1905_s42-0325,1952,8289,2047,8355,Low confidence in address: 0.66
+42,asbury_1905_s42-0327,3164,8324,3333,8626,A house or shop with no number
+42,asbury_1905_s42-0329,2126,8352,2308,8437,Street number 109 does not fit the numbers nearby
+42,asbury_1905_s42-0332,1069,8365,1157,8616,A house or shop with no number
+42,asbury_1905_s42-0334,2711,8387,2935,8496,Number read only once; Low confidence in address: 0.60
+42,asbury_1905_s42-0335,6824,8401,7189,8687,A house or shop with no number
+42,asbury_1905_s42-0338,2728,8479,2928,8577,A house or shop with no number
+42,asbury_1905_s42-0339,2216,8487,2380,8634,A house or shop with no number
+42,asbury_1905_s42-0342,7519,8492,7790,8793,A house or shop with no number
+42,asbury_1905_s42-0350,3426,8608,3563,9069,A house or shop with no number
+42,asbury_1905_s42-0353,4550,8622,4722,8821,A house or shop with no number
+42,asbury_1905_s42-0355,2749,8633,2917,8710,A house or shop with no number
+42,asbury_1905_s42-0356,2282,8635,2380,8754,A house or shop with no number
+42,asbury_1905_s42-0357,3113,8641,3384,9039,A house or shop with no number
+42,asbury_1905_s42-0358,733,8648,1049,9096,A house or shop with no number; Low confidence in use: 0.75
+42,asbury_1905_s42-0359,1047,8651,1188,9095,A house or shop with no number
+42,asbury_1905_s42-0364,3576,8680,3736,9083,A house or shop with no number
+42,asbury_1905_s42-0370,5079,8752,5183,9101,A house or shop with no number
+42,asbury_1905_s42-0371,6109,8755,6194,8837,A house or shop with no number; No story count read
+42,asbury_1905_s42-0374,6191,8782,6362,9081,A house or shop with no number
+42,asbury_1905_s42-0376,1533,8789,1647,9049,Street number 1145 stands between 1141 and 1139
+42,asbury_1905_s42-0377,1409,8790,1532,9050,Low confidence in use: 0.72
+42,asbury_1905_s42-0387,1496,8838,1565,9049,A house or shop with no number
+42,asbury_1905_s42-0388,6392,8850,6615,9110,A house or shop with no number
+42,asbury_1905_s42-0393,1268,8870,1379,9129,A house or shop with no number
+42,asbury_1905_s42-0398,7152,8937,7324,9131,A house or shop with no number
+42,asbury_1905_s42-0400,7635,8997,7719,9126,Low confidence in address: 0.55
+42,asbury_1905_s42-0402,7737,9039,7799,9125,"Readings of the stories disagree: 1, nothing, nothing"
+43,asbury_1905_s43-0001,2191,225,2304,478,A house or shop with no number
+43,asbury_1905_s43-0002,1157,314,1264,469,A house or shop with no number
+43,asbury_1905_s43-0003,4043,930,4145,1244,A house or shop with no number
+43,asbury_1905_s43-0004,2014,937,2147,1251,Street number 321 does not fit the numbers nearby; Street number 321 is outside the ranges the map's own index gives for this sheet
+43,asbury_1905_s43-0007,449,944,579,1105,A house or shop with no number
+43,asbury_1905_s43-0008,2773,955,2997,1265,Street number 1500 does not fit the numbers nearby
+43,asbury_1905_s43-0009,4309,966,4413,1131,A house or shop with no number
+43,asbury_1905_s43-0014,1612,996,1740,1237,A house or shop with no number
+43,asbury_1905_s43-0018,2327,1047,2459,1253,A house or shop with no number
+43,asbury_1905_s43-0020,7356,1070,7491,1306,"Street number found late, and a neighbor has the same"
+43,asbury_1905_s43-0021,4691,1079,4776,1297,A house or shop with no number
+43,asbury_1905_s43-0022,2877,1301,3049,1400,A house or shop with no number
+43,asbury_1905_s43-0035,5874,1590,6109,1682,A house or shop with no number
+43,asbury_1905_s43-0043,748,1720,912,1814,A house or shop with no number
+43,asbury_1905_s43-0050,2903,1857,3130,2011,A house or shop with no number
+43,asbury_1905_s43-0059,1527,2076,1729,2204,A house or shop with no number
+43,asbury_1905_s43-0062,1490,2111,1801,2340,A house or shop with no number
+43,asbury_1905_s43-0067,6532,2274,6684,2394,A house or shop with no number
+43,asbury_1905_s43-0068,7557,2276,7687,2354,A house or shop with no number
+43,asbury_1905_s43-0070,845,2369,1071,2482,A house or shop with no number
+43,asbury_1905_s43-0072,802,2494,1101,2625,A house or shop with no number
+43,asbury_1905_s43-0075,7332,2759,7547,2899,A house or shop with no number
+43,asbury_1905_s43-0078,855,2848,1163,3032,A house or shop with no number
+43,asbury_1905_s43-0083,1764,3036,2013,3184,A house or shop with no number
+43,asbury_1905_s43-0084,3210,3053,3420,3176,A house or shop with no number
+43,asbury_1905_s43-0086,3111,3234,3395,3403,A house or shop with no number
+43,asbury_1905_s43-0089,1813,3324,2004,3471,A house or shop with no number
+43,asbury_1905_s43-0092,1046,3468,1273,3606,A house or shop with no number
+43,asbury_1905_s43-0093,3188,3560,3453,3693,A house or shop with no number
+43,asbury_1905_s43-0094,3952,3563,4275,3727,A house or shop with no number
+43,asbury_1905_s43-0095,5883,3638,6131,3762,A house or shop with no number
+43,asbury_1905_s43-0096,2668,3667,2737,3760,No story count read
+43,asbury_1905_s43-0101,4115,3972,4349,4099,A house or shop with no number
+43,asbury_1905_s43-0102,3300,4234,3576,4357,A house or shop with no number
+43,asbury_1905_s43-0103,2632,4247,2753,4452,A house or shop with no number
+43,asbury_1905_s43-0109,1181,4437,1483,4591,Street number 21 does not fit the numbers nearby
+43,asbury_1905_s43-0110,7553,4468,7794,4553,A house or shop with no number
+43,asbury_1905_s43-0113,7459,4585,7651,4676,A house or shop with no number
+43,asbury_1905_s43-0118,732,4903,809,4974,Low confidence in stories: 0.68
+43,asbury_1905_s43-0128,2148,5278,2366,5402,"Street number found late, and a neighbor has the same; Street number 1405 is outside the ranges the map's own index gives for this sheet"
+43,asbury_1905_s43-0129,2106,5317,2156,5408,Street number 1405 is outside the ranges the map's own index gives for this sheet
+43,asbury_1905_s43-0132,1405,5413,1621,5536,A house or shop with no number
+43,asbury_1905_s43-0134,4366,5514,4646,5680,Street number 442 does not fit the numbers nearby; Street number 442 is outside the ranges the map's own index gives for this sheet
+43,asbury_1905_s43-0138,1465,5726,1717,5856,Street number 5 does not fit the numbers nearby; Number read only once; Low confidence in address: 0.60
+43,asbury_1905_s43-0142,2314,6028,2524,6182,A house or shop with no number
+43,asbury_1905_s43-0143,1532,6049,1782,6184,A house or shop with no number
+43,asbury_1905_s43-0144,4987,6303,5089,6543,A house or shop with no number
+43,asbury_1905_s43-0145,5146,6319,5251,6521,A house or shop with no number
+43,asbury_1905_s43-0146,4811,6320,4929,6562,A house or shop with no number
+43,asbury_1905_s43-0150,1867,6765,1976,6917,A house or shop with no number
+43,asbury_1905_s43-0151,3796,7130,3964,7273,A house or shop with no number
+43,asbury_1905_s43-0153,4734,7221,4988,7367,Street number 102 is outside the ranges the map's own index gives for this sheet
+43,asbury_1905_s43-0154,5265,7234,5370,7317,Street number 102 is outside the ranges the map's own index gives for this sheet
+43,asbury_1905_s43-0157,4940,7495,5085,7623,Street number 104 is outside the ranges the map's own index gives for this sheet
+43,asbury_1905_s43-0161,8090,7743,8215,8016,No story count read
+43,asbury_1905_s43-0165,7040,7866,7167,8141,A house or shop with no number
+43,asbury_1905_s43-0166,6774,7898,6902,8179,A house or shop with no number
+43,asbury_1905_s43-0167,6514,7928,6639,8209,A house or shop with no number
+43,asbury_1905_s43-0170,1942,8305,2168,8496,A house or shop with no number
+44,asbury_1905_s44-0005,7303,943,7630,982,No story count read
+44,asbury_1905_s44-0010,7305,983,7479,1218,Low confidence in address: 0.62
+44,asbury_1905_s44-0016,2550,992,2835,1290,Street number 1200 does not fit the numbers nearby
+44,asbury_1905_s44-0022,6638,1002,6804,1351,Number changed on a later look: first read as 114 1/2 and 1114
+44,asbury_1905_s44-0023,4384,1024,4589,1410,A house or shop with no number
+44,asbury_1905_s44-0026,5980,1038,6082,1224,"Street number found late, and a neighbor has the same"
+44,asbury_1905_s44-0027,1836,1080,1965,1316,A house or shop with no number
+44,asbury_1905_s44-0028,4823,1100,4910,1301,"Street number found late, and a neighbor has the same"
+44,asbury_1905_s44-0036,1983,1343,2114,1472,A house or shop with no number
+44,asbury_1905_s44-0046,1853,1461,1918,1667,A house or shop with no number
+44,asbury_1905_s44-0047,2640,1464,2866,1568,Street number 55 does not fit the numbers nearby
+44,asbury_1905_s44-0050,2055,1489,2116,1627,"Readings of the address disagree: 1/2, nothing, nothing"
+44,asbury_1905_s44-0056,6317,1592,6422,1891,Street number 1115 is outside the ranges the map's own index gives for this sheet
+44,asbury_1905_s44-0057,6701,1594,6905,1877,A house or shop with no number
+44,asbury_1905_s44-0058,2719,1599,2867,1726,A house or shop with no number
+44,asbury_1905_s44-0060,3995,1612,4084,1902,Street number 1143 is outside the ranges the map's own index gives for this sheet
+44,asbury_1905_s44-0061,5867,1613,5957,1870,Street number 1117 is outside the ranges the map's own index gives for this sheet
+44,asbury_1905_s44-0062,6496,1620,6629,1887,Street number 1113 is outside the ranges the map's own index gives for this sheet; Low confidence in stories: 0.75
+44,asbury_1905_s44-0063,4491,1628,4575,1903,Street number 1137 is outside the ranges the map's own index gives for this sheet
+44,asbury_1905_s44-0064,3871,1640,3966,1898,Street number 1145 is outside the ranges the map's own index gives for this sheet
+44,asbury_1905_s44-0065,4660,1651,4766,1901,Street number 1135 is outside the ranges the map's own index gives for this sheet
+44,asbury_1905_s44-0066,4156,1658,4256,1914,Street number 1141 is outside the ranges the map's own index gives for this sheet
+44,asbury_1905_s44-0067,5360,1663,5459,1915,Street number 1127 is outside the ranges the map's own index gives for this sheet
+44,asbury_1905_s44-0068,4983,1666,5074,1828,Street number 1131 is outside the ranges the map's own index gives for this sheet
+44,asbury_1905_s44-0069,4323,1667,4408,1903,Street number 1139 is outside the ranges the map's own index gives for this sheet
+44,asbury_1905_s44-0070,5204,1673,5282,1867,Street number 1129 is outside the ranges the map's own index gives for this sheet
+44,asbury_1905_s44-0071,3657,1683,3760,1905,A house or shop with no number
+44,asbury_1905_s44-0072,4835,1690,4949,1899,A house or shop with no number
+44,asbury_1905_s44-0074,5534,1693,5623,1913,Street number 1125 is outside the ranges the map's own index gives for this sheet
+44,asbury_1905_s44-0075,7165,1696,7283,1902,A house or shop with no number
+44,asbury_1905_s44-0076,3251,1705,3368,1899,Street number 1151 is outside the ranges the map's own index gives for this sheet
+44,asbury_1905_s44-0077,6135,1706,6292,1842,A house or shop with no number
+44,asbury_1905_s44-0078,2408,1721,2864,1936,Street number 1149 does not fit the numbers nearby; Street number 1149 is outside the ranges the map's own index gives for this sheet
+44,asbury_1905_s44-0079,2310,1730,2407,1897,Street number 1205 does not fit the numbers nearby; Street number 1205 is outside the ranges the map's own index gives for this sheet
+44,asbury_1905_s44-0080,5662,1765,5730,1881,A house or shop with no number
+44,asbury_1905_s44-0081,1411,1778,1531,1855,A house or shop with no number
+44,asbury_1905_s44-0084,1455,2156,1585,2220,A house or shop with no number
+44,asbury_1905_s44-0085,2262,2209,2491,2431,Street number 1204 does not fit the numbers nearby
+44,asbury_1905_s44-0086,1390,2245,1544,2329,"Street number 5 is odd, its neighbors are not"
+44,asbury_1905_s44-0087,1885,2248,2075,2416,Street number 30 does not fit the numbers nearby
+44,asbury_1905_s44-0088,2501,2253,2895,2439,A house or shop with no number; Low confidence in use: 0.60; Low confidence in stories: 0.77
+44,asbury_1905_s44-0090,7403,2274,7591,2632,A house or shop with no number
+44,asbury_1905_s44-0093,6324,2289,6457,2588,A house or shop with no number
+44,asbury_1905_s44-0094,5063,2298,5167,2556,A house or shop with no number
+44,asbury_1905_s44-0095,4879,2300,4999,2663,"Readings of the address disagree: nothing, 1137, 1132"
+44,asbury_1905_s44-0096,5718,2302,5888,2571,"Street number found late, and a neighbor has the same"
+44,asbury_1905_s44-0099,4412,2307,4499,2558,Number read only once; Low confidence in address: 0.40
+44,asbury_1905_s44-0102,5719,2338,5800,2571,"Street number found late, and a neighbor has the same"
+44,asbury_1905_s44-0118,6813,2769,6963,3161,Street number 1109 is outside the ranges the map's own index gives for this sheet
+44,asbury_1905_s44-0125,5849,2860,5956,3131,Street number 1119 does not fit the numbers nearby; Street number 1119 is outside the ranges the map's own index gives for this sheet
+44,asbury_1905_s44-0126,5012,2864,5168,3156,Street number 1131 is outside the ranges the map's own index gives for this sheet
+44,asbury_1905_s44-0127,7494,2871,7582,3102,Street number 1101 is outside the ranges the map's own index gives for this sheet
+44,asbury_1905_s44-0133,6317,2903,6411,3172,A house or shop with no number
+44,asbury_1905_s44-0134,6005,2910,6104,3128,Street number 12 does not fit the numbers nearby
+44,asbury_1905_s44-0135,6475,2923,6573,3156,Street number 1111 is outside the ranges the map's own index gives for this sheet
+44,asbury_1905_s44-0136,5218,2928,5330,3157,Street number 1125 is outside the ranges the map's own index gives for this sheet
+44,asbury_1905_s44-0137,3295,2933,3527,3035,"Street number found late, and a neighbor has the same"
+44,asbury_1905_s44-0139,7009,2987,7215,3159,A house or shop with no number
+44,asbury_1905_s44-0140,6152,2990,6246,3127,A house or shop with no number
+44,asbury_1905_s44-0142,3398,3072,3609,3162,A house or shop with no number
+44,asbury_1905_s44-0144,7491,3102,7584,3155,Street number 1101 is outside the ranges the map's own index gives for this sheet
+44,asbury_1905_s44-0146,1895,3217,2068,3300,Street number 11 stands between 3 and 9
+44,asbury_1905_s44-0148,1041,3280,1276,3379,A house or shop with no number
+44,asbury_1905_s44-0149,1860,3381,2062,3513,"Readings of the address disagree: 7, nothing, nothing"
+44,asbury_1905_s44-0152,7058,3510,7266,3858,Street number 1100 stands between 1110 and 1102
+44,asbury_1905_s44-0153,7516,3518,7598,3688,A house or shop with no number
+44,asbury_1905_s44-0155,1906,3585,2050,3664,Low confidence in address: 0.66
+44,asbury_1905_s44-0156,6378,3585,6474,3715,A house or shop with no number
+44,asbury_1905_s44-0158,1005,3610,1230,3698,A house or shop with no number
+44,asbury_1905_s44-0160,6161,3614,6307,3890,A house or shop with no number
+44,asbury_1905_s44-0161,5735,3615,5863,3839,A house or shop with no number
+44,asbury_1905_s44-0163,6027,3631,6138,3855,Low confidence in address: 0.77
+44,asbury_1905_s44-0165,2625,3680,2844,3775,A house or shop with no number
+44,asbury_1905_s44-0167,1905,3698,2059,3782,Street number 40 does not fit the numbers nearby
+44,asbury_1905_s44-0169,1321,3747,1575,3835,A house or shop with no number
+44,asbury_1905_s44-0171,1864,3882,2117,3967,Street number 555 does not fit the numbers nearby; Street number 555 is outside the ranges the map's own index gives for this sheet
+44,asbury_1905_s44-0177,7520,4002,7614,4231,"Readings of the address disagree: M 1/2, nothing, nothing"
+44,asbury_1905_s44-0178,7653,4002,7768,4178,No story count read
+44,asbury_1905_s44-0183,7659,4178,7767,4262,No story count read
+44,asbury_1905_s44-0185,1892,4244,2023,4341,Street number 35 does not fit the numbers nearby
+44,asbury_1905_s44-0187,1361,4296,1526,4413,A house or shop with no number
+44,asbury_1905_s44-0196,2547,4482,2780,4626,"Street number found late, and a neighbor has the same"
+44,asbury_1905_s44-0198,5691,4494,5786,4708,A house or shop with no number
+44,asbury_1905_s44-0200,1932,4550,2108,4675,A house or shop with no number
+44,asbury_1905_s44-0208,1935,4755,2075,4850,A house or shop with no number; Low confidence in use: 0.70
+44,asbury_1905_s44-0212,1933,4910,2099,4990,Street number 22 does not fit the numbers nearby
+44,asbury_1905_s44-0215,1933,5032,2032,5149,A house or shop with no number; Low confidence in use: 0.75
+44,asbury_1905_s44-0218,1882,5199,2107,5319,A house or shop with no number
+44,asbury_1905_s44-0220,7922,6468,8051,6572,No story count read
+44,asbury_1905_s44-0221,7983,6868,8184,7176,No story count read
+44,asbury_1905_s44-0223,6135,7115,6263,7390,Street number 562 does not fit the numbers nearby; Street number 562 is outside the ranges the map's own index gives for this sheet
+44,asbury_1905_s44-0224,5609,7141,5751,7455,A house or shop with no number
+44,asbury_1905_s44-0225,7556,7690,7736,7978,No story count read
+44,asbury_1905_s44-0226,7294,7730,7457,8010,Street number 60 does not fit the numbers nearby
+44,asbury_1905_s44-0227,884,7762,1006,7999,"Street number found late, and a neighbor has the same"
+44,asbury_1905_s44-0228,616,7789,743,8085,No story count read
+44,asbury_1905_s44-0229,5949,7858,6094,8155,A house or shop with no number
+44,asbury_1905_s44-0231,5988,8154,6043,8209,A house or shop with no number; Low confidence in use: 0.77
+44,asbury_1905_s44-0232,5758,8182,5921,8274,A house or shop with no number
+44,asbury_1905_s44-0233,5995,8202,6060,8344,A house or shop with no number
+44,asbury_1905_s44-0234,5929,8207,5995,8261,Low confidence in use: 0.72
+44,asbury_1905_s44-0236,5756,8273,5941,8504,A house or shop with no number
+44,asbury_1905_s44-0237,2001,8363,2129,8642,A house or shop with no number
+44,asbury_1905_s44-0240,6144,8403,6281,8550,A house or shop with no number
+44,asbury_1905_s44-0241,1235,8453,1368,8648,A house or shop with no number
+45,asbury_1905_s45-0001,4804,1197,5517,1778,A house or shop with no number
+45,asbury_1905_s45-0003,3801,1805,4203,2175,Number changed on a later look: first read as 1008 and 1006 and 1004-02
+45,asbury_1905_s45-0008,4796,2074,5091,2402,A house or shop with no number
+45,asbury_1905_s45-0014,1496,2297,1532,2402,Low confidence in use: 0.62
+45,asbury_1905_s45-0023,2954,2468,3105,2587,A house or shop with no number; No story count read
+45,asbury_1905_s45-0024,1531,2472,1563,2559,No story count read
+45,asbury_1905_s45-0027,3169,2826,3395,2985,A house or shop with no number
+45,asbury_1905_s45-0029,2539,2883,2771,3174,A house or shop with no number
+45,asbury_1905_s45-0030,3139,2899,3430,3277,A house or shop with no number
+45,asbury_1905_s45-0034,3236,3012,3465,3169,A house or shop with no number
+45,asbury_1905_s45-0035,3270,3078,3562,3266,A house or shop with no number
+45,asbury_1905_s45-0037,2629,3162,2849,3377,A house or shop with no number
+45,asbury_1905_s45-0038,2059,3165,2321,3405,A house or shop with no number
+45,asbury_1905_s45-0043,2578,3405,2828,3597,A house or shop with no number
+45,asbury_1905_s45-0045,3383,3457,3636,3698,A house or shop with no number
+45,asbury_1905_s45-0046,4248,3521,4349,3664,Low confidence in address: 0.62
+45,asbury_1905_s45-0047,3437,3533,3655,3688,A house or shop with no number
+45,asbury_1905_s45-0049,1341,3623,1576,3758,Number changed on a later look: first read as 12
+45,asbury_1905_s45-0052,2887,3725,3051,3889,Number read only once; Low confidence in address: 0.50
+45,asbury_1905_s45-0064,3986,3969,4106,4122,Number changed on a later look: first read as 1012 1/2; Low confidence in address: 0.72
+45,asbury_1905_s45-0066,1954,4038,2111,4150,Number changed on a later look: first read as 21
+45,asbury_1905_s45-0067,3005,4172,3229,4312,A house or shop with no number
+45,asbury_1905_s45-0070,3111,4389,3286,4512,A house or shop with no number
+45,asbury_1905_s45-0078,2549,4772,2793,4934,Number changed on a later look: first read as 12
+45,asbury_1905_s45-0085,1535,5366,1697,5634,"Street number found late, and a neighbor has the same; Also drawn on sheet 44"
+45,asbury_1905_s45-0086,1410,5398,1539,5638,No story count read; Also drawn on sheet 44
+45,asbury_1905_s45-0087,1494,5747,1595,5868,No story count read; Also drawn on sheet 44
+45,asbury_1905_s45-0088,4782,6945,5215,7643,Low confidence in use: 0.66
+45,asbury_1905_s45-0094,3392,7850,3575,8124,A house or shop with no number
+45,asbury_1905_s45-0096,2675,8038,2838,8313,Street number 128 does not fit the numbers nearby; Street number 128 is outside the ranges the map's own index gives for this sheet
+45,asbury_1905_s45-0097,2356,8128,2611,8448,Also drawn on sheet 44
+45,asbury_1905_s45-0098,4204,8371,4399,8719,Number read only once; Low confidence in address: 0.60
+45,asbury_1905_s45-0099,36,8643,91,8712,No story count read
+45,asbury_1905_s45-0100,611,8700,787,8987,Street number 562 does not fit the numbers nearby; Street number 562 is outside the ranges the map's own index gives for this sheet; No story count read; Also drawn on sheet 44
+45,asbury_1905_s45-0102,99,8824,284,9142,No story count read; Also drawn on sheet 44
+45,asbury_1905_s45-0103,2097,9010,2304,9317,Also drawn on sheet 44
+45,asbury_1905_s45-0104,1850,9093,2049,9397,No story count read; Also drawn on sheet 44
+20b,asbury_1905_s20b-0001,772,145,1112,419,Street number 1209 does not fit the numbers nearby; Street number 1209 is outside the ranges the map's own index gives for this sheet
+20b,asbury_1905_s20b-0002,5458,396,5685,588,A house or shop with no number
+20b,asbury_1905_s20b-0003,3614,504,3929,805,Low confidence in stories: 0.77
+20b,asbury_1905_s20b-0011,4416,1264,4718,1589,Street number 1501 does not fit the numbers nearby; Street number 1501 is outside the ranges the map's own index gives for this sheet
+20b,asbury_1905_s20b-0012,7479,1291,7593,1625,A house or shop with no number
+20b,asbury_1905_s20b-0013,7109,1348,7217,1620,A house or shop with no number
+20b,asbury_1905_s20b-0014,6155,1355,6265,1622,A house or shop with no number
+20b,asbury_1905_s20b-0018,6649,2066,6734,2163,A house or shop with no number; No story count read
+20b,asbury_1905_s20b-0019,3761,2075,4100,2217,Street number 1287 does not fit the numbers nearby; Street number 1287 is outside the ranges the map's own index gives for this sheet
+20b,asbury_1905_s20b-0020,6628,2162,6733,2251,A house or shop with no number
+20b,asbury_1905_s20b-0021,5302,2389,5437,2686,Street number 815 stands between 823 and 837; Street number 815 is outside the ranges the map's own index gives for this sheet
+20b,asbury_1905_s20b-0022,4974,2391,5109,2687,Street number 823 stands between 819 and 815; Street number 823 is outside the ranges the map's own index gives for this sheet
+20b,asbury_1905_s20b-0023,6479,2397,6591,2692,Street number 841 is outside the ranges the map's own index gives for this sheet
+20b,asbury_1905_s20b-0024,7795,2405,7906,2696,Street number 859 does not fit the numbers nearby; Street number 859 is outside the ranges the map's own index gives for this sheet
+20b,asbury_1905_s20b-0025,5648,2435,5768,2690,Street number 837 does not fit the numbers nearby; Street number 837 is outside the ranges the map's own index gives for this sheet
+20b,asbury_1905_s20b-0026,7618,2463,7775,2698,Street number 835 does not fit the numbers nearby; Street number 835 is outside the ranges the map's own index gives for this sheet
+20b,asbury_1905_s20b-0027,4606,2473,4761,2685,Street number 819 is outside the ranges the map's own index gives for this sheet
+20b,asbury_1905_s20b-0028,8293,2505,8441,2704,Street number 865 is outside the ranges the map's own index gives for this sheet
+20b,asbury_1905_s20b-0030,5650,3207,5774,3513,Street number 830 is outside the ranges the map's own index gives for this sheet
+20b,asbury_1905_s20b-0031,4321,3211,4446,3495,Street number 814 is outside the ranges the map's own index gives for this sheet
+20b,asbury_1905_s20b-0032,5314,3212,5437,3513,Street number 826 is outside the ranges the map's own index gives for this sheet
+20b,asbury_1905_s20b-0033,7611,3213,7774,3459,Street number 854 is outside the ranges the map's own index gives for this sheet
+20b,asbury_1905_s20b-0034,7184,3214,7285,3517,Street number 848 is outside the ranges the map's own index gives for this sheet
+20b,asbury_1905_s20b-0035,4614,3215,4772,3487,Street number 818 is outside the ranges the map's own index gives for this sheet
+20b,asbury_1905_s20b-0036,6984,3218,7102,3454,Street number 846 is outside the ranges the map's own index gives for this sheet
+20b,asbury_1905_s20b-0037,4941,3249,5106,3393,Street number 822 is outside the ranges the map's own index gives for this sheet
+20b,asbury_1905_s20b-0038,8156,3250,8273,3425,Street number 860 is outside the ranges the map's own index gives for this sheet
+33b,asbury_1905_s33b-0001,1835,1016,2022,1201,A house or shop with no number; No story count read
+33b,asbury_1905_s33b-0005,2605,1364,2841,1675,A house or shop with no number
+33b,asbury_1905_s33b-0007,1714,1591,2253,1958,A house or shop with no number; Low confidence in use: 0.72
+33b,asbury_1905_s33b-0008,1808,1699,1937,1866,No story count read
+33b,asbury_1905_s33b-0009,1668,1776,1716,1824,No story count read
+33b,asbury_1905_s33b-0010,1640,1852,1762,2004,A house or shop with no number
+39b,asbury_1905_s39b-0001,6058,2749,6715,3028,A house or shop with no number

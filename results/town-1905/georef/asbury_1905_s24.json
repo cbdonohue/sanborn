@@ -1,0 +1,36 @@
+{
+ "sheet": "asbury_1905_s24.tif",
+ "crs": "EPSG:4326",
+ "model": "affine",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   1.4549054568703854e-07,
+   5.19681190527023e-07,
+   -74.00562963302599
+  ],
+  [
+   4.0105799892299815e-07,
+   -1.1231909273286125e-07,
+   40.21666638156716
+  ]
+ ],
+ "start": "mapsnap",
+ "px_per_ft": [
+  6.591,
+  6.636
+ ],
+ "bearing_of_right_deg": 15.54,
+ "streets": {
+  "Asbury Avenue": 35,
+  "Bergh Street": 16,
+  "Cookman Avenue": 14,
+  "Kingsley Street": 17
+ },
+ "rms_ft": 1.06,
+ "check_against_todays_buildings": {
+  "places": 22,
+  "median_ft": 9.0,
+  "p80_ft": 13.1
+ }
+}

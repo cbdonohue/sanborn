@@ -1,0 +1,35 @@
+{
+ "sheet": "asbury_1905_s28.tif",
+ "crs": "EPSG:4326",
+ "model": "affine",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   1.480053318341334e-07,
+   5.206828850642381e-07,
+   -74.00955565986013
+  ],
+  [
+   3.97745306322297e-07,
+   -1.1244387255440888e-07,
+   40.22795799888647
+  ]
+ ],
+ "start": "mapsnap",
+ "px_per_ft": [
+  6.615,
+  6.642
+ ],
+ "bearing_of_right_deg": 15.92,
+ "streets": {
+  "6th Avenue": 50,
+  "7th Avenue": 50,
+  "8th Avenue": 30,
+  "Bond Street": 14,
+  "Emory Street": 32,
+  "Grand Avenue": 17,
+  "Main Street": 20
+ },
+ "rms_ft": 1.8,
+ "check_against_todays_buildings": null
+}

@@ -1,0 +1,32 @@
+{
+ "sheet": "asbury_1905_s38.tif",
+ "crs": "EPSG:4326",
+ "model": "affine",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   1.372577832981413e-07,
+   5.167521247577259e-07,
+   -74.02049252320677
+  ],
+  [
+   4.0042176839584257e-07,
+   -1.1007154028169646e-07,
+   40.225693159429845
+  ]
+ ],
+ "start": "mapsnap",
+ "px_per_ft": [
+  6.602,
+  6.706
+ ],
+ "bearing_of_right_deg": 14.72,
+ "streets": {
+  "4th Avenue": 44,
+  "5th Avenue": 49,
+  "Comstock Street": 35,
+  "Pine Street": 49
+ },
+ "rms_ft": 0.99,
+ "check_against_todays_buildings": null
+}

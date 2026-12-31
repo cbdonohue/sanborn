@@ -1,0 +1,34 @@
+{
+ "sheet": "asbury_1905_s45.tif",
+ "crs": "EPSG:4326",
+ "model": "similarity",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   5.17976770629452e-07,
+   -1.4663660616377386e-07,
+   -74.01848604308611
+  ],
+  [
+   -1.124033301342357e-07,
+   -3.970517013049735e-07,
+   40.21585981343666
+  ]
+ ],
+ "start": "street corners and lots shared with sheet 44, picked on the scans by Claude",
+ "px_per_ft": [
+  6.652,
+  6.652
+ ],
+ "bearing_of_right_deg": 105.81,
+ "streets": {
+  "Embury Avenue": 41,
+  "Heck Avenue": 41
+ },
+ "rms_ft": 2.7,
+ "check_against_todays_buildings": {
+  "places": 37,
+  "median_ft": 14.3,
+  "p80_ft": 18.7
+ }
+}

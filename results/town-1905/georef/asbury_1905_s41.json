@@ -1,0 +1,38 @@
+{
+ "sheet": "asbury_1905_s41.tif",
+ "crs": "EPSG:4326",
+ "model": "affine",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   5.354138191117974e-07,
+   -5.425223799692163e-08,
+   -74.02457869045527
+  ],
+  [
+   -3.8451654584717995e-08,
+   -3.985615975633445e-07,
+   40.21944395525279
+  ]
+ ],
+ "start": "mapsnap",
+ "px_per_ft": [
+  6.653,
+  6.857
+ ],
+ "bearing_of_right_deg": 95.35,
+ "streets": {
+  "Atkins Avenue": 42,
+  "Bangs Avenue": 29,
+  "Borden Avenue": 51,
+  "Dewitt Avenue": 47,
+  "Elizabeth Avenue": 25,
+  "Mattison Avenue": 27
+ },
+ "rms_ft": 1.14,
+ "check_against_todays_buildings": {
+  "places": 49,
+  "median_ft": 20.8,
+  "p80_ft": 24.0
+ }
+}

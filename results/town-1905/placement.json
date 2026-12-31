@@ -1,0 +1,627 @@
+{
+ "key": "8e6fe1168c413937",
+ "sheets": {
+  "20b": {
+   "problems": [
+    "mapsnap could not place it"
+   ]
+  },
+  "33b": {
+   "problems": [
+    "mapsnap could not place it"
+   ]
+  },
+  "39b": {
+   "problems": [
+    "mapsnap could not place it"
+   ]
+  },
+  "20": {
+   "streets": {
+    "2nd Avenue": 32,
+    "3rd Avenue": 32,
+    "Bond Street": 45,
+    "Emory Street": 47,
+    "Main Street": 40
+   },
+   "names_in_place": [
+    "1st Avenue",
+    "4th Avenue"
+   ],
+   "samples": 196,
+   "rms_ft": 1.82,
+   "px_per_ft": [
+    6.587,
+    6.648
+   ],
+   "bearing": 15.38,
+   "problems": [],
+   "model": "affine",
+   "moved": false
+  },
+  "21": {
+   "streets": {
+    "Bangs Avenue": 47,
+    "Bond Street": 36,
+    "Cookman Avenue": 42,
+    "Emory Street": 23,
+    "Lake Avenue": 13,
+    "Main Street": 23,
+    "Mattison Avenue": 32,
+    "Summerfield Avenue": 60
+   },
+   "names_in_place": [
+    "Delaware Avenue",
+    "Grand Avenue"
+   ],
+   "samples": 276,
+   "rms_ft": 2.56,
+   "px_per_ft": [
+    6.582,
+    6.633
+   ],
+   "bearing": 15.34,
+   "problems": [],
+   "model": "affine",
+   "moved": false
+  },
+  "22": {
+   "streets": {
+    "Asbury Avenue": 56,
+    "Bond Street": 41,
+    "Emory Street": 50,
+    "Grand Avenue": 41,
+    "Main Street": 24,
+    "Monroe Avenue": 66,
+    "Sewall Avenue": 53
+   },
+   "names_in_place": [
+    "1st Avenue",
+    "Summerfield Avenue"
+   ],
+   "samples": 331,
+   "rms_ft": 2.1,
+   "px_per_ft": [
+    6.627,
+    6.674
+   ],
+   "bearing": 15.17,
+   "problems": [],
+   "model": "affine",
+   "moved": false
+  },
+  "23": {
+   "streets": {
+    "Asbury Avenue": 12,
+    "Cookman Avenue": 25,
+    "Grand Avenue": 33,
+    "Heck Street": 18,
+    "Monroe Avenue": 15,
+    "Sewall Avenue": 18
+   },
+   "names_in_place": [
+    "1st Avenue",
+    "Bergh Street",
+    "Central Avenue"
+   ],
+   "samples": 121,
+   "rms_ft": 1.45,
+   "px_per_ft": [
+    6.603,
+    6.652
+   ],
+   "bearing": 105.59,
+   "problems": [],
+   "model": "affine",
+   "moved": false
+  },
+  "24": {
+   "streets": {
+    "Asbury Avenue": 35,
+    "Bergh Street": 16,
+    "Cookman Avenue": 14,
+    "Kingsley Street": 17
+   },
+   "names_in_place": [
+    "Beach Avenue",
+    "Lake Avenue",
+    "Spray Avenue"
+   ],
+   "samples": 82,
+   "rms_ft": 1.06,
+   "px_per_ft": [
+    6.591,
+    6.636
+   ],
+   "bearing": 15.54,
+   "problems": [],
+   "model": "affine",
+   "moved": false
+  },
+  "25": {
+   "streets": {
+    "2nd Avenue": 53,
+    "3rd Avenue": 49,
+    "Emory Street": 31,
+    "Grand Avenue": 43,
+    "Heck Street": 50
+   },
+   "names_in_place": [
+    "1st Avenue",
+    "4th Avenue",
+    "Bergh Street"
+   ],
+   "samples": 226,
+   "rms_ft": 1.08,
+   "px_per_ft": [
+    6.653,
+    6.667
+   ],
+   "bearing": 15.1,
+   "problems": [],
+   "model": "affine",
+   "moved": false
+  },
+  "26": {
+   "streets": {
+    "Kingsley Street": 37
+   },
+   "names_in_place": [
+    "1st Avenue",
+    "2nd Avenue",
+    "3rd Avenue",
+    "4th Avenue",
+    "Bergh Street",
+    "Ocean Avenue"
+   ],
+   "samples": 37,
+   "rms_ft": 0.83,
+   "px_per_ft": [
+    6.652,
+    6.652
+   ],
+   "bearing": 15.21,
+   "problems": [],
+   "model": "similarity",
+   "moved": false
+  },
+  "27": {
+   "streets": {
+    "5th Avenue": 41,
+    "Bond Street": 46,
+    "Emory Street": 29,
+    "Grand Avenue": 17,
+    "Main Street": 33,
+    "Sunset Avenue": 29
+   },
+   "names_in_place": [
+    "4th Avenue",
+    "6th Avenue"
+   ],
+   "samples": 195,
+   "rms_ft": 1.21,
+   "px_per_ft": [
+    6.613,
+    6.634
+   ],
+   "bearing": 15.67,
+   "problems": [],
+   "model": "affine",
+   "moved": false
+  },
+  "28": {
+   "streets": {
+    "6th Avenue": 50,
+    "7th Avenue": 50,
+    "8th Avenue": 30,
+    "Bond Street": 14,
+    "Emory Street": 32,
+    "Grand Avenue": 17,
+    "Main Street": 20
+   },
+   "names_in_place": [],
+   "samples": 213,
+   "rms_ft": 1.8,
+   "px_per_ft": [
+    6.615,
+    6.642
+   ],
+   "bearing": 15.92,
+   "problems": [],
+   "model": "affine",
+   "moved": false
+  },
+  "29": {
+   "streets": {
+    "4th Avenue": 41,
+    "5th Avenue": 50,
+    "6th Avenue": 47,
+    "Bergh Street": 22,
+    "Grand Avenue": 20,
+    "Heck Street": 14,
+    "Park Avenue": 18,
+    "Sunset Avenue": 15,
+    "Webb Street": 36
+   },
+   "names_in_place": [],
+   "samples": 263,
+   "rms_ft": 2.55,
+   "px_per_ft": [
+    6.639,
+    6.703
+   ],
+   "bearing": 105.15,
+   "problems": [],
+   "model": "affine",
+   "moved": false
+  },
+  "30": {
+   "streets": {
+    "4th Avenue": 66,
+    "6th Avenue": 20,
+    "Kingsley Street": 43
+   },
+   "names_in_place": [
+    "5th Avenue",
+    "Webb Street"
+   ],
+   "samples": 129,
+   "rms_ft": 1.83,
+   "px_per_ft": [
+    6.649,
+    6.649
+   ],
+   "bearing": 105.17,
+   "problems": [],
+   "model": "similarity",
+   "moved": false
+  },
+  "31": {
+   "streets": {
+    "6th Avenue": 44,
+    "7th Avenue": 40,
+    "8th Avenue": 51,
+    "Deal Lake Drive": 42,
+    "Grand Avenue": 35,
+    "Park Avenue": 50,
+    "Webb Street": 51
+   },
+   "names_in_place": [],
+   "samples": 313,
+   "rms_ft": 1.76,
+   "px_per_ft": [
+    6.625,
+    6.697
+   ],
+   "bearing": 105.4,
+   "problems": [],
+   "model": "affine",
+   "moved": false
+  },
+  "32": {
+   "streets": {
+    "8th Avenue": 11,
+    "Deal Lake Drive": 19,
+    "Kingsley Street": 46,
+    "Webb Street": 50
+   },
+   "names_in_place": [
+    "6th Avenue",
+    "7th Avenue"
+   ],
+   "samples": 126,
+   "rms_ft": 1.64,
+   "px_per_ft": [
+    6.653,
+    6.69
+   ],
+   "bearing": 105.66,
+   "problems": [],
+   "model": "affine",
+   "moved": false
+  },
+  "33": {
+   "streets": {
+    "Bangs Avenue": 23,
+    "Cookman Avenue": 18,
+    "Langford Street": 44,
+    "Mattison Avenue": 40,
+    "Prospect Avenue": 43
+   },
+   "names_in_place": [
+    "Comstock Street"
+   ],
+   "samples": 168,
+   "rms_ft": 2.29,
+   "px_per_ft": [
+    6.414,
+    6.629
+   ],
+   "bearing": 16.03,
+   "problems": [],
+   "model": "affine",
+   "moved": false
+  },
+  "34": {
+   "streets": {
+    "Asbury Avenue": 59,
+    "Bangs Avenue": 24,
+    "Comstock Street": 46,
+    "Langford Street": 46,
+    "Main Street": 10,
+    "Monroe Avenue": 56,
+    "Sewall Avenue": 52,
+    "Summerfield Avenue": 58
+   },
+   "names_in_place": [],
+   "samples": 351,
+   "rms_ft": 1.55,
+   "px_per_ft": [
+    6.666,
+    6.683
+   ],
+   "bearing": 15.33,
+   "problems": [],
+   "model": "affine",
+   "moved": false
+  },
+  "35": {
+   "streets": {
+    "1st Avenue": 46,
+    "2nd Avenue": 11,
+    "Langford Street": 39,
+    "Main Street": 48,
+    "Second Avenue": 41
+   },
+   "names_in_place": [
+    "3rd Avenue",
+    "Asbury Avenue",
+    "Comstock Street"
+   ],
+   "samples": 185,
+   "rms_ft": 0.87,
+   "px_per_ft": [
+    6.622,
+    6.639
+   ],
+   "bearing": 15.59,
+   "problems": [],
+   "model": "affine",
+   "moved": false
+  },
+  "36": {
+   "streets": {
+    "4th Avenue": 46,
+    "5th Avenue": 44,
+    "Langford Street": 52,
+    "Main Street": 29,
+    "Memorial Drive": 32
+   },
+   "names_in_place": [
+    "Comstock Street"
+   ],
+   "samples": 203,
+   "rms_ft": 2.35,
+   "px_per_ft": [
+    6.635,
+    6.658
+   ],
+   "bearing": 15.62,
+   "problems": [],
+   "model": "affine",
+   "moved": false
+  },
+  "37": {
+   "streets": {
+    "1st Avenue": 58,
+    "Central Avenue": 15,
+    "Comstock Street": 29,
+    "Pine Street": 46,
+    "Second Avenue": 25
+   },
+   "names_in_place": [
+    "3rd Avenue",
+    "Asbury Avenue",
+    "New Street"
+   ],
+   "samples": 173,
+   "rms_ft": 0.8,
+   "px_per_ft": [
+    6.607,
+    6.672
+   ],
+   "bearing": 15.24,
+   "problems": [],
+   "model": "affine",
+   "moved": false
+  },
+  "38": {
+   "streets": {
+    "4th Avenue": 44,
+    "5th Avenue": 49,
+    "Comstock Street": 35,
+    "Pine Street": 49
+   },
+   "names_in_place": [],
+   "samples": 177,
+   "rms_ft": 0.99,
+   "px_per_ft": [
+    6.602,
+    6.706
+   ],
+   "bearing": 14.72,
+   "problems": [],
+   "model": "affine",
+   "moved": false
+  },
+  "39": {
+   "streets": {
+    "6th Avenue": 11,
+    "7th Avenue": 11,
+    "Main Street": 35,
+    "Memorial Drive": 16,
+    "Sunset Avenue": 26
+   },
+   "names_in_place": [
+    "Comstock Street",
+    "Steiner Place"
+   ],
+   "samples": 99,
+   "rms_ft": 0.83,
+   "px_per_ft": [
+    6.602,
+    6.733
+   ],
+   "bearing": 15.54,
+   "problems": [],
+   "model": "affine",
+   "moved": false
+  },
+  "40": {
+   "streets": {
+    "Bangs Avenue": 10,
+    "Church Street": 27,
+    "Prospect Avenue": 64,
+    "Sewall Avenue": 26,
+    "Summerfield Avenue": 43,
+    "Washington Avenue": 20
+   },
+   "names_in_place": [
+    "Asbury Avenue",
+    "Central Avenue",
+    "Comstock Street",
+    "Pine Street"
+   ],
+   "samples": 190,
+   "rms_ft": 1.59,
+   "px_per_ft": [
+    6.599,
+    6.685
+   ],
+   "bearing": 15.26,
+   "problems": [],
+   "model": "affine",
+   "moved": false
+  },
+  "41": {
+   "streets": {
+    "Atkins Avenue": 42,
+    "Bangs Avenue": 29,
+    "Borden Avenue": 51,
+    "Dewitt Avenue": 47,
+    "Elizabeth Avenue": 25,
+    "Mattison Avenue": 27
+   },
+   "names_in_place": [
+    "Ridge Avenue",
+    "Summerfield Avenue"
+   ],
+   "samples": 221,
+   "rms_ft": 1.14,
+   "px_per_ft": [
+    6.653,
+    6.857
+   ],
+   "bearing": 95.35,
+   "problems": [],
+   "model": "affine",
+   "moved": false
+  },
+  "42": {
+   "streets": {
+    "Atkins Avenue": 47,
+    "Bangs Avenue": 21,
+    "Monmouth Avenue": 13,
+    "Prospect Avenue": 16,
+    "Springwood Avenue": 47,
+    "Union Avenue": 22
+   },
+   "names_in_place": [
+    "Comstock Street",
+    "Langford Street",
+    "Mattison Avenue"
+   ],
+   "samples": 166,
+   "rms_ft": 2.21,
+   "px_per_ft": [
+    6.649,
+    6.712
+   ],
+   "bearing": 95.2,
+   "problems": [],
+   "model": "affine",
+   "moved": false
+  },
+  "43": {
+   "streets": {
+    "Borden Avenue": 45,
+    "Dewitt Avenue": 40,
+    "Embury Avenue": 24,
+    "Heck Avenue": 32,
+    "Ivy Place": 14,
+    "Myrtle Avenue": 52,
+    "Ridge Avenue": 42,
+    "Springwood Avenue": 44,
+    "West Lake Avenue": 10
+   },
+   "names_in_place": [
+    "1st Street"
+   ],
+   "samples": 303,
+   "rms_ft": 1.61,
+   "px_per_ft": [
+    6.611,
+    6.66
+   ],
+   "bearing": 95.29,
+   "problems": [],
+   "model": "affine",
+   "moved": false
+  },
+  "44": {
+   "streets": {
+    "Adams Street": 40,
+    "Atkins Avenue": 63,
+    "Avenue A": 30,
+    "Embury Avenue": 57,
+    "Heck Avenue": 52
+   },
+   "names_in_place": [
+    "Springwood Avenue",
+    "Sylvan Avenue",
+    "Union Avenue"
+   ],
+   "samples": 242,
+   "rms_ft": 1.54,
+   "px_per_ft": [
+    6.616,
+    6.699
+   ],
+   "bearing": 95.65,
+   "problems": [],
+   "model": "affine",
+   "moved": false
+  },
+  "45": {
+   "streets": {
+    "Embury Avenue": 41,
+    "Heck Avenue": 41
+   },
+   "names_in_place": [
+    "Prospect Avenue",
+    "Springwood Avenue",
+    "Sylvan Avenue"
+   ],
+   "samples": 82,
+   "rms_ft": 2.7,
+   "px_per_ft": [
+    6.652,
+    6.652
+   ],
+   "bearing": 105.81,
+   "problems": [],
+   "model": "similarity",
+   "moved": false
+  }
+ }
+}

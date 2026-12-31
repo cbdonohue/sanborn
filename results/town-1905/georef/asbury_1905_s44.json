@@ -1,0 +1,37 @@
+{
+ "sheet": "asbury_1905_s44.tif",
+ "crs": "EPSG:4326",
+ "model": "affine",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   5.383313287543671e-07,
+   -4.968976602516971e-08,
+   -74.02240387750773
+  ],
+  [
+   -4.079349006038429e-08,
+   -4.0826878963725824e-07,
+   40.215495638991285
+  ]
+ ],
+ "start": "mapsnap",
+ "px_per_ft": [
+  6.616,
+  6.699
+ ],
+ "bearing_of_right_deg": 95.65,
+ "streets": {
+  "Adams Street": 40,
+  "Atkins Avenue": 63,
+  "Avenue A": 30,
+  "Embury Avenue": 57,
+  "Heck Avenue": 52
+ },
+ "rms_ft": 1.54,
+ "check_against_todays_buildings": {
+  "places": 66,
+  "median_ft": 16.6,
+  "p80_ft": 22.0
+ }
+}

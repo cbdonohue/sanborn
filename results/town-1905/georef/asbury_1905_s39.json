@@ -1,0 +1,37 @@
+{
+ "sheet": "asbury_1905_s39.tif",
+ "crs": "EPSG:4326",
+ "model": "affine",
+ "streets_from": "OpenStreetMap contributors, ODbL",
+ "px_to_lonlat": [
+  [
+   1.452637401651124e-07,
+   5.131878709222762e-07,
+   -74.01446452721358
+  ],
+  [
+   4.00480110653196e-07,
+   -1.0742950291553133e-07,
+   40.22778602977748
+  ]
+ ],
+ "start": "mapsnap",
+ "px_per_ft": [
+  6.602,
+  6.733
+ ],
+ "bearing_of_right_deg": 15.54,
+ "streets": {
+  "6th Avenue": 11,
+  "7th Avenue": 11,
+  "Main Street": 35,
+  "Memorial Drive": 16,
+  "Sunset Avenue": 26
+ },
+ "rms_ft": 0.83,
+ "check_against_todays_buildings": {
+  "places": 20,
+  "median_ft": 18.4,
+  "p80_ft": 23.7
+ }
+}
