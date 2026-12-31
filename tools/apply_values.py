@@ -23,7 +23,8 @@ def fix(p, field, value):
         p[f"{field}_machine"], p[f"{field}_model"] = p.get(field), BY
     if field == "address" and p.get("lot"):
         p["address_machine"], p["lot"], p["lot_confidence"] = f"lot {p['lot']}", None, None
-    p[field], p[f"{field}_confidence"] = value or None, None
+    p[field] = (float(value) if field == "stories" else value) if value else None
+    p[f"{field}_confidence"] = None
     p["review"], p["to_check"] = "checked", None
 
 

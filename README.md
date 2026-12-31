@@ -84,7 +84,7 @@ http://localhost:8000/walk-1890/site/.
 - `results/town-1905/`: the 1905 map of the same town, 26 sheets and three small corner maps, read on
   2026-12-31 for $49.51. Start with `report.md`. 4,501 outlines are on the map; the waterworks (33b) is not.
   Claude compared sheet 21 and about 200 other buildings with the scans; the rest is as the model read it.
-  `asbury_1905_*.geojson` hold the six corrections in `data/checks/asbury_1905.csv`.
+  `asbury_1905_*.geojson` hold the corrections in `data/checks/asbury_1905.csv`.
 - `results/model-test-s35.md`: how three models compared on sheet 35. `tools/compare_models.py` ran it.
 - `results/asbury_1890_s35_read.json`: the model's first answer for sheet 35, without corrections.
 
