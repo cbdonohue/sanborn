@@ -1,5 +1,5 @@
-/* Raises the town from town.json, 21 sheets of it. Footprints, porches, storeys, brick or frame, shop words,
-   street lines, shoreline and hydrants come from the 1890 sheets. Everything else is made up here. */
+/* Raises a town from town.json (1890, 21 sheets) or 1905-town.json (28 sheets). Footprints, porches, storeys, brick or frame, shop words,
+   street lines, shoreline, boardwalk and hydrants come from the sheets of that year. Everything else is made up here. */
 const Town = (() => {
   const C = h => new THREE.Color(h), Y0 = .13, { rnd } = Art;
   const lerp = (a, b, t) => a + (b - a) * t, pick = (a, r) => a[Math.floor(r * a.length) % a.length];
@@ -76,15 +76,18 @@ const Town = (() => {
   const isInn = /house$|^the |villa$|kensington|berwin|elberon|normandie|albemarle/i;
   const isShop = /store|drug|gro|meat|barber|shoe|b\. & s|bak|office|bank|print|paint|hardware|cigar|candy|restaurant|millin|milly|tin ware|insur|music|clo\.|d\.g|d\. g|repos|tailor|stoves|feed|hall|p\.o|laundry|piano|butter|fish|furniture|photo|confec|ice cream|bill'ds|b\. & s/i;
 
-  async function build(T, scene, small, tick) {
+  const tex = {}, once = (k, f) => tex[k] || (tex[k] = f());     // the painted textures are shared by both years
+  async function build(T, scene, small, tick, home) {
+    const Y5 = T.year === 1905, PRE = T.pre || '';
     const bs = T.buildings, cell = 12, grid = new Map(), key = (x, z) => Math.floor(x / cell) + ',' + Math.floor(z / cell);
     const signsOf = bs.map(() => []); T.signs.forEach(s => { if (bs[s.b].id === '35-0009' && s.n) s.t = 'DRY GOODS · H. STEINBACH'; signsOf[s.b].push(s); });
     bs.forEach((b, i) => {
-      b.i = i; const s = b.s, u = b.u || '', h = hash(b.id); b.h1 = h; b.signs = signsOf[i];
+      b.i = i; b.sh = b.id.split('-').at(-2); const s = b.s, u = b.u || '', h = hash(b.id); b.h1 = h; b.signs = signsOf[i];
       let A = 0; b.r.forEach((p, k) => { const q = b.r[(k + 1) % b.r.length]; A += p[0] * q[1] - q[0] * p[1]; }); b.area = Math.abs(A) / 2;
       const front = Math.min(99, ...b.e.filter(e => e >= 0));
       b.front = front;
-      b.kind = /church/.test(u) ? 'church' : /school/.test(u) ? 'school' : /hotel/.test(u) || /hotel/i.test(b.n || '') || (isInn.test(b.n || '') && b.area > 210 && !/stable|livery|hall/.test(u)) ? 'hotel' : /opera|^stage$/.test(u) && !b.signs.length && !/opera/.test(u) ? 'hall'
+      b.kind = /church/.test(u) ? 'church' : /school/.test(u) ? 'school' : /hotel/.test(u) || /hotel/i.test(b.n || '') || (isInn.test(b.n || '') && b.area > 210 && !/stable|livery|hall/.test(u) && !(Y5 && /store$|merry|school|church/.test(u))) ? 'hotel' : /opera|^stage$/.test(u) && !b.signs.length && !/opera/.test(u) ? 'hall'
+        : b.t ? 'barn' : Y5 && b.area < 600 && !/\bco\.?$|press|block|palace/i.test(b.n || '') && /^the | ho\.$|house$|cottage|villa$|inn$/i.test(b.n || '') && !isShop.test(u) ? 'house' : Y5 && /casino|auditorium|arcade|pavilion|merry|toboggan|flood|elec\.|power|works$|coal/i.test((b.n || '') + u) ? 'hall' : Y5 && b.m === 'brick' && /dwelling/.test(u) ? 'house'
         : b.signs.length || (isShop.test(u) && front < 5) || (b.m === 'brick' && front < 3 && b.area > 40) ? 'shop' : /fire|hook/.test(u) ? 'shop' : /dwelling|house$|^d\.?$|^d[.;]/.test(u) && !/(ice|coal|hot|wood|tool|lime|car|ware|w\.|power) house/.test(u) || /cottage|dell|utica|freehold/i.test(b.n || '') ? 'house'
           : isBarn.test(u) || b.area < 46 || front > 30 ? 'barn' : b.m === 'brick' ? 'hall' : b.area > 230 ? 'hall' : 'house';
       if (b.id === '36-0209') b.kind = 'hall';
@@ -101,12 +104,12 @@ const Town = (() => {
     });
     const find = (x, z, skip, whole) => { for (const b of grid.get(key(x, z)) || []) if (b !== skip && inside(whole && b.f || b.r, x, z)) return b; return null; };
 
-    const X = { clap: Art.clap(), batten: Art.batten(), brick: Art.brick(), stone: Art.stone(), shingle: Art.shingle(), tin: Art.tin(), win: Art.windows(), shop: Art.shops(), stripe: Art.stripes(), fence: Art.fence(), rail: Art.rail(), lace: Art.lace() };
+    const X = once('X', () => ({ clap: Art.clap(), batten: Art.batten(), brick: Art.brick(), stone: Art.stone(), shingle: Art.shingle(), tin: Art.tin(), win: Art.windows(), shop: Art.shops(), stripe: Art.stripes(), fence: Art.fence(), rail: Art.rail(), lace: Art.lace() }));
     const M = {}; for (const k in X) M[k] = new THREE.MeshLambertMaterial({ map: X[k], vertexColors: true });
     M.trim = new THREE.MeshLambertMaterial({ vertexColors: true });
     for (const k of ['fence', 'rail', 'lace']) { M[k].alphaTest = .5; M[k].side = THREE.DoubleSide; }
     M.stripe.side = M.shingle.side = THREE.DoubleSide;
-    const town = new THREE.Group(), maps = new THREE.Group(); scene.add(town, maps);
+    const town = new THREE.Group(), maps = new THREE.Group(); town.visible = maps.visible = false; scene.add(town, maps);
     let bk = {}; const B = k => bk[k] || (bk[k] = new Bucket());
     const flush = g => { for (const k in bk) { const m = bk[k].mesh(M[k] || SM[k]); m.name = k; if (k === 'win' || k === 'shop' || k.startsWith('sign')) m.castShadow = false; g.add(m); } bk = {}; };
     await Promise.all(['400 20px "Alfa Slab One"', '900 20px "Playfair Display SC"', '400 20px Rye', '700 20px Oswald', '400 20px "Abril Fatface"'].map(f => document.fonts.load(f).catch(() => 0)));
@@ -206,9 +209,9 @@ const Town = (() => {
     /* ---- one building ---- */
     function raise(b) {
       const h = b.h1, h2 = hash(b.id + 'x'), shop = b.kind === 'shop', barn = b.kind === 'barn', stone = b.id === '35-0258', brick = b.m === 'brick';
-      const mat = stone ? 'stone' : brick ? 'brick' : barn ? 'batten' : 'clap';
-      const col = stone ? C('#fff') : brick ? C(pick(BRICK, h)) : barn ? C(pick(['#8a5546', '#8f7f68', '#9a9184', '#b7a88c', '#7d6a55', '#c9bda4'], h)) : b.kind === 'church' || b.kind === 'school' ? C('#f1ead8') : C(pick(shop || b.kind === 'hall' ? SHOPC : HOUSE, h));
-      const trim = brick ? C(pick(['#d9ccb0', '#5b2f27', '#c9b995'], h2)) : barn ? C('#e4dac4') : C(pick(TRIM, h2)), roofC = C(pick(ROOF, h2 * 7 % 1)), shutter = b.kind === 'house' && h2 > .55 ? C(pick(['#4c5f4a', '#35514f', '#6b3a2f'], h)) : null;
+      const mat = b.t ? 'trim' : stone ? 'stone' : brick ? 'brick' : barn ? 'batten' : 'clap';
+      const col = b.t ? C('#efe8d6') : stone ? C('#fff') : brick ? C(pick(BRICK, h)) : barn ? C(pick(['#8a5546', '#8f7f68', '#9a9184', '#b7a88c', '#7d6a55', '#c9bda4'], h)) : b.kind === 'church' || b.kind === 'school' ? C('#f1ead8') : C(pick(shop || b.kind === 'hall' ? SHOPC : HOUSE, h));
+      const trim = brick ? C(pick(['#d9ccb0', '#5b2f27', '#c9b995'], h2)) : barn ? C('#e4dac4') : C(pick(TRIM, h2)), roofC = b.t ? C('#ffffff') : C(pick(ROOF, h2 * 7 % 1)), shutter = b.kind === 'house' && h2 > .55 ? C(pick(['#4c5f4a', '#35514f', '#6b3a2f'], h)) : null;
       const H = b.H, para = b.pitch || FRENCH.has(b.id) ? 0 : shop ? .55 : .4, full = Math.max(1, Math.floor(b.st)), n = b.r.length;
       let door = -1; if (!shop) { let bl = 0; b.e.forEach((e, i) => { const L = Math.hypot(b.r[i][0] - b.r[(i + 1) % n][0], b.r[i][1] - b.r[(i + 1) % n][1]); const v = (e >= 0 ? 100 : 0) + L; if (L > 1.7 && v > bl) { bl = v; door = i; } }); }
       b.r.forEach((a, i) => {
@@ -223,7 +226,7 @@ const Town = (() => {
           else { const lots = b.signs.length && F.L > 5 ? 0 : Math.max(1, Math.round(F.L / 6)); for (let k = 0; k < lots; k++) shopfront(b, F, k * F.L / lots, (k + 1) * F.L / lots, null, b.p, trim, i + '.' + k); b['bare' + i] = !lots; }
         } else if (!shop || stone) b.signs.filter(x => x.e === i && x.t).forEach(x => { const small_ = b.kind === 'house', w = Math.min(F.L - .4, Math.max(small_ ? 2 : 3, x.t.length * (small_ ? .24 : .42))), bh = small_ ? .42 : .75, u = Math.max(w / 2 + .2, Math.min(F.L - w / 2 - .2, F.L - x.o)); let d = .12, y = Y0 + b.base + b.fh[0] - .55; if (b.p) for (let q = .4; q < 5; q += .2) { const p = F.at(u, 0, q); if (b.p.some(r => inside(r, p[0], p[2]))) { d = q + .42; y = Y0 + b.base + 2.75; } } board(F, u - w / 2, u + w / 2, y, y + bh, d, x.t, '', Math.floor(h * 99)); });
         /* windows */
-        const sp = barn ? 3.4 : b.kind === 'church' ? 3 : shop || brick ? 2.05 : 2.35, k = Math.floor((F.L - .7) / sp + .35), ww = barn ? .7 : b.kind === 'church' ? 1.1 : .92, big = b.id === '35-0009' || b.kind === 'church' || (stone && true) || (brick && h > .6);
+        const sp = barn ? 3.4 : b.kind === 'church' ? 3 : shop || brick ? 2.05 : 2.35, k = b.t ? 0 : Math.floor((F.L - .7) / sp + .35), ww = barn ? .7 : b.kind === 'church' ? 1.1 : .92, big = b.id === '35-0009' || b.kind === 'church' || (stone && true) || (brick && h > .6);
         for (let f = 0; f < full; f++) {
           if (f === 0 && sf && !b['bare' + i]) continue; if (b.kind === 'church' && f) continue;
           const y = Y0 + b.base + (f ? b.fh[0] + (f - 1) * b.fh[1] : 0) + (barn ? 1.1 : .72), wh = barn ? .9 : b.kind === 'church' ? 3 : Math.min(b.fh[f ? 1 : 0] - 1.15, 1.95);
@@ -267,18 +270,32 @@ const Town = (() => {
     }
 
     /* ---- ground ---- */
-    const TX = { road: Art.ground('#b9a27f', '90,66,40', 30000, true), walk: Art.walk(), dirt: Art.ground('#a99674', '80,66,40', 26000), yard: Art.ground('#93a064', '50,70,24', 16000), land: Art.ground('#a3a871', '70,80,34', 16000) };
-    TX.lake = Art.ground('#6f9ba0', '40,74,84', 0); for (const x of [TX.lake]) x.repeat.set(1 / 40, 1 / 40); const shape = (rs) => { const s = new THREE.Shape(rs[0].map(p => new THREE.Vector2(p[0], -p[1]))); s.holes = rs.slice(1).map(h => new THREE.Path(h.map(p => new THREE.Vector2(p[0], -p[1])))); return s; };
+    const TX = once('TX', () => ({ road: Art.ground('#b9a27f', '90,66,40', 30000, true), walk: Art.walk(), dirt: Art.ground('#a99674', '80,66,40', 26000), yard: Art.ground('#93a064', '50,70,24', 16000), land: Art.ground('#a3a871', '70,80,34', 16000), lake: Art.ground('#6f9ba0', '40,74,84', 0), sand: Art.ground('#e6d6ad', '150,120,70', 20000), deck: Art.batten(), wood: Art.batten(), ripples: Art.ripples(), track: Art.track(), leaves: Art.leaves(), far: Art.far() }));
+    for (const x of [TX.lake]) x.repeat.set(1 / 40, 1 / 40); const shape = (rs) => { const s = new THREE.Shape(rs[0].map(p => new THREE.Vector2(p[0], -p[1]))); s.holes = rs.slice(1).map(h => new THREE.Path(h.map(p => new THREE.Vector2(p[0], -p[1])))); return s; };
     const slab = (list, y, t, rep, h) => { t.repeat.set(1 / rep, 1 / rep); const g = h ? new THREE.ExtrudeGeometry(list.map(shape), { depth: h, bevelEnabled: false }) : new THREE.ShapeGeometry(list.map(shape)); const m = new THREE.Mesh(g, new THREE.MeshLambertMaterial({ map: t })); m.rotation.x = -Math.PI / 2; m.position.y = y; m.receiveShadow = true; town.add(m); return m; };
-    slab(T.land, -.03, TX.land, 12); slab(T.road, 0, TX.road, 9); slab(T.walk, 0, TX.walk, 3, .12); TX.sand = Art.ground('#e6d6ad', '150,120,70', 20000); slab(T.sand, -.02, TX.sand, 9);
+    slab(T.land, -.03, TX.land, 12); slab(T.road, 0, TX.road, 9); slab(T.walk, 0, TX.walk, 3, .12); slab(T.sand, -.02, TX.sand, 9);
+    if (T.deck) { TX.deck.rotation = Math.PI / 2 - .26; slab(T.deck, -.03, TX.deck, .8, .18); slab(T.isles, -.6, TX.yard, 9, .57); }
     const trade = new Set([0, 1, 2, 3, 5]), dusty = i => trade.has(i) || i > 18 && (() => { let a = 0, s = 0; for (const b of bs) if (b.b === i) { a += b.area; if (b.kind === 'shop' || b.kind === 'barn') s += b.area; } return a > 900 && s > a * .6; })(), dust = T.yard.map((_, i) => dusty(i)); slab(T.yard.filter((_, i) => !dust[i]).flat(), .13, TX.yard, 9); slab(T.yard.filter((_, i) => dust[i]).flat(), .13, TX.dirt, 9);
-    M.walk = new THREE.MeshLambertMaterial({ map: Art.batten(), vertexColors: true });
-    const water = new THREE.Mesh(new THREE.ShapeGeometry(T.waters.map(w => shape([w]))), new THREE.MeshPhongMaterial({ map: TX.lake, normalMap: Art.ripples(), normalScale: new THREE.Vector2(.5, .5), specular: '#c9c4b0', shininess: 160 })); water.rotation.x = -Math.PI / 2; water.position.y = -.5; town.add(water);
+    M.walk = new THREE.MeshLambertMaterial({ map: TX.wood, vertexColors: true });
+    const water = new THREE.Mesh(new THREE.ShapeGeometry(T.waters.map(w => shape([w]))), new THREE.MeshPhongMaterial({ map: TX.lake, normalMap: TX.ripples, normalScale: new THREE.Vector2(.5, .5), specular: '#c9c4b0', shininess: 160 })); water.rotation.x = -Math.PI / 2; water.position.y = -.5; town.add(water);
     T.waters.forEach((r, k) => { const n = r.length, sea = k === 3; r.forEach((a, i) => { const c = r[(i + 1) % n]; if (sea && a[0] > 1300 && c[0] > 1300) return; for (const f of [frame(c, a), frame(a, c)]) if (f.L > .01) rect(B('trim'), f, 0, -.6, f.L, -.02, 0, FULL, C(sea ? '#e6d6ad' : '#8a7a5a')); if (sea) { const G = frame(a, c), k = Math.max(1, Math.round(G.L / 5)), w = (u, j) => Math.sin((a[1] + G.tz * u) * .13 + j) * 1.1 + Math.sin((a[1] + G.tz * u) * .041 + j * 2) * 2; for (const [d, h, y] of [[1.2, 1.5, -.44], [9, .5, -.45]]) for (let j = 0; j < k; j++) { const u0 = j * G.L / k, u1 = (j + 1) * G.L / k, p = [G.at(u0, y, d + w(u0, d)), G.at(u1, y, d + w(u1, d)), G.at(u1, y, d + h + w(u1, d)), G.at(u0, y, d + h + w(u0, d))]; for (const q of [p, [...p].reverse()]) B('trim').quad(...q, FULL, C('#e9ece6')); } } }); });
     /* the railroad: two tracks as drawn, ties and rails made up */
-    M.track = new THREE.MeshLambertMaterial({ map: Art.track(), vertexColors: true });
+    M.track = new THREE.MeshLambertMaterial({ map: TX.track, vertexColors: true });
     { const g = B('track'), t = B('trim'), n = T.rail.length; let run = 0; for (let i = 0; i < n - 1; i++) { const F = frame(T.rail[i + 1], T.rail[i]), v = F.L / 2.4; for (const o of [-2.1, 2.1]) { g.quad(F.at(0, .02, o + 1.5), F.at(F.L, .02, o + 1.5), F.at(F.L, .02, o - 1.5), F.at(0, .02, o - 1.5), [run, 0, run + v, 1], C('#fff')); for (const q of [-.72, .72]) bar(t, F, 0, F.L, .02, .15, o + q - .04, o + q + .04, C('#6a5548')); } run += v; } }
-    { const n = T.brook.length; for (let i = 0; i < n - 1; i++) { const F = frame(T.brook[i + 1], T.brook[i]); B('trim').quad(F.at(-.6, .16, 1.2), F.at(F.L + .6, .16, 1.2), F.at(F.L + .6, .16, -1.2), F.at(-.6, .16, -1.2), FULL, C('#6f9ba0')); } }
+    for (const br of T.brooks || [T.brook]) { const n = br.length; for (let i = 0; i < n - 1; i++) { const F = frame(br[i + 1], br[i]); B('trim').quad(F.at(-.6, .16, 1.2), F.at(F.L + .6, .16, 1.2), F.at(F.L + .6, .16, -1.2), F.at(-.6, .16, -1.2), FULL, C('#6f9ba0')); } }
+    if (T.deck) {                                 // piles under the boardwalk and piers where they stand in water
+      const inW = (x, z) => T.waters.some(w => inside(w, x, z)), pile = C('#6b5a45');
+      for (const [r] of T.deck) r.forEach((a, i) => { const F = frame(a, r[(i + 1) % r.length]); for (let u = 1; u < F.L; u += 4.5) { const q = F.at(u, 0, 0); if (inW(q[0], q[2])) cone('trim', q[0], q[2], -.7, .16, .72, 6, pile, [[1, 0], [1, 1]]); } });
+    }
+    if (T.wheel) ferris(...T.wheel);
+    /* the wheel at the Palace: place and 67 foot width printed on sheet 24, the look made up */
+    function ferris(x, z, a, r) {
+      const K = B('trim'), ca = Math.cos(a), sa = Math.sin(a), y = r + 1.5, red = C('#a8372c'), pale = C('#efe6d2'), P = (t, q, o) => [x + ca * Math.cos(t) * q - sa * o, y + Math.sin(t) * q, z + sa * Math.cos(t) * q + ca * o];
+      const beam = (p, q, w, c) => { const d = new THREE.Vector3(q[0] - p[0], q[1] - p[1], q[2] - p[2]).normalize(), s = new THREE.Vector3(-sa, 0, ca).multiplyScalar(w), v = new THREE.Vector3().crossVectors(d, s).setLength(w), at = (m, i, j) => [m[0] + s.x * i + v.x * j, m[1] + s.y * i + v.y * j, m[2] + s.z * i + v.z * j], k = [[1, 1], [-1, 1], [-1, -1], [1, -1]]; k.forEach((e, i) => { const f = k[(i + 1) % 4]; K.quad(at(p, ...e), at(p, ...f), at(q, ...f), at(q, ...e), FULL, c); K.quad(at(p, ...f), at(p, ...e), at(q, ...e), at(q, ...f), FULL, c); }); };
+      const n = 24; for (const o of [-1, 1]) { for (let i = 0; i < n; i++) { const t = i / n * Math.PI * 2, u = (i + 1) / n * Math.PI * 2; beam(P(t, r, o), P(u, r, o), .09, red); beam(P(t, r * .72, o), P(u, r * .72, o), .05, pale); if (i % 2 === 0) beam(P(t, .4, o), P(t, r, o), .06, pale); } for (const s of [-1, 1]) beam([x + ca * s * 4.5 - sa * o * 1.7, 0, z + sa * s * 4.5 + ca * o * 1.7], [x - sa * o * 1.4, y, z + ca * o * 1.4], .16, C('#5b4632')); }
+      beam(P(0, 0, -1.9), P(0, 0, 1.9), .2, C('#3b2b26'));
+      for (let i = 0; i < 12; i++) { const p = P(i / 12 * Math.PI * 2, r, 0), G = { at: (u, yy, o = 0) => [p[0] + ca * u - sa * o, yy, p[2] + sa * u + ca * o] }; beam(P(i / 12 * Math.PI * 2, r, -1), P(i / 12 * Math.PI * 2, r, 1), .05, pale); for (const m of [1, -1]) bar(K, { at: (u, yy, o = 0) => G.at(u * m, yy, o * m) }, -.75, .75, p[1] - 1.5, p[1] - .8, -.6, .6, C(['#2f3d33', '#6b2a22', '#c9a35a'][i % 3])); }
+    }
     flush(town);
 
     /* ---- raise every block, letting the page breathe ---- */
@@ -287,7 +304,7 @@ const Town = (() => {
     const away = (i, x, z) => { const b = box[i]; return Math.hypot(Math.max(b[0] - x, 0, x - b[2]), Math.max(b[1] - z, 0, z - b[3])); };
     const spots = T.blocks.map(() => []), wires = []; T.blocks.forEach((_, i) => plant(i)); trunks();
     /* far off, every block is one plain mesh; near the walker it is raised in full and the plain one hides */
-    M.far = new THREE.MeshLambertMaterial({ map: Art.far(), vertexColors: true });
+    M.far = new THREE.MeshLambertMaterial({ map: TX.far, vertexColors: true });
     const lite = T.blocks.map((_, i) => { const m = plainBlock(i); if (m) town.add(m); return m; });
     const full = T.blocks.map(() => null), REACH = small ? 170 : 300; let job = null;
     function* raiseBlock(i) {
@@ -310,7 +327,7 @@ const Town = (() => {
     function plainBlock(i) {
       const K = new Bucket(), flat1 = [.02, .02, .02, .02], w0 = [.02, .02];
       for (const b of by[i]) {
-        const h = b.h1, h2 = hash(b.id + 'x'), barn = b.kind === 'barn', brick = b.m === 'brick', col = brick ? C('#b98672') : barn ? C(pick(['#8a5546', '#8f7f68', '#9a9184', '#b7a88c', '#7d6a55', '#c9bda4'], h)) : b.kind === 'church' || b.kind === 'school' ? C('#f1ead8') : C(pick(b.kind === 'shop' || b.kind === 'hall' ? SHOPC : HOUSE, h)), roof = C(pick(ROOF, h2 * 7 % 1)), fl = Math.max(1, Math.floor(b.st)), n = b.r.length;
+        const h = b.h1, h2 = hash(b.id + 'x'), barn = b.kind === 'barn', brick = b.m === 'brick', col = b.t ? C('#efe8d6') : brick ? C('#b98672') : barn ? C(pick(['#8a5546', '#8f7f68', '#9a9184', '#b7a88c', '#7d6a55', '#c9bda4'], h)) : b.kind === 'church' || b.kind === 'school' ? C('#f1ead8') : C(pick(b.kind === 'shop' || b.kind === 'hall' ? SHOPC : HOUSE, h)), roof = b.t ? C('#f3eee0') : C(pick(ROOF, h2 * 7 % 1)), fl = Math.max(1, Math.floor(b.st)), n = b.r.length;
         col.multiplyScalar(.93);
         for (let k = 0; k < n; k++) { const F = frame(b.r[k], b.r[(k + 1) % n]); if (F.L < .3) continue; const u = barn ? 0 : Math.floor((F.L - .7) / 2.35 + .35); K.quad(F.at(0, 0), F.at(F.L, 0), F.at(F.L, b.H), F.at(0, b.H), u ? [0, -b.base / 3.2, u, fl] : flat1, col); }
         flat(K, b.r, b.H, 1e9, C(b.pitch ? '#8c857c' : '#a39c92'));
@@ -333,7 +350,7 @@ const Town = (() => {
       Art.seed(i * 7919 + 13);
       sides(i, (F, name, near) => {
         const busy = /Main|Cookman/.test(name) && i < 19;
-        for (let u = i === 14 && name === 'Bond Street' ? 1e9 : 5 + rnd() * 3; u < F.L - 4; u += (by[i].length > 3 ? 8.5 : 15) + rnd() * 3) { const b = near(u, 0, busy ? 6 : 3); if (busy && Math.abs((u - 6 + 17) % 34 - 17) < 4 || b && b.kind === 'shop' || (busy && rnd() < .5)) continue; const q = F.at(u, 0, 2.9); if (find(q[0], q[2])) continue; spots[i].push([q[0], q[2], .75 + rnd() * .55, rnd() * 6]); }
+        for (let u = i === 14 && name === 'Bond Street' ? 1e9 : 5 + rnd() * 3; u < F.L - 4; u += (by[i].length > 3 ? 8.5 : 15) + rnd() * 3) { const b = near(u, 0, busy ? 6 : 3); if (busy && Math.abs((u - 6 + 17) % 34 - 17) < 4 || b && b.kind === 'shop' || (busy && rnd() < .5)) continue; const q = F.at(u, 0, 2.9); if (find(q[0], q[2]) || T.deck && T.deck.some(r => inside(r[0], q[0], q[2]))) continue; spots[i].push([q[0], q[2], .75 + rnd() * .55, rnd() * 6]); }
       });
     }
     function trunks() { T.blocks.forEach((_, i) => sides(i, (F, name) => { if (/Main|Cookman/.test(name)) for (let u = 6; u < F.L; u += 34) { const q = F.at(u, 0, 3.15), W = B('trim'), c = C('#6d5a45'), G = frame([q[0], q[2]], [q[0] - F.nx, q[2] - F.nz]); if (find(q[0], q[2])) continue; cone('trim', q[0], q[2], 0, .15, 10.5, 7, c, [[1, 0], [.65, 1]]); for (const y of [9.9, 9.2, 8.5]) bar(W, G, .05, 1.95, y, y + .1, -.06, .06, c); wires.push([q, F]); } })); flush(town); }
@@ -345,7 +362,7 @@ const Town = (() => {
     }
     let leafM, leafG, trunkG; { const K = small ? 60 : 110; leafs(K); }
     function leafs(K) {
-      leafM = new THREE.MeshLambertMaterial({ map: Art.leaves(), alphaTest: .45, side: THREE.DoubleSide, vertexColors: true });
+      leafM = new THREE.MeshLambertMaterial({ map: TX.leaves, alphaTest: .45, side: THREE.DoubleSide, vertexColors: true });
       const Lf = new Bucket(), Tr = new Bucket(); bk = { trim: Tr };
       for (let i = 0; i < K; i++) { const a = i * 2.4, y = 1 - 2 * (i + .5) / K, m = .72 + rnd() * .42, r = Math.sqrt(1 - y * y) * m, c = [Math.cos(a) * r * 2.2, 5.3 + y * 2.3 * m, Math.sin(a) * r * 2.2], s = .62 + rnd() * .3, e = new THREE.Euler(rnd() * 6, rnd() * 6, rnd() * 6), q = [[-s, -s, 0], [s, -s, 0], [s, s, 0], [-s, s, 0]].map(v => { const w = new THREE.Vector3(...v).applyEuler(e); return [c[0] + w.x, c[1] + w.y, c[2] + w.z]; }); const v = .62 + .38 * (y + 1) / 2; Lf.quad(...q, FULL, new THREE.Color(v, v, v * .9)); }
       for (let i = 0; i < Lf.p.length; i += 3) { const x = Lf.p[i], y = Lf.p[i + 1] - 4.6, z = Lf.p[i + 2], l = Math.hypot(x, y, z); Lf.n[i] = x / l; Lf.n[i + 1] = y / l * .8 + .35; Lf.n[i + 2] = z / l; }
@@ -353,18 +370,18 @@ const Town = (() => {
       bk = {}; leafG = Lf.mesh(leafM).geometry; trunkG = Tr.mesh(M.trim).geometry;
     }
     function trees(list, g) { for (const [G, mat] of [[leafG, leafM], [trunkG, M.trim]]) { const m = new THREE.InstancedMesh(G, mat, list.length), o = new THREE.Object3D(); m.layers.set(1); list.forEach((t, i) => { o.position.set(t[0], .05, t[1]); o.scale.set(t[2], t[2] * 1.05, t[2]); o.rotation.y = t[3]; o.updateMatrix(); m.setMatrixAt(i, o.matrix); }); m.castShadow = true; m.computeBoundingSphere(); m.name = mat === leafM ? 'leaves' : 'trunks'; g.add(m); } }
-    const home = T.blocks[1][4]; for (let k = 0, n = 0; ; k++) { const left = stream(home[0], home[1], 60, 95); n = Math.max(n, left); tick(1 - left / (n + 1)); if (!left) break; await new Promise(r => setTimeout(r)); }
+    home = home || T.blocks[1][4]; for (let k = 0, n = 0; ; k++) { const left = stream(home[0], home[1], 60, 95); n = Math.max(n, left); tick(1 - left / (n + 1)); if (!left) break; await new Promise(r => setTimeout(r)); }
     return finish();
 
     /* the map itself: flat sheets, plain blocks in the map's own colours. Built the first time it is asked for */
     function mapView(x, z) {
       if (!mv) {
-        const Q = T.mosaic, mt = new THREE.TextureLoader().load('town.webp'); mt.colorSpace = THREE.SRGBColorSpace; mt.anisotropy = 8; mv = [];
+        const Q = T.mosaic, mt = new THREE.TextureLoader().load(PRE + 'town.webp'); mt.colorSpace = THREE.SRGBColorSpace; mt.anisotropy = 8; mv = [];
         const base = new THREE.Mesh(new THREE.PlaneGeometry(Q.w, Q.h), new THREE.MeshBasicMaterial({ map: mt, toneMapped: false })); base.rotation.x = -Math.PI / 2; base.position.set(Q.x0 + Q.w / 2, -.1, Q.z0 + Q.h / 2); maps.add(base);
         const TINT = { brick: '#efa9b4', frame: '#f7dc5e', frame_special: '#7fb287' }, sides_ = new Bucket(), ghost = new Bucket(), top = new Bucket(), tops = {}, ink = [], white = C('#fff');
         const basic = o => new THREE.MeshBasicMaterial({ toneMapped: false, vertexColors: true, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1, ...o }), add = m => { m.castShadow = m.receiveShadow = false; maps.add(m); return m; };
         T.sheets.forEach(s => { tops[s.l] = new Bucket(); });
-        bs.forEach(b => { const r = b.f || b.r, H = b.H, c = C(TINT[b.m] || TINT.frame), sh = T.sheets.find(s => s.l === b.id.slice(0, 2)); r.forEach((a, i) => { const q = r[(i + 1) % r.length], F = frame(a, q); if (F.L < .03) return; const sd = c.clone().multiplyScalar(.8 + .2 * Math.abs(F.nz)); (b.guess ? ghost : sides_).quad(F.at(0, 0), F.at(F.L, 0), F.at(F.L, H), F.at(0, H), FULL, sd); ink.push(a[0], H, a[1], q[0], H, q[1], a[0], 0, a[1], a[0], H, a[1]); });
+        bs.forEach(b => { const r = b.f || b.r, H = b.H, c = C(TINT[b.m] || TINT.frame), sh = T.sheets.find(s => s.l === b.sh); r.forEach((a, i) => { const q = r[(i + 1) % r.length], F = frame(a, q); if (F.L < .03) return; const sd = c.clone().multiplyScalar(.8 + .2 * Math.abs(F.nz)); (b.guess ? ghost : sides_).quad(F.at(0, 0), F.at(F.L, 0), F.at(F.L, H), F.at(0, H), FULL, sd); ink.push(a[0], H, a[1], q[0], H, q[1], a[0], 0, a[1], a[0], H, a[1]); });
           for (const [Bt, e] of [[top, Q], [tops[sh.l], sh]]) { const k = Bt.t.length; flat(Bt, r, H, 1, white); for (let i = k, p = k / 2 * 3; i < Bt.t.length; i += 2, p += 3) { Bt.t[i] = (Bt.p[p] - e.x0) / e.w; Bt.t[i + 1] = 1 - (Bt.p[p + 2] - e.z0) / e.h; } } });
         add(sides_.mesh(basic())); add(ghost.mesh(basic({ transparent: true, opacity: .38, depthWrite: false }))); add(top.mesh(basic({ map: mt })));
         const lg = new THREE.BufferGeometry(); lg.setAttribute('position', new THREE.Float32BufferAttribute(ink, 3)); maps.add(new THREE.LineSegments(lg, new THREE.LineBasicMaterial({ color: '#3a2c20' })));
@@ -376,7 +393,7 @@ const Town = (() => {
         const want = maps.visible && near.includes(m); if (want && !m.g) {
           m.g = new THREE.Group(); maps.add(m.g); const g = m.g, img = new Image(); img.onload = () => { if (m.g !== g) return; let src = img; if (small) { const [c, x2] = Art.cv(2048, Math.round(2048 * img.height / img.width)); x2.drawImage(img, 0, 0, c.width, c.height); src = c; }
             const t = new THREE.Texture(src); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; t.needsUpdate = true; m.t = t; const p = new THREE.Mesh(new THREE.PlaneGeometry(m.s.w, m.s.h), new THREE.MeshBasicMaterial({ map: t, transparent: true, alphaTest: .5, toneMapped: false })); p.rotation.x = -Math.PI / 2; p.position.set(m.s.x0 + m.s.w / 2, .01 + m.i * .002, m.s.z0 + m.s.h / 2); g.add(p);
-            if (m.tops.p.length) { const q = m.tops.mesh(mv.basic({ map: t, polygonOffsetFactor: 0, polygonOffsetUnits: 0 })); q.castShadow = q.receiveShadow = false; g.add(q); } }; img.src = `sheet${m.s.l}.webp`;
+            if (m.tops.p.length) { const q = m.tops.mesh(mv.basic({ map: t, polygonOffsetFactor: 0, polygonOffsetUnits: 0 })); q.castShadow = q.receiveShadow = false; g.add(q); } }; img.src = `${PRE}sheet${m.s.l}.webp`;
         } else if (!want && m.g) { maps.remove(m.g); m.g.traverse(o => { if (o.isMesh) { o.geometry.dispose(); o.material.dispose(); } }); if (m.t) m.t.dispose(); m.g = m.t = null; }
       }
     }
@@ -387,7 +404,7 @@ const Town = (() => {
       /* wires */
       const w = []; wires.forEach(([q, F], i) => { const n = wires[i + 1]; if (!n || Math.hypot(n[0][0] - q[0], n[0][2] - q[2]) > 45) return; for (const y of [9.98, 9.28]) for (const o of [-.8, .8]) for (let k = 0; k < 8; k++) for (const t of [k / 8, (k + 1) / 8]) w.push(lerp(q[0], n[0][0], t) + F.nx * o, y + .08 - Math.sin(t * Math.PI) * .7, lerp(q[2], n[0][2], t) + F.nz * o); });
       const wg = new THREE.BufferGeometry(); wg.setAttribute('position', new THREE.Float32BufferAttribute(w, 3)); town.add(new THREE.LineSegments(wg, new THREE.LineBasicMaterial({ color: '#4a443c' })));
-      const wb = T.waters.map(bounds), kb = T.walk.map(p => bounds(p[0])), inb = (b, x, z) => x >= b[0] && x <= b[2] && z >= b[1] && z <= b[3], wet = (x, z) => T.waters.some((w, i) => inb(wb[i], x, z) && inside(w, x, z)), paved = (x, z) => T.walk.some((r, i) => inb(kb[i], x, z) && inside(r[0], x, z) && !r.slice(1).some(h => inside(h, x, z)));
+      const dk = (T.deck || []).map(p => [bounds(p[0]), p]), decked = (x, z) => dk.some(([b, r]) => inb(b, x, z) && inside(r[0], x, z) && !r.slice(1).some(h => inside(h, x, z))), wb = T.waters.map(bounds), kb = T.walk.map(p => bounds(p[0])), inb = (b, x, z) => x >= b[0] && x <= b[2] && z >= b[1] && z <= b[3], wet = (x, z) => T.waters.some((w, i) => inb(wb[i], x, z) && inside(w, x, z)) && !decked(x, z), paved = (x, z) => decked(x, z) || T.walk.some((r, i) => inb(kb[i], x, z) && inside(r[0], x, z) && !r.slice(1).some(h => inside(h, x, z)));
       return { stream, mapView, full, lite, REACH, away, wet, paved, town, maps, find, grid, key, inside, segd, frame, PHOTO, FRENCH, Bucket, bar, C, cone: (B2, ...a) => { const s = bk; bk = { trim: B2 }; cone('trim', ...a); bk = s; }, mat: M.trim, water };
     }
   }

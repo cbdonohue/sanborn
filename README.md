@@ -4,18 +4,20 @@ Sanborn fire insurance maps drew nearly every building in a town: its outline, w
 many stories it had and what it was used for. This tool turns those sheets into GIS data, using color, line
 tracing and a vision model.
 
-The example is Asbury Park, New Jersey, in 1890: 2,895 buildings from 21 sheets, laid over today's streets.
+The example is Asbury Park, New Jersey, in two years, laid over today's streets: 2,895 buildings from 21 sheets of
+1890, and about 4,500 from 26 sheets of 1905.
 
 [![The 1890 buildings over today's streets](docs/map.jpg)](https://chrisdonohue.com/map/)
 
 See it live: [the map](https://chrisdonohue.com/map/), [a walk through the town in 3D](https://chrisdonohue.com/walk/)
-and [SimAsbury 1890](https://chrisdonohue.com/game/), a fire-chief game. To use the data, take the whole
-town from [results/checked/](results/checked/), and see [Saved results](#saved-results). The map and the walk show
-the same data.
+and [SimAsbury 1890](https://chrisdonohue.com/game/), a fire-chief game. To use the data, take
+1890 from [results/checked/](results/checked/) and 1905 from [results/town-1905/](results/town-1905/), and see
+[Saved results](#saved-results). The map and the walk both switch between the two years. The game is 1890 only.
 
-**How far to trust it.** A computer read the maps. The tool was built and scored on sheet 35. Every reading that
+**How far to trust it.** A computer read the maps. The tool was built and scored on sheet 35 of 1890. For 1890, every reading that
 looked doubtful, 895 buildings in all, was then compared with the scan by Claude, not by a person, and 29 are
-still open. The other readings were only spot-checked, so some are wrong. An empty value means that it was
+still open. The other readings were only spot-checked, so some are wrong. 1905 is rougher: it is mostly as the model read it, and about 1,180 buildings are
+still marked to check. An empty value means that it was
 unreadable or not there. It is a side project for one user, not a finished product.
 
 ## Running it
@@ -58,9 +60,9 @@ The full scans are not in this repository. Princeton University Library has
 | data/truth/ | Hand labels for blocks 2 and 6. `verified: false` means a draft |
 | data/label/ | The label-correcting page |
 | results/ | Saved results, see below |
-| web/browser-map/ | Browser map of the whole town over today's streets |
+| web/browser-map/ | Browser map of the whole town over today's streets, 1890 and 1905 |
 | web/simasbury/ | SimAsbury 1890, a fire-chief game on sheet 35. It still has the addresses from before the corrections |
-| web/walk-1890/ | Walk through the whole town in 3D, with then and now photos, plus model files for Blender and game engines |
+| web/walk-1890/ | Walk through the whole town in 3D, 1890 and 1905, with then and now photos, plus 1890 model files for Blender and game engines |
 
 To open the map, the game or the walk, run `python3 -m http.server -d web 8000` and go to
 http://localhost:8000/browser-map/site/, http://localhost:8000/simasbury/ or
@@ -211,7 +213,7 @@ several rooms makes them one stable. Lettering never divides. Coordinates are sh
 
 ## Credits and rights
 
-- **Maps:** Sanborn fire insurance map of Asbury Park, New Jersey, 1890. Scans from Princeton University Library, whose
+- **Maps:** Sanborn fire insurance maps of Asbury Park, New Jersey, 1890 and 1905. Scans from Princeton University Library, whose
   catalog lists them as "No Known Copyright", asks for a citation, and speaks of non-commercial, academic use.
   This repository has reduced copies of the sheets in `web/` and `results/town-1890/overlays/`. Check with the
   library before using them commercially.
